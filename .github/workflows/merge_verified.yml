@@ -1,0 +1,28 @@
+name: Merge Verified IPTV
+
+on:
+  schedule:
+    - cron: '30 19 * * *' # 每天北京时间 03:30 自动同步合并
+  workflow_dispatch:       # 支持随时手动点击运行
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run merge script
+        run: python merge_verified.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add my_verified.m3u
+          git diff --staged --quiet || git commit -m "chore: auto update my_verified.m3u"
+          git push
