@@ -4,21 +4,9 @@ import urllib.parse
 
 URLS = [
     "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/央视/央视.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/卫视/卫视.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/音乐/音乐.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/香港/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/香港/影视/影视.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/香港/新闻/新闻.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/台湾/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/台湾/影视/影视.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/台湾/少儿/少儿.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/台湾/新闻/新闻.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/01_港澳台/澳门/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/02_亚洲/日本/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/02_亚洲/韩国/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/02_亚洲/新加坡/影视/影视.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/02_亚洲/新加坡/综合/综合.m3u",
-    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/05_美洲/美国/影视/影视.m3u",
+    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/分省/广东/广东.m3u",
+    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/分省/香港/香港.m3u",
+    "https://raw.githubusercontent.com/allvinhsw/iptv-live/main/verified/00_国内/00_中国/分省/台湾/台湾.m3u"
 ]
 
 def encode_url(url):
@@ -28,7 +16,6 @@ def encode_url(url):
 def main():
     output = ["#EXTM3U"]
     seen_urls = set()
-
     for raw_url in URLS:
         try:
             req = urllib.request.Request(encode_url(raw_url), headers={"User-Agent": "Mozilla/5.0"})
@@ -53,7 +40,6 @@ def main():
                 i += 1
         except Exception as e:
             print(f"抓取失败 {raw_url}: {e}")
-
     with open("my_verified.m3u", "w", encoding="utf-8") as f:
         f.write("\n".join(output) + "\n")
     print(f"合并完成，共去重保留 {len(seen_urls)} 条有效线路")
