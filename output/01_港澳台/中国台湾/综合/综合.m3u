@@ -5,8 +5,6 @@ rtmp://59.124.75.138:1935/sat/tv111
 http://125.227.210.55:1004/VideoInput/play.ts
 #EXTINF:-1 tvg-name="TVBS-Asia (1080p)" tvg-logo="https://i.imgur.com/4S1rkhm.png" group-title="中国台湾·综合",TVBS-Asia (1080p)
 http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
-#EXTINF:-1 tvg-name="Taiwan Plus TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Taiwan_Plus.png" group-title="中国台湾·综合",Taiwan Plus TV (1080p)
-https://bcovlive-a.akamaihd.net/rce33d845cb9e42dfa302c7ac345f7858/ap-northeast-1/6282251407001/playlist.m3u8
 #EXTINF:-1 tvg-name="CTi Variety (720p)" tvg-logo="https://i.imgur.com/tqsKObw.png" group-title="中国台湾·综合",CTi Variety (720p)
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-name="DaAi 1 (720p)" tvg-logo="https://i.imgur.com/KdJi9af.png" group-title="中国台湾·综合",DaAi 1 (720p)
@@ -75,6 +73,8 @@ http://31.43.191.125:8080/restream/restream/34806
 http://iptv12k.com:35461/live/8032022060101/452381/1286.m3u8
 #EXTINF:-1 tvg-name="三立台湾台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三立台湾台.png" group-title="中国台湾·综合",三立台湾台
 http://iptv12k.com:35461/live/test167/12345/1286.m3u8
+#EXTINF:-1 tvg-name="三立台湾台" tvg-logo="https://ghfast.top/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三立台湾台.png" group-title="中国台湾·综合",三立台湾台
+http://50.7.233.114:8278/sanlitaiwan/playlist.m3u8
 #EXTINF:-1 tvg-name="民視無線台" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/thumb/4/49/FTV_HD_Logo.svg/500px-FTV_HD_Logo.svg.png" group-title="中国台湾·综合",民視無線台
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-name="民视台湾" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE.png" group-title="中国台湾·综合",民视台湾
