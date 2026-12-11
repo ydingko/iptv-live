@@ -66,6 +66,8 @@ https://streamer1.connectto.com/ARTN_mobile/index.m3u8
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(616d6f49-eaec-6f7e-7186-2bbaf66c69c0)/index.m3u8
 #EXTINF:-1 tvg-name="ATXN2 (1080p)" tvg-logo="https://i.imgur.com/tSMtDlz.png" group-title="美国·综合",ATXN2 (1080p)
 https://cdn-atxn-01.vos360.video/Content/HLS/Live/channel(f97b5ddc-b7e4-dff8-9f10-8c16d0833639)/index.m3u8
+#EXTINF:-1 tvg-name="AVI (1080p)" tvg-logo="https://zplay.cl/LogosV2/AVI_NEW.png" group-title="美国·综合",AVI (1080p)
+http://190.60.41.52:25000/play/a05j/index.m3u8
 #EXTINF:-1 tvg-name="Access 19 (1080p)" tvg-logo="https://i.imgur.com/7F4LJMT.png" group-title="美国·综合",Access 19 (1080p)
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8
 #EXTINF:-1 tvg-name="Access Humboldt (1080p)" tvg-logo="https://i.imgur.com/tJl43uM.png" group-title="美国·综合",Access Humboldt (1080p)

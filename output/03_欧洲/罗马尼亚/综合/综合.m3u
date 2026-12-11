@@ -201,7 +201,7 @@ https://hls02ns.antenaplay.ro/hls/taraf-tv-sd/index.m3u8
 http://89.137.197.15:8080/testing/pl5/playlist/ram/playlist.m3u8
 #EXTINF:-1 tvg-name="Telestar1" tvg-logo="https://i.imgur.com/UZQjEsd.png" group-title="罗马尼亚·综合",Telestar1
 https://dvb.tennet.ro/mobile_tv/telestar.m3u8
-#EXTINF:-1 tvg-name="Timeless Dizi Channel (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (576i)
+#EXTINF:-1 tvg-name="Timeless Dizi Channel (Romania) (576i)" tvg-logo="https://i.imgur.com/s3Sqd4L.png" group-title="罗马尼亚·综合",Timeless Dizi Channel (Romania) (576i)
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-name="Trinitas TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259" group-title="罗马尼亚·综合",Trinitas TV (576i)
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
