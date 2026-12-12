@@ -1,6 +1,5 @@
 哥伦比亚·音乐,#genre#
 Claro Musica TV (1080p),http://45.171.64.30:6060/play/a010
-La Kalle (1080p),http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
 Memorias TV Classic (1080p),http://190.60.41.52:25000/play/a050/index.m3u8
 Memorias TV Tropical (1080p),http://190.60.41.52:25000/play/a055/index.m3u8
 Memorias del Corazon (1080p),http://190.60.41.52:25000/play/a051/index.m3u8

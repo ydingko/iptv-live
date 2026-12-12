@@ -1,5 +1,4 @@
 厄瓜多尔·综合,#genre#
-America Estereo Quito (1080p),https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
 Canal Sur (1080p),https://canalsur.streamseguro.com/hls/canalsur-master.m3u8
 Curiquingue TV (1080p),https://live.teve.pro/live/oscar-martinez/index.m3u8
 Ecuador TV (1080p),https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
@@ -22,7 +21,6 @@ Teleamazonas (1080p),http://45.224.97.181:9999/Teleamazonas/index.m3u8
 TvOro (1080p),http://45.187.0.19:9090/tvusa/index.m3u8
 Unsion TV (1080p),http://provedores.unsion.tv:8081/srt/1/playlist.m3u8
 Zaracay TV (1080p) [Not 24/7],https://video2.makrodigital.com/zaracay/zaracay/playlist.m3u8
-America Estereo Ibarra (720p),https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
 Ciracu TV (720p) [Not 24/7],https://cloud37.ecuatel.com/ciracutv/live/manifest.m3u8
 Duende Tv (720p) [Not 24/7],https://live.fansplay.tv/livestreams/21.GdPGZIRcwzZ9vgE5.m3u8
 Ecotel TV (720p),https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
@@ -42,9 +40,6 @@ TV Color Canal 36 (720p),https://video.compuwebecuador.com:3067/live/tvcolorlive
 TV Universal Ecuador (720p),https://cdn.mycloudstream.io/hls/live/broadcast/uwcedjt2/index.m3u8
 Telemar (720p),https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 Telesucesos (720p) [Not 24/7],https://ticsbalancer.ticsecuador.com.ec:4444/TeleSucesos/streams/UIO-HD_adaptive.m3u8
-America Estereo Guayaquil (360p),https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
-America Estereo Tulcan (614p),https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
-Antena Uno Radiovideo (360p),https://tvdatta.com:3578/live/antenaunolive.m3u8
 Asomavision (614p),https://asomatv.cloud-ip.cc/livestream/stream.m3u8
 Duran TV (480p) [Not 24/7],https://cloudvideo.servers10.com:8081/8074/index.m3u8
 El Canal del Futbol (576p),http://186.33.57.100:8000/play/a2bk/index.m3u8
