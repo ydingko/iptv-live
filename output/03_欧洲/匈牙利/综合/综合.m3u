@@ -167,6 +167,8 @@ rtmp://212.92.13.108/live/livestream1
 https://iptv02.eurocable.co.hu:15400/EC-HEGYVIDEKTV-FTA/index.m3u8
 #EXTINF:-1 tvg-name="Hegyvidék TV (Buda TV)" tvg-logo="https://hegyvidektv.hu/wp-content/uploads/2025/05/BUDATV_logo_picon.png" group-title="匈牙利·综合",Hegyvidék TV (Buda TV)
 http://budatv.streaming.aiproduction.hu/playlist.m3u
+#EXTINF:-1 tvg-name="Heti TV" tvg-logo="https://i.imgur.com/9vPTuBf.png" group-title="匈牙利·综合",Heti TV
+http://213.163.13.122:1559/udp/239.1.10.54:2000
 #EXTINF:-1 tvg-name="Hir TV" tvg-logo="https://i.imgur.com/xmIUDRN.png" group-title="匈牙利·综合",Hir TV
 https://video11.videa.hu/static/live/8.3754346.2530409.1.0.1.1/index.m3u8
 #EXTINF:-1 tvg-name="Héviz TV" group-title="匈牙利·综合",Héviz TV
@@ -237,6 +239,8 @@ https://stream2.nmih.hu:4102/live.m3u8
 https://tab.parlament.hu:446/edgelive/smil:mkogytab.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Parlamenti közvetítés" group-title="匈牙利·综合",Parlamenti közvetítés
 https://plenaris.parlament.hu:446/edgelive/smil:mkogyplen.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Pax TV" tvg-logo="https://i.imgur.com/tXcy50t.png" group-title="匈牙利·综合",Pax TV
+http://213.163.13.122:1559/udp/239.1.10.10:2000
 #EXTINF:-1 tvg-name="Petőfi Rádió" tvg-logo="https://upload.wikimedia.org/wikipedia/hu/0/0c/MR2-Pet%C5%91fi.png?utm_source=hu.wikipedia.org&utm_campaign=index&utm_content=original" group-title="匈牙利·综合",Petőfi Rádió
 https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
 #EXTINF:-1 tvg-name="Putnok Városi TV" tvg-logo="https://i.imgur.com/eKXPBFb.png" group-title="匈牙利·综合",Putnok Városi TV
