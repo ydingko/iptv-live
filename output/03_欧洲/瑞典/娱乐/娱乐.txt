@@ -1,6 +1,6 @@
 瑞典·娱乐,#genre#
 Kanal 9 (1080p),http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
-Kanal 5 (Sweden) (720p),http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+Kanal 5 (720p),http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 Are You The One?,https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8
 Are You The One? DK,https://jmp2.uk/plu-61c091c39863900007ac9e8f.m3u8
 Are You The One? NO,https://jmp2.uk/plu-61c1db8ed6d97900076ea15c.m3u8
@@ -21,9 +21,9 @@ Familien fra Bryggen,https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
 For laekker til love,https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8
 Forsidefruer,https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8
 Frusna Vagar,https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
-Geordie Shore (Sweden),https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8
-Geordie Shore (Sweden) DK,https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8
-Geordie Shore (Sweden) NO,https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8
+Geordie Shore,https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8
+Geordie Shore DK,https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8
+Geordie Shore NO,https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8
 Hogspanning,https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8
 Jersey Shore Family Vacation,https://jmp2.uk/plu-6728c8b45534bb0008b31f35.m3u8
 Jersey Shore Family Vacation DK,https://jmp2.uk/plu-6728c831c7626f0008b28127.m3u8

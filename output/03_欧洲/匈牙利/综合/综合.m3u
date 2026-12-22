@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-name="Berente TV (1080p)" tvg-logo="https://i.imgur.com/3H3Ct9f.png" group-title="匈牙利·综合",Berente TV (1080p)
 https://stream.streaming4u.hu/BerenteTV/index.m3u8
 #EXTINF:-1 tvg-name="Duna World HD (1080p)" tvg-logo="https://i.imgur.com/uOBQJZS.png" group-title="匈牙利·综合",Duna World HD (1080p)
-http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 #EXTINF:-1 tvg-name="Egyker TV (1080p)" tvg-logo="https://i.imgur.com/yhMhvPq.png" group-title="匈牙利·综合",Egyker TV (1080p)
 https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
 #EXTINF:-1 tvg-name="Hevizi TV (1080p)" tvg-logo="https://i.imgur.com/zuWQKDm.png" group-title="匈牙利·综合",Hevizi TV (1080p)
@@ -34,22 +34,22 @@ https://stream.streaming4u.hu/TriMedioTV/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Outdoor",The Fishing & Hunting Channel HD" tvg-logo="https://i.imgur.com/KcTTnUA.png" group-title="匈牙利·综合",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Outdoor",The Fishing & Hunting Channel HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/fishing_hun/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 (Hungary) HD" tvg-logo="https://i.imgur.com/r4tgKZK.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 (Hungary) HD
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 HD" tvg-logo="https://i.imgur.com/r4tgKZK.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="Bajai TV (720p)" tvg-logo="https://i.imgur.com/cyReGWh.png" group-title="匈牙利·综合",Bajai TV (720p)
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Csurgo TV (720p)" tvg-logo="https://i.imgur.com/vVOEYuj.png" group-title="匈牙利·综合",Csurgo TV (720p)
 https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="DSTV (Hungary) (720p)" tvg-logo="https://i.imgur.com/xKJoN8L.png" group-title="匈牙利·综合",DSTV (Hungary) (720p)
+#EXTINF:-1 tvg-name="DSTV (720p)" tvg-logo="https://i.imgur.com/xKJoN8L.png" group-title="匈牙利·综合",DSTV (720p)
 http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
-#EXTINF:-1 tvg-name="DTV (Hungary) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YSpqmSO.png" group-title="匈牙利·综合",DTV (Hungary) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="DTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YSpqmSO.png" group-title="匈牙利·综合",DTV (720p) [Not 24/7]
 http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
 #EXTINF:-1 tvg-name="Daru TV (720p)" tvg-logo="https://i.imgur.com/0P7QHde.png" group-title="匈牙利·综合",Daru TV (720p)
 https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
 #EXTINF:-1 tvg-name="FIX TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/PLhh0Ps.png" group-title="匈牙利·综合",FIX TV (720p) [Not 24/7]
 https://fixhd.tv:8082/fix/1080i/playlist.m3u8
-#EXTINF:-1 tvg-name="Globo TV (Hungary) (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/PJ4c4jq.png" group-title="匈牙利·综合",Globo TV (Hungary) (720p) [Geo-blocked]
+#EXTINF:-1 tvg-name="Globo TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/PJ4c4jq.png" group-title="匈牙利·综合",Globo TV (720p) [Geo-blocked]
 https://stream.streaming4u.hu/GloboTV/index.m3u8
 #EXTINF:-1 tvg-name="Gran TV (720p)" tvg-logo="https://i.ibb.co/qJN7Qh2/gran-kicsi.png" group-title="匈牙利·综合",Gran TV (720p)
 https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
@@ -87,19 +87,19 @@ https://budapest-cache-1.antik.sk/live/jazzy/index.m3u8
 http://141.94.193.53:80/AMC_HD/index.m3u8
 #EXTINF:-1 tvg-name="ATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Atv_logo_2018.png/250px-Atv_logo_2018.png" group-title="匈牙利·综合",ATV
 http://141.94.193.53:80/ATV_HD/index.m3u8
-#EXTINF:-1 tvg-name="ATV (Hungary) (160p)" tvg-logo="https://i.imgur.com/85sIvrX.png" group-title="匈牙利·综合",ATV (Hungary) (160p)
+#EXTINF:-1 tvg-name="ATV (160p)" tvg-logo="https://i.imgur.com/85sIvrX.png" group-title="匈牙利·综合",ATV (160p)
 https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 #EXTINF:-1 tvg-name="ATV Spirit (360p)" tvg-logo="https://i.imgur.com/JINE5xS.png" group-title="匈牙利·综合",ATV Spirit (360p)
 https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 #EXTINF:-1 tvg-name="AlföldTV" tvg-logo="http://www.dealood.com/content/uploads/images/March2019/5c9721a07ea87-images-large.png" group-title="匈牙利·综合",AlföldTV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="Animal Planet (Hungary)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106" group-title="匈牙利·综合",Animal Planet (Hungary)
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/30/Animal_Planet_2018_II.svg/revision/latest?cb=20191206182106" group-title="匈牙利·综合",Animal Planet
 http://88.212.7.14/live/animal_hun/index.m3u8
 #EXTINF:-1 tvg-name="Apostol TV" tvg-logo="https://www.apostoltv.hu/images/header-logo.png" group-title="匈牙利·综合",Apostol TV
 https://live.apostoltv.hu/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Apostol TV (576p)" tvg-logo="https://i.imgur.com/C43Cc9N.png" group-title="匈牙利·综合",Apostol TV (576p)
 https://live.apostoltv.hu/live/playlist.m3u8
-#EXTINF:-1 tvg-name="BTV (Hungary) (360p)" tvg-logo="https://i.imgur.com/0PKqn3V.png" group-title="匈牙利·综合",BTV (Hungary) (360p)
+#EXTINF:-1 tvg-name="BTV (360p)" tvg-logo="https://i.imgur.com/0PKqn3V.png" group-title="匈牙利·综合",BTV (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Bajai TV" tvg-logo="https://i.imgur.com/cyReGWh.png" group-title="匈牙利·综合",Bajai TV
 https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
@@ -117,7 +117,7 @@ https://www.youtube.com/tvbudakalasz/live
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="Budapest Európa TV" group-title="匈牙利·综合",Budapest Európa TV
 https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="City TV (Hungary)" tvg-logo="https://i.imgur.com/u0AKhzj.png" group-title="匈牙利·综合",City TV (Hungary)
+#EXTINF:-1 tvg-name="City TV" tvg-logo="https://i.imgur.com/u0AKhzj.png" group-title="匈牙利·综合",City TV
 https://citytv.hu/playlist.m3u8
 #EXTINF:-1 tvg-name="CityTV (Belváros Lipótváros)" tvg-logo="https://citytv.hu/wp-content/uploads/2023/12/cropped-citytv.png" group-title="匈牙利·综合",CityTV (Belváros Lipótváros)
 https://citytv.hu/playlist.m3u8
@@ -155,7 +155,7 @@ https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
 http://141.94.193.53:80/Film4_HD/index.m3u8
 #EXTINF:-1 tvg-name="Film+" tvg-logo="https://www.tvmustra.hu/logok/csatikon/filmplussz.gif" group-title="匈牙利·综合",Film+
 http://141.94.193.53:80/Film+_HD/index.m3u8
-#EXTINF:-1 tvg-name="Food Network (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="匈牙利·综合",Food Network (Hungary)
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="匈牙利·综合",Food Network
 http://88.212.7.14/live/fn_hungary/index.m3u8
 #EXTINF:-1 tvg-name="Galaxy4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/db/Galaxy4_2026.svg/revision/latest?cb=20260903131001" group-title="匈牙利·综合",Galaxy4
 https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
@@ -253,7 +253,7 @@ http://213.163.13.122:1559/udp/239.1.10.10:2000
 https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
 #EXTINF:-1 tvg-name="Putnok Városi TV" tvg-logo="https://i.imgur.com/eKXPBFb.png" group-title="匈牙利·综合",Putnok Városi TV
 http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8
-#EXTINF:-1 tvg-name="RTL Gold (Hungary)" tvg-logo="https://i.imgur.com/PwbLDUQ.png" group-title="匈牙利·综合",RTL Gold (Hungary)
+#EXTINF:-1 tvg-name="RTL Gold" tvg-logo="https://i.imgur.com/PwbLDUQ.png" group-title="匈牙利·综合",RTL Gold
 https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="RTL Három" tvg-logo="https://www.tvmustra.hu/logok/csatikon/rtl_harom.gif" group-title="匈牙利·综合",RTL Három
 http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
@@ -301,7 +301,7 @@ https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u
 http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 #EXTINF:-1 tvg-name="Tisza TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/Q2bShnh.png" group-title="匈牙利·综合",Tisza TV (576p) [Not 24/7]
 https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
-#EXTINF:-1 tvg-name="Travel Channel (Hungary)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/Travel_Channel_2D_2014.svg/revision/latest?cb=20180112215118" group-title="匈牙利·综合",Travel Channel (Hungary)
+#EXTINF:-1 tvg-name="Travel Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a3/Travel_Channel_2D_2014.svg/revision/latest?cb=20180112215118" group-title="匈牙利·综合",Travel Channel
 http://88.212.7.14/live/travel_hun/index.m3u8
 #EXTINF:-1 tvg-name="VTV Mor (360p)" tvg-logo="https://i.imgur.com/x8jstsh.png" group-title="匈牙利·综合",VTV Mor (360p)
 https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
@@ -347,10 +347,10 @@ http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Slager TV" tvg-logo="https://i.imgur.com/qDNRgSQ.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Slager TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime (Hungary)" tvg-logo="https://i.imgur.com/VvZEP4s.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime (Hungary)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime" tvg-logo="https://i.imgur.com/VvZEP4s.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/prime/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL (Hungary)" tvg-logo="https://i.imgur.com/ruRshE1.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL (Hungary)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL" tvg-logo="https://i.imgur.com/ruRshE1.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL Harom" tvg-logo="https://i.imgur.com/c4Hhhzs.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL Harom
@@ -368,13 +368,13 @@ http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Super TV2" tvg-logo="https://i.imgur.com/JCu1u2v.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Super TV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 (Hungary)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/TV2_2008.svg/960px-TV2_2008.svg.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 Sef" tvg-logo="https://i.imgur.com/8GFj3XP.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 Sef
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary)
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/71/TV4_2026.svg/revision/latest?cb=20260903131018" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat2" tvg-logo="https://i.imgur.com/lEAhKPa.png" group-title="匈牙利·综合",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat2

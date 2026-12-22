@@ -13,7 +13,7 @@ https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 #EXTINF:-1 tvg-name="Dali TV (720p)" tvg-logo="https://i.imgur.com/pFIMLsA.png" group-title="中国台湾·综合",Dali TV (720p)
 http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-#EXTINF:-1 tvg-name="FTV (Taiwan) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="中国台湾·综合",FTV (Taiwan) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="FTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/q8ahtbT.png" group-title="中国台湾·综合",FTV (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-name="FTV One (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/HBT2o0I.png" group-title="中国台湾·综合",FTV One (720p) [Not 24/7]
 http://seb.sason.top/ptv/ftv.php?id=dy
@@ -21,7 +21,7 @@ http://seb.sason.top/ptv/ftv.php?id=dy
 http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Supreme Master TV (720p)" tvg-logo="https://i.imgur.com/kFMHayP.png" group-title="中国台湾·综合",Supreme Master TV (720p)
 https://lbs-us1.suprememastertv.com/720p.m3u8
-#EXTINF:-1 tvg-name="TTV (Taiwan) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="中国台湾·综合",TTV (Taiwan) (720p)
+#EXTINF:-1 tvg-name="TTV (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/32/TTV_2nd_logo.svg/960px-TTV_2nd_logo.svg.png" group-title="中国台湾·综合",TTV (720p)
 http://162.19.247.76:22222/live/taishi/index.m3u8
 #EXTINF:-1 tvg-name="Taiwan Indigenous TV (720p)" tvg-logo="https://i.imgur.com/QqIdVqz.png" group-title="中国台湾·综合",Taiwan Indigenous TV (720p)
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
@@ -72,7 +72,7 @@ http://iptv12k.com:35461/live/test167/12345/1286.m3u8
 #EXTINF:-1 tvg-name="三立台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",三立台湾台
 http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3
 #EXTINF:-1 tvg-name="三立台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E4%B8%89%E7%AB%8B%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",三立台湾台
-http://62.210.89.250:24696/?id=b87c492c20f77b5b
+http://ktpremium.world:2095/live/80996723/20332/1003298.ts
 #EXTINF:-1 tvg-name="民視無線台" tvg-logo="https://upload.wikimedia.org/wikipedia/zh/thumb/4/49/FTV_HD_Logo.svg/500px-FTV_HD_Logo.svg.png" group-title="中国台湾·综合",民視無線台
 http://seb.sason.top/ptv/ftv.php?id=ms
 #EXTINF:-1 tvg-name="民视台湾" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE.png" group-title="中国台湾·综合",民视台湾
@@ -83,7 +83,3 @@ http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 https://tv.iill.top/litv/4gtv-4gtv001
 #EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",民视台湾台
 https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
-#EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",民视台湾台
-http://62.210.89.250:24696/?id=0e4faf8bcfff6a08
-#EXTINF:-1 tvg-name="民视台湾台" tvg-logo="https://gh-proxy.com/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/%E6%B0%91%E8%A7%86%E5%8F%B0%E6%B9%BE%E5%8F%B0.png" group-title="中国台湾·综合",民视台湾台
-http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3

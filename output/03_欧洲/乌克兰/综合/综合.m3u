@@ -9,11 +9,11 @@ https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 #EXTINF:-1 tvg-name="EWTN Ukraine (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/c/c8/EWTN_Logo_and_Wordmark_%282016%29.svg/1920px-EWTN_Logo_and_Wordmark_%282016%29.svg.png" group-title="乌克兰·综合",EWTN Ukraine (1080p)
 https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Mega (Ukraine) (1080p)" tvg-logo="https://i.imgur.com/Hsr0EvO.png" group-title="乌克兰·综合",Mega (Ukraine) (1080p)
+#EXTINF:-1 tvg-name="Mega (1080p)" tvg-logo="https://i.imgur.com/Hsr0EvO.png" group-title="乌克兰·综合",Mega (1080p)
 http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 #EXTINF:-1 tvg-name="NTK TV (1080p) [Not 24/7]" tvg-logo="https://www.ntktv.ua/bitrix/templates/ntk_copy/images/logo.png" group-title="乌克兰·综合",NTK TV (1080p) [Not 24/7]
 https://stream.ntktv.ua/s/ntk/ntk.m3u8
-#EXTINF:-1 tvg-name="NTN (Ukraine) (1080i)" tvg-logo="https://i.imgur.com/AmyCNJv.png" group-title="乌克兰·综合",NTN (Ukraine) (1080i)
+#EXTINF:-1 tvg-name="NTN (1080i)" tvg-logo="https://i.imgur.com/AmyCNJv.png" group-title="乌克兰·综合",NTN (1080i)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="One Planet (1080p)" tvg-logo="https://i.imgur.com/N7FBNjV.png" group-title="乌克兰·综合",One Planet (1080p)
 http://dtv.vol.net.ua/OnePlanet/index.m3u8
@@ -40,7 +40,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Channel 7 Ukraine (720p)" tvg-logo="https://i.imgur.com/9Ll0BIo.png" group-title="乌克兰·综合",Channel 7 Ukraine (720p)
 http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
-#EXTINF:-1 tvg-name="Channel 11 (Ukraine) (720p)" tvg-logo="https://i.imgur.com/y78saaG.png" group-title="乌克兰·综合",Channel 11 (Ukraine) (720p)
+#EXTINF:-1 tvg-name="Channel 11 (720p)" tvg-logo="https://i.imgur.com/y78saaG.png" group-title="乌克兰·综合",Channel 11 (720p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:97.0) Gecko/20100101 Firefox/97.0
 https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
 #EXTINF:-1 tvg-name="Eko TV (720p)" tvg-logo="https://i.imgur.com/WovATGb.png" group-title="乌克兰·综合",Eko TV (720p)
@@ -96,7 +96,7 @@ http://194.50.51.34/playlist.m3u8
 https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 #EXTINF:-1 tvg-name="CK 1" tvg-logo="https://i.imgur.com/XiXwr5h.png" group-title="乌克兰·综合",CK 1
 http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
-#EXTINF:-1 tvg-name="Channel 8 (Ukraine)" tvg-logo="https://i.imgur.com/6Sr5vJD.png" group-title="乌克兰·综合",Channel 8 (Ukraine)
+#EXTINF:-1 tvg-name="Channel 8" tvg-logo="https://i.imgur.com/6Sr5vJD.png" group-title="乌克兰·综合",Channel 8
 #EXTVLCOPT:http-user-agent=curl/8.16.0
 https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 #EXTINF:-1 tvg-name="DIM" tvg-logo="https://i.imgur.com/3cjaXIF.png" group-title="乌克兰·综合",DIM
@@ -147,7 +147,7 @@ http://stream.ntktv.ua/s/ntk/ntk.m3u8
 https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Novyi Kanal" tvg-logo="https://i.imgur.com/4JhqpPM.png" group-title="乌克兰·综合",Novyi Kanal
 http://stream.mcquack.net/157/index.m3u8
-#EXTINF:-1 tvg-name="OTV (Ukraine) (576p)" tvg-logo="https://i.imgur.com/TkGGGAj.png" group-title="乌克兰·综合",OTV (Ukraine) (576p)
+#EXTINF:-1 tvg-name="OTV (576p)" tvg-logo="https://i.imgur.com/TkGGGAj.png" group-title="乌克兰·综合",OTV (576p)
 https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
 #EXTINF:-1 tvg-name="Orbita TV (360p) [Not 24/7]" tvg-logo="https://i.ibb.co/Bj4T9wB/logo-Orbita-fin14.png" group-title="乌克兰·综合",Orbita TV (360p) [Not 24/7]
 http://ftp.orbita.dn.ua/hls/orbita.m3u8
@@ -221,7 +221,7 @@ http://46.46.112.223/live/livestream1.m3u8
 https://tv7plus.com/hls/tv7_site.m3u8
 #EXTINF:-1 tvg-name="TVA" tvg-logo="https://i.imgur.com/PtTQ5lv.png" group-title="乌克兰·综合",TVA
 https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8
-#EXTINF:-1 tvg-name="TVA (Ukraine) (576p)" tvg-logo="https://i.imgur.com/PtTQ5lv.png" group-title="乌克兰·综合",TVA (Ukraine) (576p)
+#EXTINF:-1 tvg-name="TVA (576p)" tvg-logo="https://i.imgur.com/PtTQ5lv.png" group-title="乌克兰·综合",TVA (576p)
 http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
 #EXTINF:-1 tvg-name="Telekanal RAI" tvg-logo="https://i.imgur.com/Ouv51WB.png" group-title="乌克兰·综合",Telekanal RAI
 https://stream.rai.ua/rai/stream.m3u8
@@ -231,7 +231,7 @@ https://stream.rai.ua/rai/stream.m3u8
 http://194.213.121.1:4321/udp/228.0.0.42:1234
 #EXTINF:-1 tvg-name="UPL.TV" tvg-logo="https://s4.vcdn.biz/static/f/9219528031/image.jpg" group-title="乌克兰·综合",UPL.TV
 http://dtv.vol.net.ua/UPL-TV/index.m3u8
-#EXTINF:-1 tvg-name="Viasat Explore (Ukraine) (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447" group-title="乌克兰·综合",Viasat Explore (Ukraine) (576p)
+#EXTINF:-1 tvg-name="Viasat Explore (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/f/f9/Viasat_Explore_2026_II.svg/revision/latest?cb=20260515082447" group-title="乌克兰·综合",Viasat Explore (576p)
 http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 #EXTINF:-1 tvg-name="XSport Ⓢ" tvg-logo="https://i.imgur.com/CHDcfrT.png" group-title="乌克兰·综合",XSport Ⓢ
 http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8

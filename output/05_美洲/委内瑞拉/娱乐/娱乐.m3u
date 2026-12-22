@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Aguacate TV (1080p)" tvg-logo="https://i.ibb.co/wpWBsgf/IMG-20230705-154622.jpg" group-title="委内瑞拉·娱乐",Aguacate TV (1080p)
 https://stream.aguacatetv.com:3949/hybrid/play.m3u8
-#EXTINF:-1 tvg-name="Inter TV (Venezuela) (1080p)" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg" group-title="委内瑞拉·娱乐",Inter TV (Venezuela) (1080p)
+#EXTINF:-1 tvg-name="Inter TV (1080p)" tvg-logo="https://i.ibb.co/HG2DM8G/IMG-20230705-153952.jpg" group-title="委内瑞拉·娱乐",Inter TV (1080p)
 https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="Mas Talk (1080p)" tvg-logo="https://i.imgur.com/unE2LGz.jpg" group-title="委内瑞拉·娱乐",Mas Talk (1080p)
 https://vod2live.univtec.com/manifest/89290956-94ab-4950-accb-a54bbd7e176f.m3u8

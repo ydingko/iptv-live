@@ -1,6 +1,6 @@
 印度·宗教,#genre#
 Aastha HD (720p),https://aasthaott.akamaized.net/110923/smil:aasthatv.smil/index.m3u8
-Anand TV (India) (1080p),https://live.legitpro.co.in/anandtv/index.m3u8
+Anand TV (1080p),https://live.legitpro.co.in/anandtv/index.m3u8
 Angel TV (1080p),http://janya-digimix.akamaized.net/vglive-sk-394914/india/ngrp:angelindia_all/playlist.m3u8
 Bhagyam TV (1080p),https://ott.bhagyam.net/hls/bhagyamweb/index-1409148900-now.m3u8
 Bhakti Play (1080p),https://cc-pisq3rszc5kpz.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pisq3rszc5kpz/OTM/OTM_BhaktiFlix-SCTE_SAMSUNG/playlist.m3u8
@@ -14,14 +14,14 @@ Joy TV (1080p),https://ktismaservers.in:3412/live/joytvlive.m3u8
 Knock Bhakti (1080p),https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
 Mahaa Bhakti (1080p),https://mumbai-edge.smartplaytv.in/MahaBhakthi/index.m3u8
 Mahimai TV (1080p),https://ktismaservers.in:3161/live/mahimaitvlive.m3u8
-Mercy TV (India) (1080p),https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
+Mercy TV (1080p),https://5dd3981940faa.streamlock.net/mercytv/mercytv/playlist.m3u8
 Nijam TV (1080p),https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
 PMC Telugu (1080p),https://mumbai-edge.smartplaytv.in/PMC/index.m3u8
 PTC Simran (1080p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
 SVBC 2 (1080p),https://player.mslivestream.net/tamil/ac206e74d75b285755ee4924df87d951.sdp/playlist.m3u8
 SVBC 4 (1080p),https://player.mslivestream.net/mslive/13a2927187b9700ae7ea82d7841d5b68.sdp/playlist.m3u8
 SVBC (1080p),https://player.mslivestream.net/telugu/5d076e5c3d34cb8bb08e54a4bb7e223e.sdp/playlist.m3u8
-Salvation TV (India) (1080p),https://ktismaservers.in:3902/live/salvationtvlive.m3u8
+Salvation TV (1080p),https://ktismaservers.in:3902/live/salvationtvlive.m3u8
 Sanskar UK (1080p),https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8
 Sanskar USA (1080p),https://d2netiedy8cz3x.cloudfront.net/out/v1/9bf6fa4ac8d6432cb98da13b121ba3c2/index.m3u8
 Satsang TV (1080p),https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/index.m3u8
@@ -64,7 +64,7 @@ Harvest TV Keralam (720p),https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglis
 Hosanna TV (720p),https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
 Jinvani Channel (720p),https://cdn.pishow.tv/ott/live/989/master.m3u8
 Lakshya TV (720p),https://yuppnimrestreammum.akamaized.net/181224/smil:lakshyatv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-Life TV (India) (720p),https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
+Life TV (720p),https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8
 Nanaksar Live (720p),https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8
 Padharo SA (720p),https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 Powervision TV (720p),https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
@@ -74,7 +74,7 @@ Sadhna (720p),https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.str
 Sadvidya TV (720p),https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8
 Shree Hazur Sahibji (720p),https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 Shree Sanatan TV (720p),http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
-Sindh TV (India) (720p),https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
+Sindh TV (720p),https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 Sivan Temple TV (720p),https://yuppnimresmum.akamaized.net/120723/smil:sivantempletv.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 Subhavaartha TV (720p),https://2mk9qae4rwyb-hls-live.wmncdn.net/shubhavartha/live.stream/playlist.m3u8
 Valam TV (720p),http://cabletv.valamtv.in/hls/stream0.m3u8

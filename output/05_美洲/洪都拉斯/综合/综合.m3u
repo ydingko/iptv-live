@@ -3,9 +3,9 @@
 https://novacasthd.com/hls/azatvhn/index.m3u8
 #EXTINF:-1 tvg-name="CHTV (1080p)" tvg-logo="https://i.imgur.com/QLQgwc6.png" group-title="洪都拉斯·综合",CHTV (1080p)
 https://viewhn.com/chtv/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal 11 (Honduras) (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/Sht2Rd4.png" group-title="洪都拉斯·综合",Canal 11 (Honduras) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-name="Canal 11 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/Sht2Rd4.png" group-title="洪都拉斯·综合",Canal 11 (1080p) [Not 24/7]
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Globo TV (Honduras) (1080p)" tvg-logo="https://i.imgur.com/hxGvZ77.png" group-title="洪都拉斯·综合",Globo TV (Honduras) (1080p)
+#EXTINF:-1 tvg-name="Globo TV (1080p)" tvg-logo="https://i.imgur.com/hxGvZ77.png" group-title="洪都拉斯·综合",Globo TV (1080p)
 https://stream.condoristream.com/live/g2pFZAuNDeqeDdDBr7PEqngdC7TzxFWl/index.m3u8
 #EXTINF:-1 tvg-name="Litoral Atlantico HD (720p)" tvg-logo="https://i.imgur.com/UXsgEPX.png" group-title="洪都拉斯·综合",Litoral Atlantico HD (720p)
 https://cdn4.streamgato.us:3595/live/litoralhdlive.m3u8
@@ -38,7 +38,7 @@ https://5e85d90130e77.streamlock.net/6028/6028/playlist.m3u8
 https://5e85d90130e77.streamlock.net/6014/6014/playlist.m3u8
 #EXTINF:-1 tvg-name="Television Olanchana (1080p)" tvg-logo="https://i.imgur.com/8LnLEQz.png" group-title="洪都拉斯·综合",Television Olanchana (1080p)
 https://viewhn.com/canal30/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Tigo Sports (Honduras) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="洪都拉斯·综合",Tigo Sports (Honduras) (1080p)
+#EXTINF:-1 tvg-name="Tigo Sports (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/960px-Tigo_Sports_2025.png" group-title="洪都拉斯·综合",Tigo Sports (1080p)
 http://186.33.57.100:8000/play/a2r7/index.m3u8
 #EXTINF:-1 tvg-name="Alsacias Television (720p)" tvg-logo="https://i.imgur.com/SbuD1UW.png" group-title="洪都拉斯·综合",Alsacias Television (720p)
 https://s.emisoras.tv:8081/atv/index.m3u8
@@ -68,7 +68,7 @@ https://stream.oursnetworktv.com/latin/telaVision/playlist.m3u8
 https://cloud2.streaminglivehd.com:1936/8224/8224/playlist.m3u8
 #EXTINF:-1 tvg-name="Television Comayagua Canal 40 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/uDLhsDM.png" group-title="洪都拉斯·综合",Television Comayagua Canal 40 (720p) [Not 24/7]
 https://mediacp.us:8081/8034/index.m3u8
-#EXTINF:-1 tvg-name="VTV (Honduras) (720p)" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="洪都拉斯·综合",VTV (Honduras) (720p)
+#EXTINF:-1 tvg-name="VTV (720p)" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="洪都拉斯·综合",VTV (720p)
 https://streaming.onnethn.com/VTV/playlist.m3u8
 #EXTINF:-1 tvg-name="Alfa & Omega Vision (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/4BSKCQT.png" group-title="洪都拉斯·综合",Alfa & Omega Vision (480p) [Not 24/7]
 https://srv.panelcast.net/dorian/dorian/playlist.m3u8

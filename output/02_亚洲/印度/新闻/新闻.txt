@@ -1,6 +1,6 @@
 印度·新闻,#genre#
 9 Plus News (1080p),https://stream.ottlive.co.in/9plusnews/index.m3u8
-ABC News (India) (1080p),https://stream.ottlive.co.in/abcnews/index.m3u8
+ABC News (1080p),https://stream.ottlive.co.in/abcnews/index.m3u8
 ABN Andhra Jyoti (1080p),https://stream.ottlive.co.in/abnandhrajyothycdn/index.m3u8
 ABP Ananda (1080p),https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 ABP Asmita (1080p),https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/asmita-livetv/master.m3u8
@@ -139,7 +139,7 @@ Anjali TV (720p),https://mumbai-edge.smartplaytv.in/AnjaliTV/index.m3u8
 Asianet Suvarna News (720p),https://asianet-prasarbharati.vgcdn.net/out/v1/bd05c931d9d94d288bbe455cc0f7e229/playlist.m3u8
 Awaaz India TV (720p) [Not 24/7],https://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 BHI Channel (720p),https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8
-BSTV (India) (720p),https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
+BSTV (720p),https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 BT TV (720p),https://feeds.intoday.in/bttv/itgd.m3u8
 Bangla Jago (720p),https://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8
 Bharat AtoZ (720p),https://live.ekamraott.com/4tv/bharata2z/index.m3u8
@@ -148,7 +148,7 @@ Cnews Bharat (720p),https://legitpro.co.in/cnews/cnews/index.fmp4.m3u8
 Gem TV (720p),https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
 Global India (720p),https://server.livelegitpro.in/globalindiatv/globalindiatv/video.m3u8
 Globe TV (720p),https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8
-HMTV (India) (720p),https://cdn.pishow.tv/ott/live/280/master.m3u8
+HMTV (720p),https://cdn.pishow.tv/ott/live/280/master.m3u8
 Headlines Tripura (720p),https://distro.ottlive.co.in/headlinestripura/headlinestripura/index.m3u8
 INews (720p),https://cdn.pishow.tv/ott/live/411/master.m3u8
 Ind 24 (720p),https://livestream.jswk.online/ind24/live/index.m3u8
@@ -163,7 +163,7 @@ Media One (720p),https://cdn.pishow.tv/ott/live/1481/master.m3u8
 Mirror Now (720p),https://dai.google.com/linear/hls/event/ClPOullTQky5vGPf7fMZ8g/master.m3u8
 NDTV 24x7 (720p),https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/NDTV24x7.m3u8
 Nation News (720p),https://server.playontv.in/nationnews/index.m3u8
-News 24 (India) (720p),https://stream.ottlive.co.in/news24/index.m3u8
+News 24 (720p),https://stream.ottlive.co.in/news24/index.m3u8
 News J (720p) [Not 24/7],https://cdn.pishow.tv/ott/live/1279/master.m3u8
 News State Maharashtra Goa (720p),https://prasarbharti-nn.vidgyor.com/nntv/nnbrjh/index.m3u8
 News TV India (720p),https://streamlive.livebox.co.in/NewsTVIndiahls/live.m3u8
@@ -245,7 +245,7 @@ NewsX World (576p),https://cdn.pishow.tv/ott/live/1049/master.m3u8
 Non Stop Bharat (576p),https://mumt07.tangotv.in/zHjX9OFlCHAUKASTV/index.m3u8
 Only Bharat (576p),https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8
 Polimer News (576p),https://cdn.pishow.tv/ott/live/1245/master.m3u8
-Power TV (India) (576p),https://cdn.pishow.tv/ott/live/247/master.m3u8
+Power TV (576p),https://cdn.pishow.tv/ott/live/247/master.m3u8
 Prag News (576p),https://d1msejlow1t3l4.cloudfront.net/fta/pragnews/playlist.m3u8
 Pratham Khabar 24x7 (576p),https://livelegitpro.in/hls2/newstime/index.m3u8
 Pratham News (576p),https://mumt03.tangotv.in/Dsly5z3HPRATHAMNEWS/index.m3u8

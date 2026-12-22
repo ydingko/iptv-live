@@ -23,11 +23,11 @@ https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8
 #EXTINF:-1 tvg-name="Mixkurdy (1080p)" tvg-logo="https://i.imgur.com/WHeH5i7.png" group-title="伊拉克·综合",Mixkurdy (1080p)
 https://avr.host247.net/live/Mix-kurdy/playlist.m3u8
-#EXTINF:-1 tvg-name="UTV (Iraq) (1080p)" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="伊拉克·综合",UTV (Iraq) (1080p)
+#EXTINF:-1 tvg-name="UTV (1080p)" tvg-logo="https://i.imgur.com/9qFHjnu.png" group-title="伊拉克·综合",UTV (1080p)
 https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8
 #EXTINF:-1 tvg-name="Waar TV (1080p)" tvg-logo="https://i.imgur.com/rK0y02d.png" group-title="伊拉克·综合",Waar TV (1080p)
 https://hlspackager.akamaized.net/live/DB/WAAR_HD/HLS/WAAR_HD.m3u8
-#EXTINF:-1 tvg-name="Zagros TV (Iraq) (1080p)" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="伊拉克·综合",Zagros TV (Iraq) (1080p)
+#EXTINF:-1 tvg-name="Zagros TV (1080p)" tvg-logo="https://i.imgur.com/9Mspf32.png" group-title="伊拉克·综合",Zagros TV (1080p)
 https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8
 #EXTINF:-1 tvg-name="Afarin TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/6MnXD7g.png" group-title="伊拉克·综合",Afarin TV (720p) [Not 24/7]
 https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8

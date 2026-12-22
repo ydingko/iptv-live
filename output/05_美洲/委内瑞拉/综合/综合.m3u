@@ -32,7 +32,7 @@ https://cdnbarinas.tvzamora.com/vtv/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 #EXTINF:-1 tvg-name="eSports Max TV (1080p)" tvg-logo="https://i.imgur.com/OprRgQN.png" group-title="委内瑞拉·综合",eSports Max TV (1080p)
 https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-#EXTINF:-1 tvg-name="ANTV (Venezuela) (720p)" tvg-logo="https://i.imgur.com/Qm88HT0.png" group-title="委内瑞拉·综合",ANTV (Venezuela) (720p)
+#EXTINF:-1 tvg-name="ANTV (720p)" tvg-logo="https://i.imgur.com/Qm88HT0.png" group-title="委内瑞拉·综合",ANTV (720p)
 http://181.78.8.199:8000/play/a0fo/index.m3u8
 #EXTINF:-1 tvg-name="Barinas TV (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/D7bLHGB/1575-Barinas-TV.png" group-title="委内瑞拉·综合",Barinas TV (720p) [Not 24/7]
 https://vcp13.myplaytv.com/barinastv/barinastv/playlist.m3u8
@@ -44,7 +44,7 @@ https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
 #EXTINF:-1 tvg-name="Oasis Television (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/TEr1U90.png" group-title="委内瑞拉·综合",Oasis Television (720p) [Not 24/7]
 http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
-#EXTINF:-1 tvg-name="Siembra TV (Venezuela) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="委内瑞拉·综合",Siembra TV (Venezuela) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="Siembra TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/zRX91Xr.png" group-title="委内瑞拉·综合",Siembra TV (720p) [Not 24/7]
 https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 #EXTINF:-1 tvg-name="Somos TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/jOroeJZ.png" group-title="委内瑞拉·综合",Somos TV (720p) [Not 24/7]
 https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
@@ -56,7 +56,7 @@ https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Familia (720p)" tvg-logo="https://i.imgur.com/A3bU5e7.png" group-title="委内瑞拉·综合",TV Familia (720p)
 https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8
-#EXTINF:-1 tvg-name="TVS (Venezuela) (720p)" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="委内瑞拉·综合",TVS (Venezuela) (720p)
+#EXTINF:-1 tvg-name="TVS (720p)" tvg-logo="https://i.imgur.com/J8ztiAN.png" group-title="委内瑞拉·综合",TVS (720p)
 https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 #EXTINF:-1 tvg-name="Telebocono (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YDE4Jsi.jpg" group-title="委内瑞拉·综合",Telebocono (720p) [Not 24/7]
 https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
@@ -104,13 +104,13 @@ https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 #EXTINF:-1 tvg-name="TAM TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/56/Logo_TAM.png" group-title="委内瑞拉·综合",TAM TV
 https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
-#EXTINF:-1 tvg-name="TRT (Venezuela) (410p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="委内瑞拉·综合",TRT (Venezuela) (410p) [Not 24/7]
+#EXTINF:-1 tvg-name="TRT (410p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Canal_trt_logo.PNG" group-title="委内瑞拉·综合",TRT (410p) [Not 24/7]
 https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 #EXTINF:-1 tvg-name="TV FANB (576p)" tvg-logo="https://i.imgur.com/yaEyv29.png" group-title="委内瑞拉·综合",TV FANB (576p)
 http://200.59.191.177:8000/play/a0le/index.m3u8
 #EXTINF:-1 tvg-name="TeleAragua (480p)" tvg-logo="https://i.imgur.com/jPzcb2S.png" group-title="委内瑞拉·综合",TeleAragua (480p)
 http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
-#EXTINF:-1 tvg-name="Telecentro (Venezuela) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="委内瑞拉·综合",Telecentro (Venezuela) (480p) [Not 24/7]
+#EXTINF:-1 tvg-name="Telecentro (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/QtRNfaj.png" group-title="委内瑞拉·综合",Telecentro (480p) [Not 24/7]
 https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 #EXTINF:-1 tvg-name="Teleguarico (1280p)" tvg-logo="https://i.imgur.com/omZQfq0.jpeg" group-title="委内瑞拉·综合",Teleguarico (1280p)
 #EXTVLCOPT:http-referrer=https://teleguarico.com/

@@ -13,7 +13,7 @@ https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/HRT4/default/index.mpd
 https://stream.cmctv.hr:49998/kit/live.m3u8
 #EXTINF:-1 tvg-name="Libertas TV (1080p)" tvg-logo="https://i.imgur.com/4R4fhbd.png" group-title="克罗地亚·综合",Libertas TV (1080p)
 https://stream.luci.xyz/hls/LTV.m3u8
-#EXTINF:-1 tvg-name="National Geographic (Croatia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="克罗地亚·综合",National Geographic (Croatia) (1080p)
+#EXTINF:-1 tvg-name="National Geographic (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="克罗地亚·综合",National Geographic (1080p)
 http://176.61.157.250/NationalGeographic/index.m3u8
 #EXTINF:-1 tvg-name="Nova TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Nova_TV_Croatia_logo.png/960px-Nova_TV_Croatia_logo.png" group-title="克罗地亚·综合",Nova TV (1080p)
 http://176.61.157.250/NovaTV/index.m3u8
@@ -27,11 +27,11 @@ https://hls.shift.tv/live/shifttv/playlist.m3u8
 http://85.94.67.158/TVZAPAD/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="Diadora TV (720p)" tvg-logo="https://i.imgur.com/qZzsASl.png" group-title="克罗地亚·综合",Diadora TV (720p)
 https://diadoratv.stream/live/diadora/playlist.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon (Croatia) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="克罗地亚·综合",Nickelodeon (Croatia) (720p)
+#EXTINF:-1 tvg-name="Nickelodeon (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Nickelodeon_2009_logo.svg/960px-Nickelodeon_2009_logo.svg.png" group-title="克罗地亚·综合",Nickelodeon (720p)
 http://5.175.174.49:1234/stream/maxtvhr/nickelodeonhr/master.m3u8
-#EXTINF:-1 tvg-name="OTV (Croatia) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/67zVdu2.png" group-title="克罗地亚·综合",OTV (Croatia) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="OTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/67zVdu2.png" group-title="克罗地亚·综合",OTV (720p) [Not 24/7]
 https://stream.agatin.hr:3559/live/otvlive.m3u8
-#EXTINF:-1 tvg-name="STV (Croatia) (720p)" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="克罗地亚·综合",STV (Croatia) (720p)
+#EXTINF:-1 tvg-name="STV (720p)" tvg-logo="https://i.imgur.com/Z3yRl17.png" group-title="克罗地亚·综合",STV (720p)
 http://89.201.163.244:8080/hls/hdmi.m3u8
 #EXTINF:-1 tvg-name="TV Jadran (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/UWMHnOG.png" group-title="克罗地亚·综合",TV Jadran (720p) [Not 24/7]
 https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
@@ -66,7 +66,7 @@ https://178.253.194.105/klasiktv/playlist.m3u8
 https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0722b0475870.m3u8
 #EXTINF:-1 tvg-name="N1 Hrvatska" tvg-logo="https://i.imgur.com/qcD1OOZ.png" group-title="克罗地亚·综合",N1 Hrvatska
 https://best-str.umn.cdn.united.cloud/stream?stream=sp1400&sp=n1info&channel=n1hrv&u=n1info&p=n1Sh4redSecre7iNf0&player=m3u8
-#EXTINF:-1 tvg-name="Nick Jr. (Croatia) (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="克罗地亚·综合",Nick Jr. (Croatia) (576p)
+#EXTINF:-1 tvg-name="Nick Jr. (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png" group-title="克罗地亚·综合",Nick Jr. (576p)
 http://5.175.174.49:1234/stream/maxtvhr/nickjrhr/master.m3u8
 #EXTINF:-1 tvg-name="Nicktoons Adria (528p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d8/Nicktoons_UK_Logo_2014.png" group-title="克罗地亚·综合",Nicktoons Adria (528p)
 http://5.175.174.49:1234/stream/maxtvhr/nicktoonshr-1/master.m3u8

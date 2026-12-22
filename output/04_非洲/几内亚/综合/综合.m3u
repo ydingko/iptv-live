@@ -13,7 +13,7 @@ https://playtv4k.live/live/ibmsoultv/index.m3u8
 https://broadlio.com/hls/tv/kaback-tv.m3u8
 #EXTINF:-1 tvg-name="Kalac TV (1080p)" tvg-logo="https://i.imgur.com/FgKJiHZ.png" group-title="几内亚·综合",Kalac TV (1080p)
 https://edge13.vedge.infomaniak.com/livecast/ik:kalactv/chunklist_w280736538.m3u8
-#EXTINF:-1 tvg-name="ATV (Guinea) (400p) [Not 24/7]" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="几内亚·综合",ATV (Guinea) (400p) [Not 24/7]
+#EXTINF:-1 tvg-name="ATV (400p) [Not 24/7]" tvg-logo="https://i.imgur.com/YkJPCfR.jpeg" group-title="几内亚·综合",ATV (400p) [Not 24/7]
 https://guineetvdirect.online:3320/live/atvguineelive.m3u8
 #EXTINF:-1 tvg-name="Afrik Info TV" tvg-logo="https://i.imgur.com/hz2LOD8.jpeg" group-title="几内亚·综合",Afrik Info TV
 https://kali.vdopanel.com:3119/hybrid/play.m3u8

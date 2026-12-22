@@ -58,7 +58,7 @@ TV38 Sudost-Niedersachen (1080p),https://h057.video-stream-hosting.de/tv38-live/
 TV Ingolstadt (1080p),https://stream01.welocal.stream/stream/fhd-tvingolstadt_44349/ngrp:stream_all/playlist.m3u8
 TV Mainfranken (1080p) [Not 24/7],https://tvtouringw.iptv-playoutcenter.de/tvtouringw/tvtouringw.stream_1/playlist.m3u8
 TV Oberfranken (1080p) [Not 24/7],https://tvoberfranken.iptv-playoutcenter.de/tvoberfranken/tvoberfranken.stream_1/playlist.m3u8
-TVA (Germany) (1080p) [Not 24/7],https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
+TVA (1080p) [Not 24/7],https://tvaktuellr.iptv-playoutcenter.de/tvaktuellr/tvaktuellr.stream_1/playlist.m3u8
 Tide TV (1080p),https://5889e7d0d6e28.streamlock.net/tide-live/_definst_/smil:livestream.smil/playlist.m3u8
 ZDF HD (540p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdf/live.livx/playlist.m3u8
 ZDFneo (1080p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfneo/live.livx/playlist.m3u8
@@ -73,7 +73,7 @@ ANIMAL KINGDOM (720p),https://cdn6.goprimetime.info/feed/202306140918/LC18/index
 BR Fernsehen (720p),https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 Bibel TV (720p),https://bibint01.iptv-playoutcenter.de/bibint01/bibint01.stream_all/playlist.m3u8
 Bibel TV Impuls (720p),https://bibeltv02.iptv-playoutcenter.de/bibeltv02/bibeltv02.stream_1/playlist.m3u8
-Juwelo (Germany) (720p),https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
+Juwelo (720p),https://sdn-global-live-streaming-packager-cache.3qsdn.com/7441/7441_264_live.m3u8
 KaufBei TV (720p),https://elephant.t62a.com/hls/8103/index.m3u8
 Motorvision+ (720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/motorvision_en/live.livx/playlist.m3u8
 NDR Fernsehen (720p),https://mcdn.ndr.de/ndr/hls/ndr_fs/ndr_hh/master.m3u8
@@ -90,7 +90,7 @@ OK Kassel (720p) [Geo-blocked],https://s.ok54.de/mok-ks/kassel/playlist.m3u8
 OK Trier (720p) [Geo-blocked],https://s.ok54.de/ott/webstream/playlist.m3u8
 OK-TV Ludwigshafen (720p) [Geo-blocked],https://s.ok54.de/oklu/livestream/playlist.m3u8
 Pluto TV Dating (720p),https://jmp2.uk/plu-682318568e6c0f2f6c6e0038.m3u8
-QVC (Germany) (720p),https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
+QVC (720p),https://qvcde-live.akamaized.net/hls/live/2097104/qvc/master.m3u8
 SR Fernsehen (720p),https://srfs.akamaized.net/hls/live/689649/srfsgeo/index.m3u8
 SWR 3 Visual Radio (720p),https://swrswr3vr-hls.akamaized.net/hls/live/2018683/swr3vr/master.m3u8
 SWR Fernsehen Baden-Wurttemberg (720p) [Geo-blocked],https://swrbwd-hls.akamaized.net/hls/live/2018672/swrbwd/master.m3u8
@@ -115,7 +115,6 @@ ZDFinfo (720p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/zdfinfo/live.liv
 labor14 (720p),https://5acade5fc0c29.streamlock.net/OKGera/tmbz_live_high.stream/playlist.m3u8
 phoenix (720p) [Geo-blocked],https://zdf-hls-19.akamaized.net/hls/live/2016502/de/high/master.m3u8
 tagesschau24 (720p),https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
-1-2-3.tv (270p),https://123tv-mx1.flex-cdn.net/index.m3u8
 3sat,https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
 3sat Ⓖ,https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
 90210,https://jmp2.uk/plu-65a67dd13af63d0008257f17.m3u8
@@ -123,16 +122,16 @@ ARD Alpha Ⓖ,https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
 ARTE Ⓖ,https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/index.m3u8
 Alle hassen Chris,https://jmp2.uk/plu-622f6e1e2792150007e0b2ff.m3u8
 Aristo TV (360p),https://ma.anixa.tv/clips/stream/aristo/index.m3u8
-Awkward (Germany),https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
+Awkward,https://jmp2.uk/plu-62bc1784120ba80007935aaa.m3u8
 BR Nord Ⓖ,https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
 BR Süd Ⓖ,https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
-Becker (Germany),https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
+Becker,https://jmp2.uk/plu-630348a54c48ce00077eb6c7.m3u8
 CC Pluto TV,https://jmp2.uk/plu-5d4947590ba40f75dc29c26b.m3u8
 CSI: Crime Scene Investigation,https://jmp2.uk/plu-6304f8d5ffb61000071ab478.m3u8
 Cagney & Lacey,https://jmp2.uk/plu-6960c5a906d76f50db2816dc.m3u8
 Cin Cin,https://jmp2.uk/plu-65cb78b83a116800079e2e35.m3u8
 Comedia a lo bestia de Pluto TV,https://jmp2.uk/plu-68de3db35fc0afe85de0b843.m3u8
-Comedy Central (Germany),https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
+Comedy Central,https://ma.anixa.tv/clips/stream/comedy_central/playlist.php
 DELUXE MUSIC,https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 DELUXE MUSIC DANCE BY KONTOR,https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
 DELUXE MUSIC RAP,https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
@@ -173,7 +172,7 @@ Pluto TV Deutsche Comedy,https://jmp2.uk/plu-6672f49f61a39900089db68e.m3u8
 Pluto TV Horror-Serien,https://jmp2.uk/plu-67ff7d9c7fc25e0e72451bc9.m3u8
 Pluto TV Investigation,https://jmp2.uk/plu-63808dc806aa4700075f319a.m3u8
 Pluto TV K-Drama,https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8
-Pluto TV Motor (Germany),https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
+Pluto TV Motor,https://jmp2.uk/plu-6080345ebb49b90007ce0baf.m3u8
 Pluto TV Polar,https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8
 Pluto TV Polizeiserien,https://jmp2.uk/plu-64be64445dc166000899ce75.m3u8
 Pluto TV Scherzi e risate,https://jmp2.uk/plu-609404b0a8ec810007d8de9d.m3u8
@@ -189,11 +188,11 @@ Pluto TV Sitcoms GB,https://jmp2.uk/plu-62f53dc6ee9a0400071dc22b.m3u8
 Pluto TV Telenovelas Clasicas,https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8
 Pluto TV Western Serien,https://jmp2.uk/plu-682453215c646751955e1204.m3u8
 ProSieben Maxx (576p),https://wer.hopslan.com/pro7maxxX/index.m3u8
-QVC Style (Germany) (540p),https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
+QVC Style (540p),https://qvcde-live.akamaized.net/hls/live/2097104/qby/master.m3u8
 QVC Zwei (540p),https://qvcde-live.akamaized.net/hls/live/2097104/qps/master.m3u8
 RBB Berlin Ⓖ,https://rbb-hls-berlin.akamaized.net/hls/live/2017824/rbb_berlin/master.m3u8
 RBB Brandenburg Ⓖ,https://rbb-hls-brandenburg.akamaized.net/hls/live/2017825/rbb_brandenburg/master.m3u8
-RTL (Germany),https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
+RTL,https://dash4.antik.sk/live/test_rtl_ger_tizen/playlist.m3u8
 RTL Zwei,https://dash4.antik.sk/live/test_rtl_zwei_tizen/playlist.m3u8
 RTL Zwei Schweiz (540p),https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rtlzwei_ch/live.livx/playlist.m3u8
 RTLup (576p),https://wer.hopslan.com/2/index.m3u8
@@ -227,7 +226,7 @@ ZDF Ⓖ,http://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
 ZDFinfo Ⓖ,https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
 ZDFneo Ⓖ,https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Undefined",TVRUS,http://213.91.179.28:8000/play/a082
-like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Series",AXN White (Germany),http://46.244.99.71:8181/stream/50/index.m3u8
+like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="Series",AXN White,http://46.244.99.71:8181/stream/50/index.m3u8
 n-tv,https://dash4.antik.sk/live/test_ntv_tizen/playlist.m3u8
 rbb Fernsehen,https://dash2.antik.sk/live/test_rbb_tizen/playlist.m3u8
 sixx,https://dash4.antik.sk/live/test_sixx_tizen/playlist.m3u8

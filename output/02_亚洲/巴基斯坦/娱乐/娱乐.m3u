@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="ATV (Pakistan) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/83/Atv_pakistan.PNG" group-title="巴基斯坦·娱乐",ATV (Pakistan) (1080p)
+#EXTINF:-1 tvg-name="ATV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/83/Atv_pakistan.PNG" group-title="巴基斯坦·娱乐",ATV (1080p)
 http://115.42.65.142:9981/stream/channelid/299762256
 #EXTINF:-1 tvg-name="AVT Khyber (1080p)" tvg-logo="https://i.imgur.com/FqkABWT.png" group-title="巴基斯坦·娱乐",AVT Khyber (1080p)
 http://115.42.65.142:9981/stream/channelid/1380586642

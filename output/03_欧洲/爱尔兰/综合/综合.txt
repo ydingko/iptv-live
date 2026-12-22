@@ -9,7 +9,7 @@ Oireachtas TV Committee Room 3 (720p),https://d33zah5htxvoxb.cloudfront.net/el/l
 Oireachtas TV Committee Room 4 (720p),https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
 Oireachtas TV Dail Eireann (720p),https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8
 Oireachtas TV Seanad Eireann (720p),https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
-Premier Sports 2 (Ireland) (720p),http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
+Premier Sports 2 (720p),http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 98FM,https://live-bauerie.sharp-stream.com/98
 Classic Hits,https://live-bauerie.sharp-stream.com/CLASSIC
 Cula4 (576p) [Not 24/7],http://41.180.140.146:4200/bysid/2106

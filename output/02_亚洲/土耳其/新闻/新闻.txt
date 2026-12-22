@@ -18,11 +18,11 @@ Guneydogu TV (720p),https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8
 Haber61 TV (720p) [Not 24/7],https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8
 Haber Global (720p) [Not 24/7],https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8
 Haberturk TV (720p) [Not 24/7],https://tv.ensonhaber.com/haberturk/haberturk.m3u8
-Life TV (Turkiye) (720p) [Not 24/7],https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
+Life TV (720p) [Not 24/7],https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
 OlayTurk TV (720p) [Geo-blocked],https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
 TGRT Haber (720p),https://canli.tgrthaber.com/tgrt.m3u8
 TRT Haber (720p),https://tv-trthaber.medya.trt.com.tr/master.m3u8
 TRT World (720p),https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
-AS TV (Turkiye) (900p),https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
+AS TV (900p),https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
 Almahriah TV (576p),https://starmenajo.com/hls/almahriah/index.m3u8
 TRT World Ⓨ,https://www.youtube.com/channel/UC7fWeaHhqgM4Ry-RMpM2YYw/live

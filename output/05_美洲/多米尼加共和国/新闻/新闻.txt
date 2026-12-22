@@ -7,7 +7,7 @@ Television del Este (1080p) [Not 24/7],https://edge.essastream.com/televisiondel
 Hermanas Mirabal TV (720p) [Not 24/7],https://fox.hostlagarto.com:8081/hmtv/index.m3u8
 Noticias 16 (720p) [Not 24/7],https://edge.essastream.com/noticias16/playlist.m3u8
 RNN (720p) [Not 24/7],https://live.obitv.com.do/canal27.m3u8
-TVN24 (Dominican Republic) (720p) [Not 24/7],https://edge.essastream.com/vozzmedia/index.m3u8
+TVN24 (720p) [Not 24/7],https://edge.essastream.com/vozzmedia/index.m3u8
 Acento TV,https://acentotv01.streamprolive.com/hls/live.m3u8
 Citrico TV (480p) [Not 24/7],https://edge.essastream.com/citricotv/playlist.m3u8
 De Ultimo Minuto TV,https://soportedvb.click:3620/live/deultimominutomedialive.m3u8

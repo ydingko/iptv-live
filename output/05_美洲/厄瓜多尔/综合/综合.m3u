@@ -35,7 +35,7 @@ https://vd01.streaminghd.net.ar:3113/hybrid/play.m3u8
 http://186.33.57.100:8000/play/a2bd/index.m3u8
 #EXTINF:-1 tvg-name="TV Legislativa (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/3Y6Lp5l.png" group-title="厄瓜多尔·综合",TV Legislativa (1080p) [Not 24/7]
 https://streamingav.asambleanacional.gob.ec/hls/stream.m3u8
-#EXTINF:-1 tvg-name="TVC (Ecuador) (1080p)" tvg-logo="https://i.imgur.com/zhdIwlm.png" group-title="厄瓜多尔·综合",TVC (Ecuador) (1080p)
+#EXTINF:-1 tvg-name="TVC (1080p)" tvg-logo="https://i.imgur.com/zhdIwlm.png" group-title="厄瓜多尔·综合",TVC (1080p)
 http://186.33.57.100:8000/play/a19k/index.m3u8
 #EXTINF:-1 tvg-name="Teleamazonas (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Teleamazonas_Logo.png/960px-Teleamazonas_Logo.png" group-title="厄瓜多尔·综合",Teleamazonas (1080p)
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
@@ -69,11 +69,11 @@ https://cloudvideo.servers10.com:8081/8118/index.m3u8
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-name="Oromar TV+ (720p)" tvg-logo="https://oromartv.com/images/OTV400.png" group-title="厄瓜多尔·综合",Oromar TV+ (720p)
 https://stream.oromar.tv/hls/camriva/index.m3u8
-#EXTINF:-1 tvg-name="Plus TV (Ecuador) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="厄瓜多尔·综合",Plus TV (Ecuador) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="Plus TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/TZqOINg.png" group-title="厄瓜多尔·综合",Plus TV (720p) [Not 24/7]
 https://plustv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
 #EXTINF:-1 tvg-name="REY TV Canal 39 (720p)" tvg-logo="https://i.imgur.com/Vsa29Jx.jpeg" group-title="厄瓜多尔·综合",REY TV Canal 39 (720p)
 https://cloudvideo.servers10.com:8081/8064/index.m3u8
-#EXTINF:-1 tvg-name="RTV (Ecuador) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="厄瓜多尔·综合",RTV (Ecuador) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="RTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/DzxGHRZ.png" group-title="厄瓜多尔·综合",RTV (720p) [Not 24/7]
 https://sv72.ecuaradiotv.net/rtvhd/live/manifest.m3u8
 #EXTINF:-1 tvg-name="Radio America Estereo Ibarra (720p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="厄瓜多尔·综合",Radio America Estereo Ibarra (720p)
 https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8

@@ -15,19 +15,19 @@ Televen (1080p),http://38.134.250.110:8000/play/a02i/index.m3u8
 Venezolana de Television (1080p),https://cdnbarinas.tvzamora.com/vtv/index.m3u8
 Wata Vision (1080p),https://183.giatvcdn.com/giatv/giatv-watavision/watavision/chunks.m3u8
 eSports Max TV (1080p),https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8
-ANTV (Venezuela) (720p),http://181.78.8.199:8000/play/a0fo/index.m3u8
+ANTV (720p),http://181.78.8.199:8000/play/a0fo/index.m3u8
 Barinas TV (720p) [Not 24/7],https://vcp13.myplaytv.com/barinastv/barinastv/playlist.m3u8
 EXC TV (720p) [Not 24/7],https://vcp.myplaytv.com/explosioncreativa/explosioncreativa/playlist.m3u8
 Globovision (720p),https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 Monagas Vision (720p) [Not 24/7],https://cloud2.streaminglivehd.com:1936/monagasvision-2/monagasvision-2/playlist.m3u8
 Oasis Television (720p) [Not 24/7],http://vcp1.myplaytv.com/oasistv/oasistv/playlist.m3u8
-Siembra TV (Venezuela) (720p) [Not 24/7],https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
+Siembra TV (720p) [Not 24/7],https://cloud2.streaminglivehd.com:1936/siembratv/siembratv/playlist.m3u8
 Somos TV (720p) [Not 24/7],https://vcp3.myplaytv.com/somostv/somostv/playlist.m3u8
 Sun Channel (720p),http://168.196.127.137:6001/play/a06p/index.m3u8
 TNO Radio (720p),https://stmv1.srvstm.com/tnovideo1/tnovideo1/playlist.m3u8
 TV Andes (720p) [Not 24/7],https://vcp3.myplaytv.com/tvandes/tvandes/playlist.m3u8
 TV Familia (720p),https://cloudusa.streamingconnect.com/tvfamiliatvbox/tvfamiliaweb.m3u8
-TVS (Venezuela) (720p),https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
+TVS (720p),https://vcp10.myplaytv.com/tvs/tvs/playlist.m3u8
 Telebocono (720p) [Not 24/7],https://ssh101stream.ssh101.com/akamaissh101/ssh101/tcbstreaming/playlist.m3u8
 Torococo TV (720p) [Not 24/7],https://us.streaminghd.cl/torococotelevision/video.m3u8
 Tu TV (720p),https://astl-mainstr.qvixsolutions.com/asltvtu_ext/index.m3u8
@@ -51,10 +51,10 @@ Meridiano TV (576p),http://181.78.8.199:8000/play/a0fr/index.m3u8
 Portuguesa Television (480p) [Not 24/7],https://streamtv.intervenhosting.net:3789/live/portutvlive.m3u8
 PromarTV (576p),https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 TAM TV,https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8
-TRT (Venezuela) (410p) [Not 24/7],https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
+TRT (410p) [Not 24/7],https://vcp12.myplaytv.com/trt/trt/playlist.m3u8
 TV FANB (576p),http://200.59.191.177:8000/play/a0le/index.m3u8
 TeleAragua (480p),http://45.173.198.59:8080/hls/nginx3.m3u8?tla=
-Telecentro (Venezuela) (480p) [Not 24/7],https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
+Telecentro (480p) [Not 24/7],https://streamtv.intervenhosting.net:3531/live/telecentrovelive.m3u8
 Teleguarico (1280p),https://streaming5.globalhostla.com/rtplive/teleguarico/playlist.m3u8
 Telesur,https://raw.githubusercontent.com/BellezaEmporium/IPTV_Exception/master/channels/ve/telesur.m3u8
 Televen,http://181.78.8.199:8000/play/a09j/index.m3u8

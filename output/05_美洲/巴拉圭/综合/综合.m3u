@@ -32,11 +32,11 @@ https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.
 https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 #EXTINF:-1 tvg-name="Regional TV Yaguaron (1080p)" tvg-logo="https://i.imgur.com/iL5JnSy.jpeg" group-title="巴拉圭·综合",Regional TV Yaguaron (1080p)
 https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
-#EXTINF:-1 tvg-name="TV Camara (Paraguay) (1080p)" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" group-title="巴拉圭·综合",TV Camara (Paraguay) (1080p)
+#EXTINF:-1 tvg-name="TV Camara (1080p)" tvg-logo="https://i.imgur.com/8Jl0h8F.jpeg" group-title="巴拉圭·综合",TV Camara (1080p)
 http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 #EXTINF:-1 tvg-name="TV Canindeyu (1080p)" tvg-logo="https://i.imgur.com/cateqjx.jpeg" group-title="巴拉圭·综合",TV Canindeyu (1080p)
 https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
-#EXTINF:-1 tvg-name="Telefuturo (Paraguay) (1080p)" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="巴拉圭·综合",Telefuturo (Paraguay) (1080p)
+#EXTINF:-1 tvg-name="Telefuturo (1080p)" tvg-logo="https://i.imgur.com/6lVrFvb.png" group-title="巴拉圭·综合",Telefuturo (1080p)
 http://158.172.217.18:8000/play/a0ns/index.m3u8
 #EXTINF:-1 tvg-name="UniRadio TV (1080p)" tvg-logo="https://i.imgur.com/Co3YrU0.png" group-title="巴拉圭·综合",UniRadio TV (1080p)
 https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
@@ -88,7 +88,7 @@ http://45.170.130.224:8000/play/a036/index.m3u8?hls
 https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 #EXTINF:-1 tvg-name="TV Aire" tvg-logo="https://i.imgur.com/7gHFKPZ.png" group-title="巴拉圭·综合",TV Aire
 https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
-#EXTINF:-1 tvg-name="Trece (Paraguay)" tvg-logo="https://i.imgur.com/cgIv5QK.png" group-title="巴拉圭·综合",Trece (Paraguay)
+#EXTINF:-1 tvg-name="Trece" tvg-logo="https://i.imgur.com/cgIv5QK.png" group-title="巴拉圭·综合",Trece
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 #EXTINF:-1 tvg-name="Unicanal Ⓨ" tvg-logo="https://i.imgur.com/brlepuX.png" group-title="巴拉圭·综合",Unicanal Ⓨ
 https://www.youtube.com/@unicanalpy/live

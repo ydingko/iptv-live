@@ -35,7 +35,7 @@ CBC Television CFYK-DT (720p) [Geo-blocked],https://cbcrclinear-tor.akamaized.ne
 CHCO-TV (720p) [Geo-blocked],https://temp4.isilive.ca/live/CHCOTV/live/index.m3u8
 CPAC English (720p),https://d7z3qjdsxbwoq.cloudfront.net/groupa/live/f9809cea-1e07-47cd-a94d-2ddd3e1351db/live.isml/.m3u8
 CTV 2 Atlantic (720p),http://stream.cammonitorplus.net/1731/index.m3u8
-CTV (Canada) CFTO-DT (720p),http://stream.cammonitorplus.net/1712/index.m3u8
+CTV CFTO-DT (720p),http://stream.cammonitorplus.net/1712/index.m3u8
 Canada One (720p) [Not 24/7],http://cdn8.live247stream.com/canadaone/tv/playlist.m3u8
 Deshi TV (720p),https://deshitv.deshitv24.net/live/myStream/playlist.m3u8
 Gaunda Punjab TV (720p),http://cdn6.live247stream.com/gaundapunjab/tv/playlist.m3u8
@@ -83,13 +83,13 @@ Legislative Assembly of British Columbia Committee A,https://cdn3.wowza.com/5/Yl
 Legislative Assembly of Ontario,https://temp3.isilive.ca/live/_definst_/ontla/house-en/playlist.m3u8
 NACTV,https://stream2.pivotalelements.com/memfs/2d2e1038-9eb2-44df-a9b9-109de5752f3b_output_0.m3u8
 NTV,http://152.89.62.111:8080/nXyAiP3DNp/QgOuvocpGv/223012
-NTV (Canada) CJON-DT (480p),https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+NTV CJON-DT (480p),https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 NTV+,https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
 Noovo,https://pe-ak-lp04a-9c9media.akamaized.net/live/NOOVO/p/dash/00000001/f481c583dbd06b6c/manifest.mpd
 Savoir Média,https://hls.savoir.media/live/stream.m3u8
 Savoir media CFTU-DT (360p),https://hls.savoir.media/live/stream.m3u8
 TV5 Unis,http://23.133.220.149/Unis_TV/index.m3u8
-TVA (Canada) CFTM-DT [Geo-blocked],https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
+TVA CFTM-DT [Geo-blocked],https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 TVA Ⓖ,https://tvalive-dai01.akamaized.net/Content/HLS/Live/channel(575b93c5-be31-ee34-6285-14620fd14048)/index.m3u8
 The Weather Network,https://jmp2.uk/plu-63da370e2e477400081cf8b6.m3u8
 Télé Québec,https://bcovlive-a.akamaihd.net/575d86160eb143458d51f7ab187a4e68/us-east-1/6101674910001/playlist.m3u8

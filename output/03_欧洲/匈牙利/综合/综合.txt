@@ -1,6 +1,6 @@
 匈牙利·综合,#genre#
 Berente TV (1080p),https://stream.streaming4u.hu/BerenteTV/index.m3u8
-Duna World HD (1080p),http://edge01.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
+Duna World HD (1080p),http://edge02.cdn.omxx.net/live/hu/hu/unit/duna_world/index.m3u8
 Egyker TV (1080p),https://iptv01.eurocable.co.hu/EC-EGYKERTVHD/index.m3u8
 Hevizi TV (1080p),https://cloudfront44.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 Kapos TV (1080p),https://cloudfront63.lexanetwork.com:1344/relay01/livestream004.sdp/playlist.m3u8
@@ -16,14 +16,14 @@ TV Szentendre (1080p) [Geo-blocked],https://stream.streaming4u.hu/TVSzentendre/i
 Tatai TV (1080p),https://cloudfront44.lexanetwork.com:1344/relay01/broadcast006.sdp/playlist.m3u8
 Trimedio TV (1080p) [Geo-blocked],https://stream.streaming4u.hu/TriMedioTV/index.m3u8
 like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Outdoor",The Fishing & Hunting Channel HD,http://88.212.7.14/live/fishing_hun/index.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 (Hungary) HD,http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="News",M1 HD,http://88.212.7.14/live/test_m_1_hungary_1200_atk/playlist.m3u8
 Bajai TV (720p),https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 Csurgo TV (720p),https://cstv.medialivecdn.hu/csurgotv/27725804dc13aa23b3970414524d2dbf.sdp/playlist.m3u8
-DSTV (Hungary) (720p),http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
-DTV (Hungary) (720p) [Not 24/7],http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
+DSTV (720p),http://79.120.178.90:1935/dstv/dstvlive/playlist.m3u8
+DTV (720p) [Not 24/7],http://cloudfront44.lexanetwork.com:1732/hlsrelay003/hls/livestream.sdp.m3u8
 Daru TV (720p),https://5cd03f21c7193.streamlock.net/darutv/darutvlive/playlist.m3u8
 FIX TV (720p) [Not 24/7],https://fixhd.tv:8082/fix/1080i/playlist.m3u8
-Globo TV (Hungary) (720p) [Geo-blocked],https://stream.streaming4u.hu/GloboTV/index.m3u8
+Globo TV (720p) [Geo-blocked],https://stream.streaming4u.hu/GloboTV/index.m3u8
 Gran TV (720p),https://stream.medialive.hu/gran/grantvlive/playlist.m3u8
 Karcag TV (720p),https://cloudfront41.lexanetwork.com:1344/relay03/livestream003.sdp/playlist.m3u8
 Kiskoros TV (720p),https://5cd03f21c7193.streamlock.net/kiskorostv/korostvlive/playlist.m3u8
@@ -42,13 +42,13 @@ VTV Fuzesabony (720p) [Not 24/7],https://stream.nmih.hu:7962/live.m3u8
 90.9 Jazzy FM,https://budapest-cache-1.antik.sk/live/jazzy/index.m3u8
 AMC Ⓖ,http://141.94.193.53:80/AMC_HD/index.m3u8
 ATV,http://141.94.193.53:80/ATV_HD/index.m3u8
-ATV (Hungary) (160p),https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
+ATV (160p),https://streamservers.atv.hu/atvlive/atvstream_1_aac/playlist.m3u8
 ATV Spirit (360p),https://streamservers.atv.hu/atvliveedge/_definst_/atvstream_2_aac/playlist.m3u8
 AlföldTV,https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
-Animal Planet (Hungary),http://88.212.7.14/live/animal_hun/index.m3u8
+Animal Planet,http://88.212.7.14/live/animal_hun/index.m3u8
 Apostol TV,https://live.apostoltv.hu/live/playlist.m3u8
 Apostol TV (576p),https://live.apostoltv.hu/live/playlist.m3u8
-BTV (Hungary) (360p),https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
+BTV (360p),https://cloudfront44.lexanetwork.com:1344/freerelay/babolnatv.sdp/playlist.m3u8
 Bajai TV,https://cloudfront41.lexanetwork.com:1344/relay01/livestream002.sdp/playlist.m3u8
 Balaton TV,https://stream.iptvservice.eu/hls/balatontv.m3u8
 Balaton TV (432p),https://stream.iptvservice.eu/hls/balatontv.m3u8
@@ -57,7 +57,7 @@ Berente TV,https://stream.streaming4u.hu/BerenteTV/index.m3u8
 Budakalász Ⓨ,https://www.youtube.com/tvbudakalasz/live
 Budapest Europa Televizio (576p),https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 Budapest Európa TV,https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
-City TV (Hungary),https://citytv.hu/playlist.m3u8
+City TV,https://citytv.hu/playlist.m3u8
 CityTV (Belváros Lipótváros),https://citytv.hu/playlist.m3u8
 Cool,http://141.94.193.53:80/Cool_HD/index.m3u8
 DTV Ⓖ,https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
@@ -76,7 +76,7 @@ Fehervar TV (360p),https://cloudfront44.lexanetwork.com:1344/freerelay/fehervart
 FehérvárTV,https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE046.sdp/playlist.m3u8
 Film4 Ⓖ,http://141.94.193.53:80/Film4_HD/index.m3u8
 Film+,http://141.94.193.53:80/Film+_HD/index.m3u8
-Food Network (Hungary),http://88.212.7.14/live/fn_hungary/index.m3u8
+Food Network,http://88.212.7.14/live/fn_hungary/index.m3u8
 Galaxy4,https://budapest-cache-1.antik.sk/live/test_galaxy_4_atk_1200/playlist.m3u8
 Galaxy4 Ⓖ,http://141.94.193.53:80/Galaxy4_HD/index.m3u8
 Gyongyosi TV (576p),https://cloudfront41.lexanetwork.com:1344/relay02/livestream005.sdp/playlist.m3u8
@@ -125,7 +125,7 @@ Parlamenti közvetítés,https://plenaris.parlament.hu:446/edgelive/smil:mkogypl
 Pax TV,http://213.163.13.122:1559/udp/239.1.10.10:2000
 Petőfi Rádió,https://budapest-cache-1.antik.sk/live/petofi_radio/index.m3u8
 Putnok Városi TV,http://91.147.248.75:5080/LiveApp/streams/nvUds5LHykQyOVXZ1706907141950.m3u8
-RTL Gold (Hungary),https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
+RTL Gold,https://budapest-cache-1.antik.sk/live/test_film_plus_2_hungary_1200_atk/playlist.m3u8
 RTL Három,http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
 RTL Kettő,http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
 RTL Klub,http://141.94.193.53:80/RTL_HD/index.m3u8
@@ -149,7 +149,7 @@ TV Paprika Ⓖ,http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
 TelePaks (396p),https://cloudfront44.lexanetwork.com:1344/relay02/livestream004.sdp/playlist.m3u8
 The Fishing & Hunting Channel,http://88.212.7.14/live/test_fishing_hunting/playlist.m3u8
 Tisza TV (576p) [Not 24/7],https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
-Travel Channel (Hungary),http://88.212.7.14/live/travel_hun/index.m3u8
+Travel Channel,http://88.212.7.14/live/travel_hun/index.m3u8
 VTV Mor (360p),https://cloudfront44.lexanetwork.com:1344/freerelay/morvtv.sdp/playlist.m3u8
 Vasarhelyi Televizio (576p),https://stream.vasarhelyitelevizio.hu/stream/stream.m3u8
 Viasat3.,http://141.94.193.53:80/VIASAT3_HD/index.m3u8
@@ -169,16 +169,16 @@ like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="General",Duna,http://88
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="General",Duna World,http://88.212.7.14/live/duna_world_hun/index.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Muzsika TV,http://88.212.7.14/live/test_muzsika_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Music",Slager TV,http://88.212.7.14/live/test_slager_tv_hungary_1200_atk/playlist.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime (Hungary),http://88.212.7.14/live/prime/index.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL (Hungary),http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Prime,http://88.212.7.14/live/prime/index.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL,http://88.212.7.14/live/test_rtl_klub_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL Harom,http://88.212.7.14/live/test_rtl_plus_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",RTL Ketto,http://88.212.7.14/live/test_rtl2_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Sorozat+,http://88.212.7.14/live/test_sorozat_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Story4 Czechia,http://88.212.7.14/live/story_4_cze_atk/index.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Super TV2,http://88.212.7.14/live/test_super_tv2_hungary_1200_atk/playlist.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 (Hungary),http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2,http://88.212.7.14/live/test_tv_2_hungary_1200_atk/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV2 Sef,http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4 (Hungary),http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",TV4,http://88.212.7.14/live/test_tv_4_hun_atk_1200/playlist.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat2,http://88.212.7.14/live/viasat2/index.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat 3,http://88.212.7.14/live/viasat3/index.m3u8
 like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Undefined",Viasat 6,http://88.212.7.14/live/viasat6/index.m3u8

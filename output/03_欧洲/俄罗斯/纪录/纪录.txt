@@ -1,8 +1,8 @@
 俄罗斯·纪录,#genre#
 Ministerstvo idey (1080p),https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8
 Nano HD (1080p),http://185.23.80.23:8080/NANO_HD/index.m3u8
-National Geographic (Russia) (1080p),http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
-National Geographic Wild (Russia) HD,http://178.76.68.60:7442/50/mpegts
+National Geographic (1080p),http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
+National Geographic Wild HD,http://178.76.68.60:7442/50/mpegts
 Nauka (1080p),http://31.148.48.15/Nauka_2.0/index.m3u8
 RT Documentary (1080p) [Geo-blocked],https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8
 RT Documentary Russian (1080p),https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8
@@ -17,7 +17,7 @@ TERRA (720p),http://31.148.48.15/Terra_HD/index.m3u8
 ART (576p),http://89.104.114.24:8080/art/index.m3u8
 City Eden KinoDok [Not 24/7],https://cityeden.catcast.tv/content/38354/index.m3u8
 Istoriya (576p),https://fs.uplink.kz/istoriya/mono.m3u8?token=onlinetv
-National Geographic Wild (Russia) (576p),https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
+National Geographic Wild (576p),https://fs.uplink.kz/nat_geo_wild/mono.m3u8?token=onlinetv
 Russia-K (576p),http://31.148.5.241/kanal_6/index.m3u8
 Teatr (576p),http://31.148.48.15/Sochi_HD/index.m3u8
 viju Explore (576p),https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv

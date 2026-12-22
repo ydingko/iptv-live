@@ -13,15 +13,15 @@ http://38.44.109.41:8003/play/a033/index.m3u8
 https://s5.mexside.net:1936/lsac/lsac/playlist.m3u8
 #EXTINF:-1 tvg-name="B15 Zacatecas (1080p)" tvg-logo="https://i.imgur.com/kaUhEQy.png" group-title="墨西哥·综合",B15 Zacatecas (1080p)
 https://s5.mexside.net:1936/envio2/envio2/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal 5 (Mexico) (1080p)" tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="墨西哥·综合",Canal 5 (Mexico) (1080p)
+#EXTINF:-1 tvg-name="Canal 5 (1080p)" tvg-logo="https://i.imgur.com/uZdVSoW.png" group-title="墨西哥·综合",Canal 5 (1080p)
 http://45.181.87.106/CANAL5HD/index.m3u8
-#EXTINF:-1 tvg-name="Canal 5 (Mexico) XET-TDT (1080p)" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="墨西哥·综合",Canal 5 (Mexico) XET-TDT (1080p)
-http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="Canal 5 TV Cozumel (1080p)" tvg-logo="https://i.imgur.com/0nzNMuP.jpeg" group-title="墨西哥·综合",Canal 5 TV Cozumel (1080p)
 https://video0.rogohosting.com:19360/tvcozumel/tvcozumel.m3u8
+#EXTINF:-1 tvg-name="Canal 5 XET-TDT (1080p)" tvg-logo="https://i.imgur.com/cBC2Jre.png" group-title="墨西哥·综合",Canal 5 XET-TDT (1080p)
+http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="Canal 10 Durango (1080p)" tvg-logo="https://i.imgur.com/H34quHQ.png" group-title="墨西哥·综合",Canal 10 Durango (1080p)
 https://5e50264bd6766.streamlock.net/canal10durango/videocanal10durango/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal 26 (Mexico) (1080p)" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="墨西哥·综合",Canal 26 (Mexico) (1080p)
+#EXTINF:-1 tvg-name="Canal 26 (1080p)" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="墨西哥·综合",Canal 26 (1080p)
 https://5fe2654d6127d.streamlock.net/telemetrika3/_definst_/videotelemetrika3/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Once (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2b/Canal_Once_logo_2025.png" group-title="墨西哥·综合",Canal Once (1080p)
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
@@ -78,7 +78,7 @@ https://5ca9af4645e15.streamlock.net/tvmarvallarta/videotvmarvallarta/playlist.m
 #EXTINF:-1 tvg-name="Tele Yucatan (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/XkpDSmO.png" group-title="墨西哥·综合",Tele Yucatan (1080p) [Geo-blocked]
 #EXTVLCOPT:http-referrer=https://www.teleyucatan.gob.mx/
 https://5ca3e84a76d30.streamlock.net/teleyucatan/videoteleyucatan/playlist.m3u8
-#EXTINF:-1 tvg-name="Telemax (Mexico) XEWH-TDT (1080p)" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="墨西哥·综合",Telemax (Mexico) XEWH-TDT (1080p)
+#EXTINF:-1 tvg-name="Telemax XEWH-TDT (1080p)" tvg-logo="https://i.imgur.com/klhTyDU.png" group-title="墨西哥·综合",Telemax XEWH-TDT (1080p)
 https://s5.mexside.net:1936/telemax/telemax/playlist.m3u8
 #EXTINF:-1 tvg-name="Tlnovelas Latin America (1080p)" tvg-logo="https://i.imgur.com/Rvm38Mu.png" group-title="墨西哥·综合",Tlnovelas Latin America (1080p)
 http://138.121.15.230:9002/TELENOVELAS/index.m3u8
@@ -139,7 +139,7 @@ https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8
 https://5ca9af4645e15.streamlock.net/teleradio/smil:teleradio.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Ingenio TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/pAppH1M.png" group-title="墨西哥·综合",Ingenio TV (720p) [Geo-blocked]
 https://aprende-usea.streaming.media.azure.net/9317ea3f-03a0-4266-9292-ac97a0e41c4d/output-20230609-123537-manifest.ism/manifest(format=m3u8-cmaf).m3u8
-#EXTINF:-1 tvg-name="Justicia TV (Mexico) (720p)" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="墨西哥·综合",Justicia TV (Mexico) (720p)
+#EXTINF:-1 tvg-name="Justicia TV (720p)" tvg-logo="https://i.imgur.com/zyAS1hk.png" group-title="墨西哥·综合",Justicia TV (720p)
 https://live-scjn.ovp-vivaro.digital/ovp-origin/638a22b47746d/playlist.m3u8
 #EXTINF:-1 tvg-name="Mexiquense TV (720p)" tvg-logo="https://i.imgur.com/iVfzakA.png" group-title="墨西哥·综合",Mexiquense TV (720p)
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
@@ -195,7 +195,7 @@ https://cdn1.cef-technology.com/stream_web/turistik/playlist.m3u8
 https://liveos.bytecazt.com/udgtv/streams/cfprivq23akg00a7ke2g_d306m7q9io6g00fsq3cg_.m3u8
 #EXTINF:-1 tvg-name="Ultra TV Puebla (720p) [Not 24/7]" tvg-logo="https://www.ultralaradio.mx/sad/imagenes/sucursales/1.png" group-title="墨西哥·综合",Ultra TV Puebla (720p) [Not 24/7]
 https://5e50264bd6766.streamlock.net/telemetrika2/smil:telemetrika2.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="WeatherSpy (Mexico) (720p)" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="墨西哥·综合",WeatherSpy (Mexico) (720p)
+#EXTINF:-1 tvg-name="WeatherSpy (720p)" tvg-logo="https://i.imgur.com/KIEKOt1.png" group-title="墨西哥·综合",WeatherSpy (720p)
 https://jukin-weatherspy-2-mx.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="XHIJ-TDT (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/oRudPXX.png" group-title="墨西哥·综合",XHIJ-TDT (720p) [Not 24/7]
 https://5e50264bd6766.streamlock.net/canal44/videocanal44/playlist.m3u8

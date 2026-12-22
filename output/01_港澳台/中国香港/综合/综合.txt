@@ -15,7 +15,7 @@ RTHK TV 33 (1080p) [Geo-blocked],https://rthktv33-live.akamaized.net/hls/live/21
 RTHK TV 34 (1080p) [Geo-blocked],https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/master.m3u8
 ViuTV (1080i),http://php.jdshipin.com/TVOD/iptv.php?id=viutv
 Phoenix Chinese Channel (720p),http://223.110.245.139/ott.js.chinamobile.com/PLTV/3/224/3221226922/index.m3u8
-BSTV (Hong Kong) (576p),http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
+BSTV (576p),http://202.69.67.66:443/webcast/bshdlive-pc/playlist.m3u8
 Celestial Movies (576i),http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
 HOY TV Ⓖ,https://hoytv-live-stream.hoy.tv/ch78/index-fhd.m3u8
 RTHK TV 31,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8

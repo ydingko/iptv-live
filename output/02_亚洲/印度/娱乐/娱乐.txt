@@ -32,7 +32,7 @@ NM Media Channel HD (1080p) [Not 24/7],https://live.skystream.in/live/newmedia29
 Namma Bangalore (1080p),https://stream.ottlive.co.in/nammatv/index.m3u8
 Nattuvartha (1080p),https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 New Vision HD (576p),https://live.skystream.in/live/newvision2924/index.m3u8
-Oli TV (India) (1080p),https://hlslive.olidigital.in/olitv/olitv/index.m3u8
+Oli TV (1080p),https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 PTC Punjabi Gold (1080p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6e14bac6d0384e129521a4d005188bfb/index.m3u8
 PTC Punjabi HD (1080p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
 Periyar Vision (1080p),https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
@@ -104,7 +104,7 @@ Kasargod Vision (576p) [Not 24/7],https://live.skystream.in/live/kasaragodvsn/in
 Kerala Vision (576p),https://cdn.pishow.tv/ott/live/243/master.m3u8
 MK Six (576p),https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
 Maha Punjabi (576p),https://cdn.pishow.tv/ott/live/1521/master.m3u8
-Mango (India) (576p),https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
+Mango (576p),https://stmv6.voxtvhd.com.br/cinehindi/cinehindi/playlist.m3u8
 Manoranjan Prime (576p),https://cdn.pishow.tv/ott/live/1474/master.m3u8
 Mazhavil Manorama (576p),https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/ad6c59acd03b4b5a9928e32d7fee66db/index.m3u8
 Nepal 1 (576p),https://cdn.pishow.tv/ott/live/1490/master.m3u8
@@ -122,7 +122,7 @@ Swantham (576p),http://cloud.logichost.in:1935/SWANTHAM/live/index.m3u8
 Thanthi One (576p),https://mumt07.tangotv.in/zHjX9OFlTHANTHIONE/index.m3u8
 Vanitha TV (576p),https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
 Vissa TV (576p),https://mumt07.tangotv.in/zHjX9OFlVISSATV/index.m3u8
-like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",MTV (India) (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
+like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",MTV (396p),https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",Asianet Middle East (576p),https://fta.ektv.in/live/697/master.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",DD Malayalam (576p),https://fta.ektv.in/live/680/master.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",Epic Bharat (576p),https://fta.ektv.in/live/471/master.m3u8
@@ -134,4 +134,4 @@ like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",Q TV (57
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",Vasanth TV (576p),https://fta.ektv.in/live/228/master.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Entertainment",Vendhar TV (576p),https://fta.ektv.in/live/223/master.m3u8
 like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment",Big Magic (576p),http://103.175.73.12:8080/live/13/13_0.m3u8
-like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment",MTV (India) International (576p),https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8
+like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Entertainment",MTV International (576p),https://yupp-music.keralive.workers.dev/out/v1/a797c00cba954265ba781f92a57e2cf5/index.m3u8

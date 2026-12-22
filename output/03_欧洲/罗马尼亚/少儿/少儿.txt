@@ -1,10 +1,11 @@
 罗马尼亚·少儿,#genre#
 DeParinti.ro (576p),https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
-Disney Channel (Romania) (576i),https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
-Disney Junior (Romania) (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
-Minimax (Romania) (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
-Nick Jr. (Romania) (576i),http://91.235.165.117:8001/play/a038/index.m3u8
-Nickelodeon (Romania) (576i),http://91.235.165.117:8001/play/a05z/index.m3u8
-Nicktoons (Romania) (576p),http://91.235.165.117:8001/play/a061/index.m3u8
+Disney Channel (576i),https://rundle.tv/proxy5.php?src=https://galandriel1.thobias001.cfd/dysnee/usergendx0k2rnd.m3u8
+Disney Junior (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/disjr/usergendxvoq4rnd.m3u8
+Duck TV,http://91.235.165.117:8002/play/a014/index.m3u8
+Minimax (576i),https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/minimaxy/usergendxny9zrnd.m3u8
+Nick Jr. (576i),http://91.235.165.117:8001/play/a038/index.m3u8
+Nickelodeon (576i),http://91.235.165.117:8001/play/a05z/index.m3u8
+Nicktoons (576p),http://91.235.165.117:8001/play/a061/index.m3u8
 TraLaLa DSN,https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 TraLaLa TV,https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8

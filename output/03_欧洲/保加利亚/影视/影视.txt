@@ -4,7 +4,7 @@ CineStar 1 Bulgaria,http://213.91.179.28:8000/play/a05h
 CineStar Action Bulgaria,http://213.91.179.28:8000/play/a06b
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",Diema,http://213.91.179.28:8000/play/a045
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",Kino Nova,http://213.91.179.28:8000/play/a041
-like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",Star Channel (Bulgaria),http://213.91.179.28:8000/play/a0c9
+like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",Star Channel,http://213.91.179.28:8000/play/a0c9
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",bTV Action,http://213.91.179.28:8000/play/a04n
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",bTV Cinema,http://213.91.179.28:8000/play/a04i
 like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Movies",bTV Lady,http://213.91.179.28:8000/play/a05i

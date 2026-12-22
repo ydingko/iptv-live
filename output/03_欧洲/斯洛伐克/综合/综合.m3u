@@ -28,7 +28,7 @@ https://dash3.antik.sk/live/duck_tv/index.m3u8
 http://88.212.15.50/live/prima_love_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="Senzi (720p)" tvg-logo="https://i.imgur.com/1qJMmBu.png" group-title="斯洛伐克·综合",Senzi (720p)
 http://lb.streaming.sk/senzi/stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Lux (Slovakia) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/mAMyTkq.png" group-title="斯洛伐克·综合",TV Lux (Slovakia) (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="TV Lux (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/mAMyTkq.png" group-title="斯洛伐克·综合",TV Lux (720p) [Not 24/7]
 https://stream.tvlux.sk/lux/ngrp:lux.stream_all/playlist.m3u8
 #EXTINF:-1 tvg-name="TV NRSR (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/hsJsu3I.png" group-title="斯洛伐克·综合",TV NRSR (720p) [Not 24/7]
 https://n11.stv.livebox.sk/stv-tv/stv4.stream/playlist.m3u8
@@ -72,9 +72,9 @@ https://sktv.mxnticek.eu/new/stream.php?ch=STVR%20Live
 https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 #EXTINF:-1 tvg-name="TA3" tvg-logo="https://i.imgur.com/DFeWp93.png" group-title="斯洛伐克·综合",TA3
 http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-ta3/live_fullhd?offsetSeconds=0
-#EXTINF:-1 tvg-name="TV8 (Slovakia) (576p)" tvg-logo="https://i.imgur.com/Z7URrp1.png" group-title="斯洛伐克·综合",TV8 (Slovakia) (576p)
+#EXTINF:-1 tvg-name="TV8 (576p)" tvg-logo="https://i.imgur.com/Z7URrp1.png" group-title="斯洛伐克·综合",TV8 (576p)
 http://109.74.145.11:1935/tv8/ngrp:tv8.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-name="TV9 (Slovakia)" tvg-logo="https://i.imgur.com/Sco4x8t.png" group-title="斯洛伐克·综合",TV9 (Slovakia)
+#EXTINF:-1 tvg-name="TV9" tvg-logo="https://i.imgur.com/Sco4x8t.png" group-title="斯洛伐克·综合",TV9
 https://dash4.antik.sk/live/test_tv9/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Brezova (540p)" tvg-logo="https://i.imgur.com/59LpYoF.png" group-title="斯洛伐克·综合",TV Brezova (540p)
 http://95.105.193.219:88/hls/tvb.m3u8
@@ -102,7 +102,7 @@ http://95.105.193.219:88/hls/tvst.m3u8
 http://88.212.7.11/live/test_tv_vega_web_player/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Vita" tvg-logo="https://i.imgur.com/Cx1GLbo.png" group-title="斯洛伐克·综合",TV Vita
 https://dash3.antik.sk/live/test_vita/playlist.m3u8
-#EXTINF:-1 tvg-name="TVT (Slovakia) (486p)" tvg-logo="https://i.imgur.com/QG0iZlG.png" group-title="斯洛伐克·综合",TVT (Slovakia) (486p)
+#EXTINF:-1 tvg-name="TVT (486p)" tvg-logo="https://i.imgur.com/QG0iZlG.png" group-title="斯洛伐克·综合",TVT (486p)
 https://5ca49f2417d90.streamlock.net/live/turzovka/playlist.m3u8
 #EXTINF:-1 tvg-name="VIA TV" tvg-logo="https://web02.antik.sk/assets/img/channels/247e7974b5eeaeda06744f312d2bbc51.svg" group-title="斯洛伐克·综合",VIA TV
 http://88.212.15.50/live/via_tv/index.m3u8

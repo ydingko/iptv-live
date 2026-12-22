@@ -3,7 +3,7 @@ like Gecko) Chrome/149.0.0.0 Safari/537.3" group-title="Relax",FunBox UHD SD (72
 1Twente TV (1080p),https://ms7.mx-cd.net/dtv-11/198-989148/1Twente_TV.smil/chunklist_w954512639_b4292608_slNLD.m3u8
 A1 TV (1080p) [Not 24/7],https://stream.a1mediagroep.nl/hls/a1tv.m3u8
 AT5 (1080p),https://takeoff.jetstre.am/?account=atvijf&file=live&output=playlist.m3u8&protocol=https&service=wowza&type=live
-BTL TV (Netherlands) (1080p),https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
+BTL TV (1080p),https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 DTV Den Bosch (1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv2&output=playlist.m3u8&protocol=https&service=wowza&type=live
 DTV Maashorst (1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv3&output=playlist.m3u8&protocol=https&service=wowza&type=live
 DTV Oss & Bernheze (1080p),https://rrr.sz.xlcdn.com/?account=dtvmaasland&file=dtv1&output=playlist.m3u8&protocol=https&service=wowza&type=live
@@ -15,7 +15,7 @@ NH (1080p),https://takeoff.jetstre.am/?account=nhnieuws&file=live&output=playlis
 NPO 1 HD (720p) [Geo-blocked],https://bpm.tv.delta.nl/hls/combined/1/mobile.m3u8
 NPO 2 HD (720p) [Geo-blocked],https://bpm.tv.delta.nl/hls/combined/2/mobile.m3u8
 NPO 3 HD (720p) [Geo-blocked],https://bpm.tv.delta.nl/hls/combined/3/mobile.m3u8
-Nickelodeon (Netherlands) HD (1080i),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
+Nickelodeon HD (1080i),https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
 Nicktoons Scandinavia (1080p),http://edge02.cdn.omxx.net/live/se/se/nickelodeon/nicktoons/index.m3u8
 Omroep Brabant (1080p),https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
 Omroep Brabant Radio (1080p),https://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/visualradio/index.m3u8
@@ -82,7 +82,7 @@ Omroep Sudwest (720p),https://d2ecwd3cgy6wo0.cloudfront.net/nlpo/clr-nlpo/omroep
 Omroep Venlo (720p),https://d2pqcu7r58rgg1.cloudfront.net/nlpo/clr-nlpo/omroepvenlo/index.m3u8
 Omroep Venray (720p),https://d3j015sg8r68y.cloudfront.net/nlpo/clr-nlpo/omroepvenray/index.m3u8
 RPL Woerden (720p),https://d1893oi5c6e5u0.cloudfront.net/nlpo/clr-nlpo/rpltvwoerden/index.m3u8
-RTV 1 (Netherlands) (720p),https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8
+RTV 1 (720p),https://dy7fxpkq4ggk8.cloudfront.net/nlpo/clr-nlpo/rtv1/index.m3u8
 RTV Horizon (720p),https://tv.rtvhorizon.nl/hls/horizon/1_2/index.m3u8
 RTV LOVE (720p),https://d2o8iss0ldenh4.cloudfront.net/nlpo/clr-nlpo/rtvlove/index.m3u8
 RTV Maastricht (720p) [Not 24/7],http://stream.rtvmaastricht.nl:8081/rtvm_live/tv/playlist.m3u8
@@ -119,7 +119,7 @@ LEO Middelse TV (480p),https://ms7.mx-cd.net/tv/238-2061506/Omroep_LEO_TV.smil/p
 LINQ TV (480p),https://ms7.mx-cd.net/dtv-09/246-2090022/Linq_Media_TV.smil/playlist.m3u8
 ML5 TV (480p),https://ms7.mx-cd.net/dtv-02/204-1147034/3ML_TV.smil/playlist.m3u8
 NH Nieuws,https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8
-Nickelodeon (Netherlands),http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
+Nickelodeon,http://185.77.12.179:9981/stream/channelid/788918401?profile=pass
 OPEN Rotterdam TV (480p) [Not 24/7],https://ms2.mx-cd.net/tv/141-573555/OPEN_Rotterdam.smil/playlist.m3u8
 ORTS TV (480p) [Not 24/7],https://ms7.mx-cd.net/tv/200-1006554/ORTS_TV.smil/playlist.m3u8
 Omroep Brabant,http://d3slqp9xhts6qb.cloudfront.net/live/omroepbrabant/tv/index.m3u8
@@ -133,7 +133,7 @@ Omroep Tilburg (480p),https://ms7.mx-cd.net/tv/184-782326/Omroep_Tilburg_TV.smil
 Omroep West,https://d1axml5ozykh3g.cloudfront.net/live/omroepwest/tv/index.m3u8
 Omroep Zeeland,http://d3isaxd2t6q8zm.cloudfront.net/live/omroepzeeland/tv/index.m3u8
 Omrop Fryslân,https://d3pvma9xb2775h.cloudfront.net/live/omropfryslan/f8f68bd5/playlist.m3u8
-Paramount Network (Netherlands),http://195.184.91.188:8080/play/14/index.m3u8
+Paramount Network,http://195.184.91.188:8080/play/14/index.m3u8
 RTV Arnhem TV (480p) [Not 24/7],https://ms2.mx-cd.net/tv/163-669433/RTV_Arnhem.smil/playlist.m3u8
 RTV Drenthe,https://cdn.rtvdrenthe.nl/live/rtvdrenthe/tv/index.m3u8
 RTV Noord,https://media.rtvnoord.nl/live/rtvnoord/tv/playlist.m3u8

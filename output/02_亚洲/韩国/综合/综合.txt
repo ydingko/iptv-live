@@ -26,7 +26,7 @@ NHTV (720p),http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m
 NS Home Shopping (720p),https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
 NS Shop+ (720p),https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 National Assembly TV (720p),https://github.com/BellezaEmporium/IPTV_Exception/raw/master/channels/kr/natv.m3u8
-RTV (South Korea) (720p),https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8
+RTV (720p),https://rtv-stream2.a04f922e9e85c8d25ebfeae3dfd22a67.com/rtv/rtv.m3u8
 Shinsegae TV Shopping (720p),https://liveout.catenoid.net/live-02-shinsegaetvshopping/shinsegaetvshopping_720p/playlist.m3u8
 Shopping NT (720p),https://live.shoppingntmall.com/live/10011.m3u8
 TBS TV (720p),https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
@@ -71,7 +71,7 @@ KBS Korea Ⓨ,https://www.youtube.com/c/kbsworldtv/live
 KBS World (576p),http://31.148.48.15/KBS_World/index.m3u8
 KBS World Ⓨ,https://www.youtube.com/@kbsworldtv/live
 KNN TV,http://211.220.195.200:1935/live/mp4:KnnTV.sdp/playlist.m3u8
-MBC Drama (South Korea) (480p) [Geo-blocked],http://mytv.dothome.co.kr/ch/catv/26.php
+MBC Drama (480p) [Geo-blocked],http://mytv.dothome.co.kr/ch/catv/26.php
 MBC Net (480p) [Geo-blocked],http://mytv.dothome.co.kr/ch/catv/28.php
 MBC TV Ⓨ,https://www.youtube.com/c/mbctvlive/live
 OBS TV,https://allanf181.github.io/adaptive-streams/streams/kr/OBSGyeonginTV.m3u8

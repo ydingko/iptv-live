@@ -13,7 +13,7 @@ https://cdn.istoikona.com/aeolostv/live/playlist.m3u8
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 #EXTINF:-1 tvg-name="Center TV (1080p)" tvg-logo="https://i.imgur.com/52JW71Q.png" group-title="希腊·综合",Center TV (1080p)
 https://eu1.streams.gr:8081/centertv/index.m3u8
-#EXTINF:-1 tvg-name="Channel 8 (Greece) (1080p)" tvg-logo="https://www.channel8.gr/img/channel8.png" group-title="希腊·综合",Channel 8 (Greece) (1080p)
+#EXTINF:-1 tvg-name="Channel 8 (1080p)" tvg-logo="https://www.channel8.gr/img/channel8.png" group-title="希腊·综合",Channel 8 (1080p)
 https://gra1.crystalweb.net:1936/channel8/channel8/playlist.m3u8
 #EXTINF:-1 tvg-name="Choice (1080p)" tvg-logo="https://i.imgur.com/m7gb941.png" group-title="希腊·综合",Choice (1080p)
 https://eu1.streams.gr:8081/choicetv/index.m3u8
@@ -23,7 +23,7 @@ https://cdn5.smart-tv-data.com/ena/ena_channel/playlist.m3u8
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos/default/index.m3u8
 #EXTINF:-1 tvg-name="ERT Kids (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/XkSR66q.png" group-title="希腊·综合",ERT Kids (1080p) [Geo-blocked]
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTKids/default/index.mpd
-#EXTINF:-1 tvg-name="Ecclesia TV (Greece) (1080p)" tvg-logo="https://i.imgur.com/QQSSMZx.png" group-title="希腊·综合",Ecclesia TV (Greece) (1080p)
+#EXTINF:-1 tvg-name="Ecclesia TV (1080p)" tvg-logo="https://i.imgur.com/QQSSMZx.png" group-title="希腊·综合",Ecclesia TV (1080p)
 https://liveopen.siliconweb.com/openTvLive/openEcclessia/playlist.m3u8
 #EXTINF:-1 tvg-name="Epsilon TV (1080p)" tvg-logo="https://i.imgur.com/ZiiPNf6.png" group-title="希腊·综合",Epsilon TV (1080p)
 https://neon.streams.gr:8081/epsilontv/index.m3u8
@@ -49,7 +49,7 @@ https://srv.streamserver.gr:3451/stream/play.m3u8
 https://onechannel.siliconweb.com/one/stream/chunks.m3u8
 #EXTINF:-1 tvg-name="Open TV HD (720p)" tvg-logo="https://opentv-static.siliconweb.com/images/Mac-512pt.png" group-title="希腊·综合",Open TV HD (720p)
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1 tvg-name="Star Channel (Greece) (1080p)" tvg-logo="https://i.imgur.com/6NUpxhr.png" group-title="希腊·综合",Star Channel (Greece) (1080p)
+#EXTINF:-1 tvg-name="Star Channel (1080p)" tvg-logo="https://i.imgur.com/6NUpxhr.png" group-title="希腊·综合",Star Channel (1080p)
 http://livestar.siliconweb.com/starvod/star4/star4.m3u8
 #EXTINF:-1 tvg-name="TV Rodopi (1080p)" tvg-logo="https://i.imgur.com/1u9a6G7.png" group-title="希腊·综合",TV Rodopi (1080p)
 https://fr.crystalweb.net:1936/tvrodopi/tvrodopi/playlist.m3u8
@@ -89,7 +89,7 @@ http://skai-live-back.siliconweb.com/media/cambria4/index.m3u8
 https://livestar.siliconweb.com/starvod/star_int/star_int.m3u8
 #EXTINF:-1 tvg-name="Syros TV1 (720p)" tvg-logo="https://i.imgur.com/arQe5qS.png" group-title="希腊·综合",Syros TV1 (720p)
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
-#EXTINF:-1 tvg-name="TV 100 (Greece) (720p)" tvg-logo="https://i.imgur.com/OBH2DfE.png" group-title="希腊·综合",TV 100 (Greece) (720p)
+#EXTINF:-1 tvg-name="TV 100 (720p)" tvg-logo="https://i.imgur.com/OBH2DfE.png" group-title="希腊·综合",TV 100 (720p)
 https://gwebstream.net/hls/master.m3u8
 #EXTINF:-1 tvg-name="Telekriti (720p) [Not 24/7]" tvg-logo="https://telekriti.com/wp-content/uploads/2023/08/NEW-LOGO-7c-300x50.png" group-title="希腊·综合",Telekriti (720p) [Not 24/7]
 https://neon.streams.gr:8081/telekriti/index.m3u8

@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Reforma TV (1080p)" tvg-logo="https://i.imgur.com/iZMDddR.png" group-title="委内瑞拉·宗教",Reforma TV (1080p)
 https://5bf8041cb3fed.streamlock.net/ReformaTV/ReformaTV/playlist.m3u8
-#EXTINF:-1 tvg-name="Alcance TV (Venezuela) (720p)" tvg-logo="https://i.imgur.com/veeuqS1.png" group-title="委内瑞拉·宗教",Alcance TV (Venezuela) (720p)
+#EXTINF:-1 tvg-name="Alcance TV (720p)" tvg-logo="https://i.imgur.com/veeuqS1.png" group-title="委内瑞拉·宗教",Alcance TV (720p)
 https://rv100.globalhost1.com:3516/live/tjjqdqurlive.m3u8
 #EXTINF:-1 tvg-name="LGD Television (720p)" tvg-logo="https://i.imgur.com/a9E0DTY.jpeg" group-title="委内瑞拉·宗教",LGD Television (720p)
 https://streamtv.intervenhosting.net:3403/hybrid/play.m3u8

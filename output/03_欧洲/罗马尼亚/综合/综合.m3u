@@ -3,13 +3,13 @@
 https://a7tvlive.ro/A7TV/A7TV/playlist.m3u8
 #EXTINF:-1 tvg-name="Alba Carolina TV (1080p)" tvg-logo="https://i.imgur.com/RyOsV0g.png" group-title="罗马尼亚·综合",Alba Carolina TV (1080p)
 https://twitch.n4ri.xyz/albacarolinatv/index.m3u8
-#EXTINF:-1 tvg-name="Antena 1 (Romania) HD (1440p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414" group-title="罗马尼亚·综合",Antena 1 (Romania) HD (1440p)
+#EXTINF:-1 tvg-name="Antena 1 HD (1440p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/47/Antena_1_2022.svg/revision/latest?cb=20221028125414" group-title="罗马尼亚·综合",Antena 1 HD (1440p)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi01/live2_aws4_sdi01_5000k.m3u8
 #EXTINF:-1 tvg-name="Chefi.ro (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png" group-title="罗马尼亚·综合",Chefi.ro (1080p)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13.m3u8
 #EXTINF:-1 tvg-name="Chefi.ro HD (1080i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1c/Chefi.ro_2026.png" group-title="罗马尼亚·综合",Chefi.ro HD (1080i)
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi13/live2_aws4_sdi13_5000k.m3u8
-#EXTINF:-1 tvg-name="Food Network (Romania) HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="罗马尼亚·综合",Food Network (Romania) HD (1080i)
+#EXTINF:-1 tvg-name="Food Network HD (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="罗马尼亚·综合",Food Network HD (1080i)
 http://92.83.151.161:8808/play/a050/index.m3u8
 #EXTINF:-1 tvg-name="IasiTV Life (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/HY7EL5e.png" group-title="罗马尼亚·综合",IasiTV Life (1080p) [Not 24/7]
 https://tv.streambox.ro/hls/itv/index.m3u8
@@ -35,7 +35,7 @@ https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
 https://hls01ns.antenaplay.ro/hls/tvr-3-sd/index.m3u8
 #EXTINF:-1 tvg-name="Tele7ABC HD (720p)" tvg-logo="https://i.imgur.com/CheqyWH.png" group-title="罗马尼亚·综合",Tele7ABC HD (720p)
 https://live.tele7abc.ro/hls/stream/index.m3u8
-#EXTINF:-1 tvg-name="UTV (Romania) HD (1080i)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV (Romania) HD (1080i)
+#EXTINF:-1 tvg-name="UTV HD (1080i)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV HD (1080i)
 http://92.83.151.161:8808/play/a054/index.m3u8
 #EXTINF:-1 tvg-name="Arges TV (720p)" tvg-logo="https://i.imgur.com/qufz6nk.png" group-title="罗马尼亚·综合",Arges TV (720p)
 https://btutzctahuf0wjoq.cdn.streamingserver.io/hls/yjvam8hlp2g3u08z02tv0yz66rq3cy.m3u8
@@ -59,9 +59,9 @@ https://stream.realitatea.net/realitatea/plus_md/ts:playlist.m3u8
 https://twitch.n4ri.xyz/romantv__/index.m3u8
 #EXTINF:-1 tvg-name="Salajeanul INFO (720p)" tvg-logo="https://i.imgur.com/IoSqOH7.png" group-title="罗马尼亚·综合",Salajeanul INFO (720p)
 https://twitch.n4ri.xyz/salajeanulnfo1/index.m3u8
-#EXTINF:-1 tvg-name="AS TV (Romania) (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" group-title="罗马尼亚·综合",AS TV (Romania) (576p)
+#EXTINF:-1 tvg-name="AS TV (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1d/AS_TV_2025.png/revision/latest?cb=20250412121320" group-title="罗马尼亚·综合",AS TV (576p)
 https://s2.netstreaming.eu/astv.m3u8
-#EXTINF:-1 tvg-name="Agro TV (Romania) (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/S7X1PiC.png" group-title="罗马尼亚·综合",Agro TV (Romania) (360p) [Not 24/7]
+#EXTINF:-1 tvg-name="Agro TV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/S7X1PiC.png" group-title="罗马尼亚·综合",Agro TV (360p) [Not 24/7]
 https://agrotv.streamnet.ro/mobile_tv/agrotv.m3u8
 #EXTINF:-1 tvg-name="Aleph Business (1280p)" tvg-logo="https://i.imgur.com/IqvZBeo.png" group-title="罗马尼亚·综合",Aleph Business (1280p)
 https://streamw.m.ro/Aleph/ngrp:Alephbiz.stream_all/playlist.m3u8
@@ -89,7 +89,7 @@ https://www.youtube.com/euronewsro/live
 http://89.38.8.130:39419
 #EXTINF:-1 tvg-name="Favorit TV (576p)" tvg-logo="https://i.imgur.com/sTy4FHs.png" group-title="罗马尼亚·综合",Favorit TV (576p)
 https://hls02ns.antenaplay.ro/hls/favorit-sd/index.m3u8
-#EXTINF:-1 tvg-name="Food Network (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="罗马尼亚·综合",Food Network (Romania) (576i)
+#EXTINF:-1 tvg-name="Food Network (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Food_Network_New_Logo.png/960px-Food_Network_New_Logo.png" group-title="罗马尼亚·综合",Food Network (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/travil/usergenjc20r4rnd.m3u8
 #EXTINF:-1 tvg-name="HD365 TV" tvg-logo="https://i.imgur.com/2cLx4ja.png" group-title="罗马尼亚·综合",HD365 TV
 https://s2.netstreaming.eu/hd365.m3u8
@@ -101,11 +101,11 @@ https://live77cdn2.antenaplay.ro/live2_fast/ch7/stream.m3u8
 https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8
 #EXTINF:-1 tvg-name="Intermedia TV (576p)" tvg-logo="https://i.imgur.com/cNXM4Mu.png" group-title="罗马尼亚·综合",Intermedia TV (576p)
 https://live.intermediatv.ro/ram/playlist.m3u8
-#EXTINF:-1 tvg-name="Kanal D (Romania) (480p)" tvg-logo="https://i.imgur.com/15ILp0P.png" group-title="罗马尼亚·综合",Kanal D (Romania) (480p)
+#EXTINF:-1 tvg-name="Kanal D (480p)" tvg-logo="https://i.imgur.com/15ILp0P.png" group-title="罗马尼亚·综合",Kanal D (480p)
 https://stream1.kanald.ro/iphone/knd-live.m3u8
 #EXTINF:-1 tvg-name="Kapital TV (576i)" tvg-logo="https://i.imgur.com/Q1PYwkZ.png" group-title="罗马尼亚·综合",Kapital TV (576i)
 https://hls02ns.antenaplay.ro/hls/kapital-tv-sd/index.m3u8
-#EXTINF:-1 tvg-name="Light Channel (Romania) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/S3Fbf8T.png" group-title="罗马尼亚·综合",Light Channel (Romania) (480p) [Not 24/7]
+#EXTINF:-1 tvg-name="Light Channel (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/S3Fbf8T.png" group-title="罗马尼亚·综合",Light Channel (480p) [Not 24/7]
 http://streamer1.streamhost.org:1935/salive/GMIlcbgM/playlist.m3u8
 #EXTINF:-1 tvg-name="M9TV Romania (576i)" tvg-logo="https://i.imgur.com/hRBNoVD.png" group-title="罗马尼亚·综合",M9TV Romania (576i)
 https://netstreaming.eu/m9tv.m3u8
@@ -121,7 +121,7 @@ https://hls01ns.antenaplay.ro/hls/national-tv-sd/index.m3u8
 http://novapress.ro:2022/live/nova/playlist.m3u8
 #EXTINF:-1 tvg-name="PRO TV International (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700" group-title="罗马尼亚·综合",PRO TV International (576p)
 http://85.14.32.26:8800/udp/239.100.10.209:5000
-#EXTINF:-1 tvg-name="Prima TV (Romania)" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="罗马尼亚·综合",Prima TV (Romania)
+#EXTINF:-1 tvg-name="Prima TV" tvg-logo="https://i.imgur.com/p2umWAT.png" group-title="罗马尼亚·综合",Prima TV
 http://89.44.231.73:7000/primatv
 #EXTINF:-1 tvg-name="Pro TV" tvg-logo="https://i.imgur.com/aKAfKtW.png" group-title="罗马尼亚·综合",Pro TV
 https://cmero-ott-live.ssl.cdn.cra.cz/channels/cme-ro-voyo-news/playlist.m3u8?offsetSeconds=0&url=0
@@ -143,7 +143,7 @@ https://live.senstv.ro/live/senstv_1080p/chunklist.m3u8
 https://vs2131.vcdn.biz/83fb49b0104556c361dcb36ea95fd934_megogo/live/hls/b/700_2490_4000/u_sid/0/o/183161731/rsid/e9596a33-a050-4b9b-8272-e207bba1bb6d/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/86.120.126.73*asn/u_srvc/109126/u_did/web_00eb8979dc50e08f4572830b5a96f2db28ddd9581263144fcb95c26c90424491/type.live/chunklist-sid3820389301482790180-b4000000.m3u8
 #EXTINF:-1 tvg-name="Smart TV (576i)" tvg-logo="https://i.imgur.com/3QUH7WS.png" group-title="罗马尼亚·综合",Smart TV (576i)
 https://stream-aleph.m.ro/live/Smartv.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="TV1 (Romania) (576i)" tvg-logo="https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg" group-title="罗马尼亚·综合",TV1 (Romania) (576i)
+#EXTINF:-1 tvg-name="TV1 (576i)" tvg-logo="https://tv1sm.ro/uploads/logo/logo_6725d98a792221-79839652.jpg" group-title="罗马尼亚·综合",TV1 (576i)
 https://netstreaming.eu/tv1.m3u8
 #EXTINF:-1 tvg-name="TV Arad (576i)" tvg-logo="https://i.imgur.com/4yZV72X.png" group-title="罗马尼亚·综合",TV Arad (576i)
 https://live.djemba.ro/memfs/1b01c281-126d-4787-9d51-9e06c96bb9f9.m3u8
@@ -203,7 +203,7 @@ https://dvb.tennet.ro/mobile_tv/telestar.m3u8
 https://nosignal1.antenaplay.ro/hls/dzi-int-hd/index.m3u8
 #EXTINF:-1 tvg-name="Trinitas TV (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/9/91/Trinitas_TV_%282018%29.svg/revision/latest?cb=20210506192259" group-title="罗马尼亚·综合",Trinitas TV (576i)
 https://hls01ns.antenaplay.ro/hls/trinitas-tv-sd/index.m3u8
-#EXTINF:-1 tvg-name="UTV (Romania) (576i)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV (Romania) (576i)
+#EXTINF:-1 tvg-name="UTV (576i)" tvg-logo="https://i.imgur.com/aBdz9IT.png" group-title="罗马尼亚·综合",UTV (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/utivi/usergenck9astrnd.m3u8
 #EXTINF:-1 tvg-name="Zece TV" tvg-logo="https://zece.tv/wp-content/uploads/2024/06/mic.jpg.webp" group-title="罗马尼亚·综合",Zece TV
 https://zecetv.ilink.ro:8088/hls/live.m3u8

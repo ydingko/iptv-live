@@ -4,9 +4,9 @@
 Dacha (1080p),https://dash2.antik.sk/live/test_dacha_tv_atktv/playlist.m3u8
 Dnipro TV (1080p),http://vcdn1.produck.company:1935/out/dtv/playlist.m3u8
 EWTN Ukraine (1080p),https://cdn3.wowza.com/1/WjduMm1tYnlwNXQx/M01NV3Uz/hls/live/playlist.m3u8
-Mega (Ukraine) (1080p),http://dtv.vol.net.ua/MEGA_HD/index.m3u8
+Mega (1080p),http://dtv.vol.net.ua/MEGA_HD/index.m3u8
 NTK TV (1080p) [Not 24/7],https://stream.ntktv.ua/s/ntk/ntk.m3u8
-NTN (Ukraine) (1080i),https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
+NTN (1080i),https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 One Planet (1080p),http://dtv.vol.net.ua/OnePlanet/index.m3u8
 Pershyi (1080p),https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
 Rybalka (1080p),https://dash2.antik.sk/live/test_rybalka_tv_atktv/playlist.m3u8
@@ -18,7 +18,7 @@ like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="General",Lux TV (1080p)
 like Gecko) Chrome/156.0.0.0 Safari/537.36" group-title="General",Inter+ HD,https://op-flashcon-digdayahd-1.dens.tv/h/h305/stream.m3u8
 BamBarBia.TV (720p) [Not 24/7],http://cdn1.live-tv.od.ua:8081/bbb/bbbtv-abr/playlist.m3u8
 Channel 7 Ukraine (720p),http://cdn10.live-tv.od.ua:8081/7tvod/7tvod-abr/7tvod/7tvod/playlist.m3u8
-Channel 11 (Ukraine) (720p),https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
+Channel 11 (720p),https://11tv-dp.cdn-04.cosmonova.net.ua/hls/11tv-dp_ua_hi/index.m3u8
 Eko TV (720p),https://ext.cdn.nashnet.tv/228.0.1.60/index.m3u8
 IRT (720p),https://stream.irt.ua/memfs/8fac7cbb-3356-4a03-bb77-4439b727ebd2.m3u8
 ITV (720p),http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
@@ -43,7 +43,7 @@ Avers (480p),https://avers.pp.ua/hls/efir.m3u8
 Balta TV (768p),http://194.50.51.34/playlist.m3u8
 Black Sea TV,https://ext.cdn.nashnet.tv/228.0.0.136/index.m3u8
 CK 1,http://cdn10.live-tv.od.ua:8081/sk1zt/sk1zt-abr/playlist.m3u8
-Channel 8 (Ukraine),https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
+Channel 8,https://ext.cdn.nashnet.tv/228.0.0.138/index.m3u8
 DIM,https://dash2.antik.sk/live/telekanal_dim/playlist.m3u8
 Enter-Film,http://stream.mcquack.net/322/index.m3u8
 FREEДOM,http://95.67.106.242/mobile-app/main/freedom/master.m3u8
@@ -67,7 +67,7 @@ Misto+ (360p),http://93.78.206.172:8080/stream3/stream.m3u8
 NTK TV,http://stream.ntktv.ua/s/ntk/ntk.m3u8
 NTN,https://cdn15.live-tv.cloud/ua_infinitas_tv/ntn-abr/playlist.m3u8
 Novyi Kanal,http://stream.mcquack.net/157/index.m3u8
-OTV (Ukraine) (576p),https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
+OTV (576p),https://stream.otv.ua/memfs/028e5947-073f-4b4e-a47f-70e59ca3ee36.m3u8
 Orbita TV (360p) [Not 24/7],http://ftp.orbita.dn.ua/hls/orbita.m3u8
 PLUSPLUS,http://194.213.121.1:4321/udp/228.0.3.61:1234
 Pershyi,https://api-tv.ipnet.ua/api/v1/manifest/2118742505.m3u8
@@ -104,12 +104,12 @@ TET Ⓢ,http://stream.mcquack.net/338/index.m3u8
 TRK Aleks (576p),http://46.46.112.223/live/livestream1.m3u8
 TV7+,https://tv7plus.com/hls/tv7_site.m3u8
 TVA,https://hls.cdn.ua/tva.ua_live/livestream/chunklist_.m3u8
-TVA (Ukraine) (576p),http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
+TVA (576p),http://hls.cdn.ua/tva.ua_live/livestream/chunklist_w396178779.m3u8
 Telekanal RAI,https://stream.rai.ua/rai/stream.m3u8
 Telekanal RAI (480p),https://stream.rai.ua/rai/stream.m3u8
 U Travel,http://194.213.121.1:4321/udp/228.0.0.42:1234
 UPL.TV,http://dtv.vol.net.ua/UPL-TV/index.m3u8
-Viasat Explore (Ukraine) (576p),http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
+Viasat Explore (576p),http://dtv.vol.net.ua/Viasat-Explore/index.m3u8
 XSport Ⓢ,http://cdnua05.hls.tv/946/hls/8743361621b245838bee193c9ec28322/3999/stream.m3u8
 like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="General",My Ukraina+,https://api-tv.ipnet.ua/api/v1/manifest/2118742680.m3u8
 like Gecko) Chrome/152.0.0.0 Safari/537.36" group-title="General",Konkurent Ukraine,http://775065.live.tvstitch.com/playlist.m3u8?master=311&source=aHR0cHM6Ly9obHMtY2RuMi5keXZ5YXBwLmNvbS9rb25rdXJlbnQtdWtyYWluYS90cmFja3MtdjFhMS9tb25vLnRzLm0zdTg/dG9rZW49ZXlKaGJHY2lPaUpJVXpJMU5pSXNJblI1Y0NJNklrcFhWQ0o5LmV5SmphR0Z1Ym1Wc1gybGtJam96TVRFc0ltTm9ZVzV1Wld4ZmJtRnRaU0k2SWx4MU1EUXhZVngxTURRelpWeDFNRFF6WkZ4MU1EUXpZVngxTURRME0xeDFNRFEwTUZ4MU1EUXpOVngxTURRelpGeDFNRFEwTWlCY2RUQTBNak5jZFRBME0yRmNkVEEwTkRCY2RUQTBNekJjZFRBME5UZGNkVEEwTTJSY2RUQTBNekFpTENKcGNDSTZJakUzT0M0eE16WXVOREl1TWpJd0lpd2lZMjkxYm5SeWVTSTZJbFZyY21GcGJtVWlMQ0oxYzJWeVgybGtJam8zTkRBM0xDSjFjMlZ5WDNCb2IyNWxJam9pS3pNNE1Ea3pNRGsyTnpReU15SXNJblZ6WlhKZmNtOXNaWE1pT2xzaVkyeHBaVzUwSWwwc0luQnliMlpwYkdWZmFXUWlPalkwTnpFc0luTmxjM05wYjI1ZmFXUWlPaUprTURBNU5tSm1PQzB5TTJVMUxUUmxaVFl0WW1Vek5TMW1PREE0TXpsbFpqbGtPRFFpTENKbGJuWnBjbTl1YldWdWRDSTZJbkJ5YjJSMVkzUnBiMjRpTENKd2JHRjBabTl5YlNJNklrUmxjMnQwYjNBaUxDSjFjMlZ5WDJGblpXNTBJam9pVFc5NmFXeHNZVnd2TlM0d0lDaFhhVzVrYjNkeklFNVVJREV3TGpBN0lGZHBialkwT3lCNE5qUXBJRUZ3Y0d4bFYyVmlTMmwwWEM4MU16Y3VNellnS0V0SVZFMU1MQ0JzYVd0bElFZGxZMnR2S1NCRGFISnZiV1ZjTHpFMU1pNHdMakF1TUNCVFlXWmhjbWxjTHpVek55NHpOaUlzSW1WNGNDSTZNVGM0T0RNek5qTXdOSDAuOGgzdDlhSkFPUjh0djhvX0NZWjlDbHVuaTVvZ2NiRVFVcC1SbThlcUMwNA==

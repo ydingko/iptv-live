@@ -38,7 +38,7 @@ https://cdn.live.br1.jmvstream.com/w/LVW-20715/LVW20715_50E3x2MCm2/playlist.m3u8
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Camara 2 (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/dHrUG1R.png" group-title="巴西·综合",TV Camara 2 (1080p) [Not 24/7]
 https://stream3.camara.gov.br/tv2/manifest.m3u8
-#EXTINF:-1 tvg-name="TV Camara (Brazil) (1080p)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="巴西·综合",TV Camara (Brazil) (1080p)
+#EXTINF:-1 tvg-name="TV Camara (1080p)" tvg-logo="https://i.imgur.com/Sdou1Ab.png" group-title="巴西·综合",TV Camara (1080p)
 https://stream3.camara.gov.br/tv1/manifest.m3u8
 #EXTINF:-1 tvg-name="TV Caravelas (1080p)" tvg-logo="https://i.imgur.com/naVyW1Z.png" group-title="巴西·综合",TV Caravelas (1080p)
 https://video09.logicahost.com.br/tvcaravelas/tvcaravelas/playlist.m3u8
@@ -99,7 +99,7 @@ http://170.84.165.204/CANAL_21_HD/index.m3u8
 https://stmv1.samcast.com.br/demaistv6503/demaistv6503/playlist.m3u8
 #EXTINF:-1 tvg-name="Discovery Theater (720p)" tvg-logo="https://i.imgur.com/T07gvEb.png" group-title="巴西·综合",Discovery Theater (720p)
 https://streaming.sattvgo.com.br/DISCOVERY_THEATER_HD/playlist.m3u8
-#EXTINF:-1 tvg-name="FashionTV (Brazil) (720p)" tvg-logo="https://i.imgur.com/cZWKyuM.png" group-title="巴西·综合",FashionTV (Brazil) (720p)
+#EXTINF:-1 tvg-name="FashionTV (720p)" tvg-logo="https://i.imgur.com/cZWKyuM.png" group-title="巴西·综合",FashionTV (720p)
 https://streaming.sattvgo.com.br/FASHION_TV_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Fish TV (720p)" tvg-logo="https://www.fishtv.com/public/site/images/logos/fishtv.svg" group-title="巴西·综合",Fish TV (720p)
 http://170.83.16.50/FISH_TV/index.m3u8
@@ -114,7 +114,7 @@ https://live.kpoptv.top/cdn/index.m3u8
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-name="MKK Web TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/A8Yhtid.png" group-title="巴西·综合",MKK Web TV (720p) [Not 24/7]
 https://video01.logicahost.com.br/mkkwebtv/mkkwebtv/playlist.m3u8
-#EXTINF:-1 tvg-name="Play TV (Brazil) (720p)" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="巴西·综合",Play TV (Brazil) (720p)
+#EXTINF:-1 tvg-name="Play TV (720p)" tvg-logo="https://i.imgur.com/Ikrj3lk.png" group-title="巴西·综合",Play TV (720p)
 http://45.177.114.115/PLAY_TV/index.m3u8
 #EXTINF:-1 tvg-name="RBATV (720p)" tvg-logo="https://i.imgur.com/ZWFxlU1.png" group-title="巴西·综合",RBATV (720p)
 https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
@@ -198,7 +198,7 @@ https://5a57bda70564a.streamlock.net/tvpasso/tvpasso.sdp/playlist.m3u8
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Ra Tim Bum (720p)" tvg-logo="https://i.imgur.com/JIQwz0w.png" group-title="巴西·综合",TV Ra Tim Bum (720p)
 http://45.177.114.115/TV_RA_TIM_BUM/index.m3u8
-#EXTINF:-1 tvg-name="TV Senado (Brazil) (720p)" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="巴西·综合",TV Senado (Brazil) (720p)
+#EXTINF:-1 tvg-name="TV Senado (720p)" tvg-logo="https://i.imgur.com/duy6waL.png" group-title="巴西·综合",TV Senado (720p)
 http://170.83.16.50/TV_SENADO/index.m3u8
 #EXTINF:-1 tvg-name="TV Show Fortaleza (720p)" tvg-logo="https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png" group-title="巴西·综合",TV Show Fortaleza (720p)
 https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8

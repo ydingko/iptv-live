@@ -10,4 +10,4 @@ Golden Premier (1080p),http://200.57.28.141:8540/play/a0ln
 MultiPremier (1080p),http://168.196.127.137:6001/play/a08n/index.m3u8
 Popcorn Central (1080p),https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 CineLatino (720p),http://168.196.127.137:6001/play/a08o/index.m3u8
-MyTime Movie Network (Mexico) (720p),https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
+MyTime Movie Network (720p),https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8

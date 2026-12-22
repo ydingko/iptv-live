@@ -6,11 +6,11 @@ CTi Variety (720p),http://23.237.10.66:16372
 DaAi 1 (720p),https://pulltv1.wanfudaluye.com/live/tv1.m3u8
 DaAi 2 (720p),https://pulltv2.wanfudaluye.com/live/tv2.m3u8
 Dali TV (720p),http://www.dalitv.com.tw:4568/live/dali/index.m3u8
-FTV (Taiwan) (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
+FTV (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=ms
 FTV One (720p) [Not 24/7],http://seb.sason.top/ptv/ftv.php?id=dy
 Indigenous TV (720p),http://streamipcf.akamaized.net/live/_definst_/smil:liveabr.smil/playlist.m3u8
 Supreme Master TV (720p),https://lbs-us1.suprememastertv.com/720p.m3u8
-TTV (Taiwan) (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
+TTV (720p),http://162.19.247.76:22222/live/taishi/index.m3u8
 Taiwan Indigenous TV (720p),https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 CTV (中視) Ⓨ,https://www.youtube.com/c/twctvnews/live
 CTV News Channel (中視新聞台) Ⓨ,https://www.youtube.com/watch?v=TCnaIE_SAtM
@@ -35,11 +35,9 @@ TTV News (台視新聞台) Ⓨ,https://www.youtube.com/@TTV_NEWS/live
 三立台湾台,http://iptv12k.com:35461/live/8032022060101/452381/1286.m3u8
 三立台湾台,http://iptv12k.com:35461/live/test167/12345/1286.m3u8
 三立台湾台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=51&s=3
-三立台湾台,http://62.210.89.250:24696/?id=b87c492c20f77b5b
+三立台湾台,http://ktpremium.world:2095/live/80996723/20332/1003298.ts
 民視無線台,http://seb.sason.top/ptv/ftv.php?id=ms
 民视台湾,https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 民视台湾台,http://4gtv.cnlive.club/channel/nce5d867/index.m3u8?q=1782639885837
 民视台湾台,https://tv.iill.top/litv/4gtv-4gtv001
 民视台湾台,https://hrtv.118138.xyz/hr/5rCR6KeG5Y-w5rm-.m3u8
-民视台湾台,http://62.210.89.250:24696/?id=0e4faf8bcfff6a08
-民视台湾台,http://43.143.112.172:8168/fytv/live.php?uid=13600944913&ukey=123456&id=41&s=3
