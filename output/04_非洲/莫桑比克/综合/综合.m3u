@@ -10,7 +10,7 @@ https://stmv1.srvif.com/tvvitoriamz/tvvitoriamz/playlist.m3u8
 https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8
 #EXTINF:-1 tvg-name="Reino Infantil" tvg-logo="https://i.imgur.com/oAygpDw.png" group-title="莫桑比克·综合",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
-#EXTINF:-1 tvg-name="TVM (480p)" tvg-logo="https://i.imgur.com/Vqv7R3Y.png" group-title="莫桑比克·综合",TVM (480p)
+#EXTINF:-1 tvg-name="TVM (Mozambique) (480p)" tvg-logo="https://i.imgur.com/Vqv7R3Y.png" group-title="莫桑比克·综合",TVM (Mozambique) (480p)
 http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TVM Internacional (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/fRV6p50.png" group-title="莫桑比克·综合",TVM Internacional (480p) [Not 24/7]
 http://online.tvm.co.mz:1935/live/smil:Channel2.smil/playlist.m3u8

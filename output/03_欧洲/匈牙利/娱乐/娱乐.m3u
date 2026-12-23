@@ -8,7 +8,7 @@ http://88.212.7.14/live/m2_hun/index.m3u8
 http://88.212.7.14/live/izaura/index.m3u8
 #EXTINF:-1 tvg-name="AXN Spin (576i)" tvg-logo="https://i.imgur.com/uVFenKm.png" group-title="匈牙利·娱乐",AXN Spin (576i)
 https://rundle.tv/proxy5.php?src=https://cronos.mangora1.cfd/spyn/usergencs85ja0j1rrnd.m3u8
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="匈牙利·娱乐",Discovery Channel
+#EXTINF:-1 tvg-name="Discovery Channel (Hungary)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="匈牙利·娱乐",Discovery Channel (Hungary)
 http://88.212.7.14/live/discovery_hungary/index.m3u8
 #EXTINF:-1 tvg-name="Golya TV (480p) [Geo-blocked]" tvg-logo="https://i.imgur.com/TeK6Pzb.png" group-title="匈牙利·娱乐",Golya TV (480p) [Geo-blocked]
 https://stream.streaming4u.hu/GolyaTV/index.m3u8
@@ -17,7 +17,7 @@ https://cloudfront44.lexanetwork.com:1344/freerelay/zuglotv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Jocky TV" tvg-logo="https://i.imgur.com/wLawFVP.png" group-title="匈牙利·娱乐",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Jocky TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/jocky/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Life TV" tvg-logo="https://i.imgur.com/3znYv1N.png" group-title="匈牙利·娱乐",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Life TV
+#EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Life TV (Hungary)" tvg-logo="https://i.imgur.com/3znYv1N.png" group-title="匈牙利·娱乐",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Life TV (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 http://88.212.7.14/live/lifetv/index.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Moziklub" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Moziklub.svg/1920px-Moziklub.svg.png" group-title="匈牙利·娱乐",like Gecko) Chrome/120.0.0.0 Safari/537.36" group-title="Entertainment",Moziklub
@@ -36,6 +36,6 @@ http://88.212.7.14/live/test_fem3_atktv/playlist.m3u8
 #EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",RTL Otthon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/RTL_Otthon.svg/1920px-RTL_Otthon.svg.png" group-title="匈牙利·娱乐",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",RTL Otthon
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/rtl_otthon_atk/index.m3u8
-#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Spektrum Home" tvg-logo="https://i.imgur.com/VaVi65F.png" group-title="匈牙利·娱乐",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Spektrum Home
+#EXTINF:-1 tvg-name="like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Spektrum Home (Hungary)" tvg-logo="https://i.imgur.com/VaVi65F.png" group-title="匈牙利·娱乐",like Gecko) Chrome/130.0.0.0 Safari/537.36" group-title="Entertainment",Spektrum Home (Hungary)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36
 http://88.212.7.14/live/spektrum_home_hun/index.m3u8

@@ -1,8 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Kanal 9 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/df/Kanal_9_Logo_2024.svg" group-title="瑞典·娱乐",Kanal 9 (1080p)
-http://edge01.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
-#EXTINF:-1 tvg-name="Kanal 5 (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" group-title="瑞典·娱乐",Kanal 5 (720p)
-http://edge01.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_9/index.m3u8
+#EXTINF:-1 tvg-name="Kanal 5 (Sweden) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/d3/Kanal_5_%26_TV5_Logo_2024.svg" group-title="瑞典·娱乐",Kanal 5 (Sweden) (720p)
+http://edge02.cdn.omxx.net/live/se/se/unit/kanal_5/index.m3u8
 #EXTINF:-1 tvg-name="Are You The One?" tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png" group-title="瑞典·娱乐",Are You The One?
 https://jmp2.uk/plu-61c0ac242bb0cf0007015f89.m3u8
 #EXTINF:-1 tvg-name="Are You The One? DK" tvg-logo="https://images.pluto.tv/channels/61c091c39863900007ac9e8f/colorLogoPNG.png" group-title="瑞典·娱乐",Are You The One? DK
@@ -43,11 +43,11 @@ https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8
 https://jmp2.uk/plu-61c19dcefbb4b50007d242e1.m3u8
 #EXTINF:-1 tvg-name="Frusna Vagar" tvg-logo="https://images.pluto.tv/channels/61c19099bf8c520007a93cff/colorLogoPNG.png" group-title="瑞典·娱乐",Frusna Vagar
 https://jmp2.uk/plu-61c19099bf8c520007a93cff.m3u8
-#EXTINF:-1 tvg-name="Geordie Shore" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore
+#EXTINF:-1 tvg-name="Geordie Shore (Sweden)" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore (Sweden)
 https://jmp2.uk/plu-64424be3e94c380008d0a66d.m3u8
-#EXTINF:-1 tvg-name="Geordie Shore DK" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore DK
+#EXTINF:-1 tvg-name="Geordie Shore (Sweden) DK" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore (Sweden) DK
 https://jmp2.uk/plu-6442512cee6a2f0008d3351f.m3u8
-#EXTINF:-1 tvg-name="Geordie Shore NO" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore NO
+#EXTINF:-1 tvg-name="Geordie Shore (Sweden) NO" tvg-logo="https://images.pluto.tv/channels/6442512cee6a2f0008d3351f/colorLogoPNG.png" group-title="瑞典·娱乐",Geordie Shore (Sweden) NO
 https://jmp2.uk/plu-64424a1d5a0cd500083ed27c.m3u8
 #EXTINF:-1 tvg-name="Hogspanning" tvg-logo="https://images.pluto.tv/channels/6537abf42cf1310008441686/colorLogoPNG.png" group-title="瑞典·娱乐",Hogspanning
 https://jmp2.uk/plu-6537abf42cf1310008441686.m3u8

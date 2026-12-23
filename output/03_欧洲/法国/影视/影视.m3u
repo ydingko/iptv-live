@@ -3,7 +3,7 @@
 http://edge02.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 #EXTINF:-1 tvg-name="Cine Nanar (1080p)" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="法国·影视",Cine Nanar (1080p)
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="Cine Western (1080p)" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="法国·影视",Cine Western (1080p)
+#EXTINF:-1 tvg-name="Cine Western (France) (1080p)" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="法国·影视",Cine Western (France) (1080p)
 https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
 #EXTINF:-1 tvg-name="Cine+ Classic (1080p)" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="法国·影视",Cine+ Classic (1080p)
 https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
@@ -41,5 +41,5 @@ https://korhls.persiana.live/hls/stream.m3u8
 https://latinohls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Persiana Plus" tvg-logo="https://i.imgur.com/0xttibX.png" group-title="法国·影视",Persiana Plus
 https://euhls.persiana.live/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Warner TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="法国·影视",Warner TV
+#EXTINF:-1 tvg-name="Warner TV (France)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="法国·影视",Warner TV (France)
 http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8

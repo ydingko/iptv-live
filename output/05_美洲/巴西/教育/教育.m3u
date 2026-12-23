@@ -16,7 +16,7 @@ http://186.219.52.187/agro_canal/index.m3u8
 http://45.177.114.115/CANAL_EDUCACAO/index.m3u8
 #EXTINF:-1 tvg-name="Canal Futura (720p)" tvg-logo="https://i.imgur.com/LgynEBC.png" group-title="巴西·教育",Canal Futura (720p)
 http://170.83.16.50/FUTURA/index.m3u8
-#EXTINF:-1 tvg-name="ISTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/RUKVrOH.png" group-title="巴西·教育",ISTV (720p) [Not 24/7]
+#EXTINF:-1 tvg-name="ISTV (Brazil) (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/RUKVrOH.png" group-title="巴西·教育",ISTV (Brazil) (720p) [Not 24/7]
 https://stmv1.srvstm.com/sistema7933/sistema7933/playlist.m3u8
 #EXTINF:-1 tvg-name="Rede Minas (720p)" tvg-logo="https://i.imgur.com/MtQWAHv.png" group-title="巴西·教育",Rede Minas (720p)
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8

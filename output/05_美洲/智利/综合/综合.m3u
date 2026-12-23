@@ -15,7 +15,7 @@ https://tls-cl.cdnz.cl/canal21tv/live/playlist.m3u8
 https://pantera1-100gb-cl-movistar.dps.live/tvquellon/tvquellon.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal 9 Bio-Bio Television (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/J2G1WMs.png" group-title="智利·综合",Canal 9 Bio-Bio Television (1080p) [Not 24/7]
 https://unlimited6-cl.dps.live/c9/c9.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Canal 13 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" group-title="智利·综合",Canal 13 (1080p)
+#EXTINF:-1 tvg-name="Canal 13 (Chile) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Canal_13_2025.svg/960px-Canal_13_2025.svg.png" group-title="智利·综合",Canal 13 (Chile) (1080p)
 http://15.204.246.24:8080/Canal13HD/index.m3u8
 #EXTINF:-1 tvg-name="ChileVision (1080p)" tvg-logo="https://i.imgur.com/PRijvR0.png" group-title="智利·综合",ChileVision (1080p)
 http://15.204.246.24:8080/CHVHD/index.m3u8
@@ -43,19 +43,19 @@ http://186.33.57.100:8000/play/a2sz/index.m3u8
 https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8
 #EXTINF:-1 tvg-name="Mas Radio TV (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1495_Mas_Radio_TV.png" group-title="智利·综合",Mas Radio TV (1080p)
 https://iptv.intersurtv.cl/intersur_mauletv/index.m3u8
-#EXTINF:-1 tvg-name="Mega (1080p)" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="智利·综合",Mega (1080p)
+#EXTINF:-1 tvg-name="Mega (Chile) (1080p)" tvg-logo="https://i.imgur.com/RlZfR84.png" group-title="智利·综合",Mega (Chile) (1080p)
 http://tr.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 #EXTINF:-1 tvg-name="Mega Ficcion (1080p)" tvg-logo="https://i.imgur.com/aQdhJie.png" group-title="智利·综合",Mega Ficcion (1080p)
 http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8
 #EXTINF:-1 tvg-name="Mi Radio TV (1080p)" tvg-logo="https://i.imgur.com/XEpLWJw.png" group-title="智利·综合",Mi Radio TV (1080p)
 https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8
-#EXTINF:-1 tvg-name="Oli TV (1080p)" tvg-logo="https://i.imgur.com/2emMRvf.jpeg" group-title="智利·综合",Oli TV (1080p)
+#EXTINF:-1 tvg-name="Oli TV (Chile) (1080p)" tvg-logo="https://i.imgur.com/2emMRvf.jpeg" group-title="智利·综合",Oli TV (Chile) (1080p)
 https://v4.tustreaming.cl/retroplaytv/index.m3u8
 #EXTINF:-1 tvg-name="Osorno TV (1080p)" tvg-logo="https://i.imgur.com/0ELjva6.png" group-title="智利·综合",Osorno TV (1080p)
 https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8
 #EXTINF:-1 tvg-name="Pichilemu TV (1080p)" tvg-logo="https://i.imgur.com/eaJVCwM.png" group-title="智利·综合",Pichilemu TV (1080p)
 https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8
-#EXTINF:-1 tvg-name="Polar TV (1080p)" tvg-logo="https://i.imgur.com/4exfvPt.png" group-title="智利·综合",Polar TV (1080p)
+#EXTINF:-1 tvg-name="Polar TV (Chile) (1080p)" tvg-logo="https://i.imgur.com/4exfvPt.png" group-title="智利·综合",Polar TV (Chile) (1080p)
 https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8
 #EXTINF:-1 tvg-name="Pucon TV (1080p)" tvg-logo="https://i.imgur.com/nO4cV3E.png" group-title="智利·综合",Pucon TV (1080p)
 https://redirector.dps.live/hls/pucontv/playlist.m3u8
@@ -69,17 +69,15 @@ https://portalstream.cl:8080/bohemia1.m3u8
 https://panel.tvstream.cl:1936/8046/8046/playlist.m3u8
 #EXTINF:-1 tvg-name="Sextavision (1080p)" tvg-logo="https://i.imgur.com/mwUZBU9.png" group-title="智利·综合",Sextavision (1080p)
 https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8
-#EXTINF:-1 tvg-name="TV Chile (1080p)" tvg-logo="https://i.imgur.com/oYFto0V.png" group-title="智利·综合",TV Chile (1080p)
-https://cdnbarinas.tvzamora.com/tvchile/index.m3u8
 #EXTINF:-1 tvg-name="TV UCT (1080p)" tvg-logo="https://i.imgur.com/tpI0WQH.png" group-title="智利·综合",TV UCT (1080p)
 https://unlimited1-us.dps.live/uct/uct.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV+ (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/TV%2B_%282018%29.png/960px-TV%2B_%282018%29.png" group-title="智利·综合",TV+ (1080p)
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TVN3 (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/9LEiQPJ.png" group-title="智利·综合",TVN3 (1080p) [Geo-blocked]
 https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8
-#EXTINF:-1 tvg-name="TVN (1080p)" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="智利·综合",TVN (1080p)
+#EXTINF:-1 tvg-name="TVN (Chile) (1080p)" tvg-logo="https://i.imgur.com/3FKZHL4.png" group-title="智利·综合",TVN (Chile) (1080p)
 http://15.204.246.24:8080/TVNHD/index.m3u8
-#EXTINF:-1 tvg-name="TVR (1080p) [Not 24/7]" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="智利·综合",TVR (1080p) [Not 24/7]
+#EXTINF:-1 tvg-name="TVR (Chile) (1080p) [Not 24/7]" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="智利·综合",TVR (Chile) (1080p) [Not 24/7]
 https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TVU (1080p)" tvg-logo="https://i.ibb.co/5vFMTxt/Logo-tvu.png" group-title="智利·综合",TVU (1080p)
 https://unlimited1-cl-isp.dps.live/tvu/tvu.smil/playlist.m3u8
@@ -118,7 +116,7 @@ https://v1.tustreaming.cl/canal30loncomilla/index.m3u8
 https://v2.tustreaming.cl/canallocalcl/index.m3u8
 #EXTINF:-1 tvg-name="Canal Survision Alerce (720p)" tvg-logo="https://i.imgur.com/FknQYSp.png" group-title="智利·综合",Canal Survision Alerce (720p)
 https://s1.tvdatta.com:3384/live/canal20tvlive.m3u8
-#EXTINF:-1 tvg-name="Central TV (720p)" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="智利·综合",Central TV (720p)
+#EXTINF:-1 tvg-name="Central TV (Chile) (720p)" tvg-logo="https://cdn.m3u.cl/logo/1706_Central_TV.png" group-title="智利·综合",Central TV (Chile) (720p)
 https://freya.mivideo.pro/centraltv/video.m3u8
 #EXTINF:-1 tvg-name="China Channel (720p)" tvg-logo="https://cdn.m3u.cl/logo/1769_China_Channel.png" group-title="智利·综合",China Channel (720p)
 https://v2.tustreaming.cl/chinachannel/index.m3u8
@@ -148,7 +146,7 @@ https://unlimited1-cl-isp.dps.live/supersonikatv/supersonikatv.smil/playlist.m3u
 https://v2.tustreaming.cl/frecuencia7/index.m3u8
 #EXTINF:-1 tvg-name="ITV Patagonia (720p)" tvg-logo="https://rhk91h.infiniteuploads.cloud/2025/08/Logo-ITV-Patagonia.jpg" group-title="智利·综合",ITV Patagonia (720p)
 https://redirector.dps.live/hls/itv/playlist.m3u8
-#EXTINF:-1 tvg-name="Juntos TV (720p)" tvg-logo="https://i.imgur.com/U62q2eM.png" group-title="智利·综合",Juntos TV (720p)
+#EXTINF:-1 tvg-name="Juntos TV (Chile) (720p)" tvg-logo="https://i.imgur.com/U62q2eM.png" group-title="智利·综合",Juntos TV (Chile) (720p)
 https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8
 #EXTINF:-1 tvg-name="La Comarca TV (720p)" tvg-logo="https://cdn.m3u.cl/logo/1698_La_Comarca_TV.png" group-title="智利·综合",La Comarca TV (720p)
 https://v2.tustreaming.cl/lcomarcatv/index.m3u8
@@ -204,7 +202,7 @@ https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playl
 https://v4.tustreaming.cl/sannicolastv/index.m3u8
 #EXTINF:-1 tvg-name="Santa Maria Television (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/SnbGpoK.png" group-title="智利·综合",Santa Maria Television (720p) [Not 24/7]
 https://pantera1-100gb-cl-movistar.dps.live/smtv/smtv.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="Star Channel (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="智利·综合",Star Channel (720p)
+#EXTINF:-1 tvg-name="Star Channel (Chile) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png" group-title="智利·综合",Star Channel (Chile) (720p)
 http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="TV5 Linares (720p)" tvg-logo="https://i.imgur.com/PNKlJBj.png" group-title="智利·综合",TV5 Linares (720p)
 https://v1.tustreaming.cl/tv5linares/index.m3u8
@@ -221,7 +219,7 @@ https://v4.tustreaming.cl/tendenciastv/index.m3u8
 https://unlimited1-us.dps.live/thema/thema.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="UMAGTV (720p)" tvg-logo="https://i.imgur.com/biXepTU.png" group-title="智利·综合",UMAGTV (720p)
 https://tls-cl.cdnz.cl/umag1/ngrp:live_all/playlist.m3u8
-#EXTINF:-1 tvg-name="UTV (720p)" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="智利·综合",UTV (720p)
+#EXTINF:-1 tvg-name="UTV (Chile) (720p)" tvg-logo="https://i.imgur.com/ZJNSpfZ.png" group-title="智利·综合",UTV (Chile) (720p)
 https://v2.tustreaming.cl/utv/index.m3u8
 #EXTINF:-1 tvg-name="VTV Valle de Aconcagua (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/0bFVvKj.png" group-title="智利·综合",VTV Valle de Aconcagua (720p) [Not 24/7]
 https://unlimited1-us.dps.live/vtv/vtv.smil/playlist.m3u8
@@ -291,7 +289,7 @@ https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd
 https://unlimited1-us.dps.live/inet2/inet2.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Chile Ⓖ" tvg-logo="https://i.imgur.com/yCL888l.png" group-title="智利·综合",TV Chile Ⓖ
 https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8
-#EXTINF:-1 tvg-name="TV Senado (360p)" tvg-logo="https://i.imgur.com/CNUZ6ig.png" group-title="智利·综合",TV Senado (360p)
+#EXTINF:-1 tvg-name="TV Senado (Chile) (360p)" tvg-logo="https://i.imgur.com/CNUZ6ig.png" group-title="智利·综合",TV Senado (Chile) (360p)
 https://janus-tv-ply.senado.cl/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="TV+" tvg-logo="https://i.imgur.com/NtuZIEJ.png" group-title="智利·综合",TV+
 https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8

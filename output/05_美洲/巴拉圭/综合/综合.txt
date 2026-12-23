@@ -14,9 +14,9 @@ RCC TV (1080p) [Not 24/7],https://copacoradios.desdeparaguay.net/rcctv/rcctv/pla
 Radio TV El Arca del Pacto (1080p),https://video.wilohosting.com:19360/radiotvelarcadelpacto/radiotvelarcadelpacto.m3u8
 Red Digital (1080p) [Not 24/7],https://video.hostingcaaguazu.com:19360/reddigitalsanpedro/reddigitalsanpedro.m3u8
 Regional TV Yaguaron (1080p),https://video.hostingcaaguazu.com:19360/regionaltv/regionaltv.m3u8
-TV Camara (1080p),http://45.170.130.224:8000/play/a03x/index.m3u8?hls
+TV Camara (Paraguay) (1080p),http://45.170.130.224:8000/play/a03x/index.m3u8?hls
 TV Canindeyu (1080p),https://video.hostingcaaguazu.com:19360/tvcanindeyu/tvcanindeyu.m3u8
-Telefuturo (1080p),http://158.172.217.18:8000/play/a0ns/index.m3u8
+Telefuturo (Paraguay) (1080p),http://158.172.217.18:8000/play/a0ns/index.m3u8
 UniRadio TV (1080p),https://video.hostingcaaguazu.com:19360/uniradiotv/uniradiotv.m3u8
 Union TV (1080p),https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8
 Villa Elisa Radio TV (1080p),https://copacogen.desdeparaguay.net/villaelisatv/villaelisatv/playlist.m3u8?admin=nacion
@@ -41,6 +41,6 @@ Red Interior TV,https://video.wilohosting.com:19360/redinteriortv/redinteriortv.
 SUR TV Itapua,http://45.170.130.224:8000/play/a036/index.m3u8?hls
 Senado TV (576p),https://vid.hls.protv.ro/liveibu6/liveibu6_highw/index.m3u8?1
 TV Aire,https://video.hostingcaaguazu.com:19360/tvairepy/tvairepy.m3u8
-Trece,http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
+Trece (Paraguay),http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/82.m3u8
 Unicanal Ⓨ,https://www.youtube.com/@unicanalpy/live
 like Geck0) Chrome/102.0.0.0 Safari/537.37" group-title="Sports",Tigo Sports+ (1280p),https://stmv7.voxtvhd.com.br/xxvideo/xxvideo/playlist.m3u8

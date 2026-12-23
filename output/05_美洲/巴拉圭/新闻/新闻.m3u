@@ -3,7 +3,7 @@
 https://rds3.desdeparaguay.net/4dmasnoticiastv/4dmasnoticiastv/playlist.m3u8
 #EXTINF:-1 tvg-name="A24 Paraguay (1080p)" tvg-logo="https://i.imgur.com/XWBmjBk.png" group-title="巴拉圭·新闻",A24 Paraguay (1080p)
 https://a24-live.argosworkspace.com/a24/index.m3u8
-#EXTINF:-1 tvg-name="Mega TV (1080p)" tvg-logo="https://i.imgur.com/CaA7l86.png" group-title="巴拉圭·新闻",Mega TV (1080p)
+#EXTINF:-1 tvg-name="Mega TV (Paraguay) (1080p)" tvg-logo="https://i.imgur.com/CaA7l86.png" group-title="巴拉圭·新闻",Mega TV (Paraguay) (1080p)
 https://www.desde-paraguay.com/mega.m3u8
 #EXTINF:-1 tvg-name="NPY (1080p)" tvg-logo="https://i.imgur.com/pUEkaiW.png" group-title="巴拉圭·新闻",NPY (1080p)
 #EXTVLCOPT:http-referrer=https://www.npy.com.py/

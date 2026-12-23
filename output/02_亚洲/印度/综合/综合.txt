@@ -1,9 +1,9 @@
 印度·综合,#genre#
 DD Tamil HD (1080p),https://cdn.pishow.tv/ott/live/1737/master.m3u8
-Discovery Science (1080p),http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
+Discovery Science (India) (1080p),http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
 ETV Comedy (1080p),https://cc-wie8j8y69d2uy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wie8j8y69d2uy/WWBI/Amagi/ETV_Comedy_IN/playlist.m3u8
 KTV Bangla (1080p),https://stream.ottlive.co.in/ktvbangla/index.m3u8
-Metro TV (1080p),https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
+Metro TV (India) (1080p),https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
 NKR TV Kannada (1080p),https://stream.ottlive.co.in/nkrtv/index.m3u8
 Pitaara Comedy (1080p),https://janya-pitaaralive.akamaized.net/ptnr-monitoring/v1/vglive-sk-217489/live/PitaaraComedy_15/chunks.m3u8
 Pravasi Channel (1080p),https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
@@ -41,13 +41,13 @@ Shemaroo Marathi Bana (720p),https://airtelapp.shemaroo.com/marathibana/smil:mar
 Taaza TV (720p),https://live.we2live.in/taazatv/live/playlist.m3u8
 Tehzeeb TV (720p),https://cdn.pishow.tv/ott/live/239/master.m3u8
 VCV (720p) [Not 24/7],https://5a1178b42cc03.streamlock.net/8210/8210/playlist.m3u8
-WeatherSpy (720p),https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
+WeatherSpy (India) (720p),https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 ABP Ananda,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ananda-livetv/master.m3u8
 ABP Ganga,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/ganga-livetv/master.m3u8
 ABP Majha,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 ABP News,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/abpnews-livetv/master.m3u8
 Aaj Tak Ⓨ,https://www.youtube.com/watch?v=Nq2wYlWFucg
-Apna Punjab TV (576p),https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
+Apna Punjab TV (India) (576p),https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
 Asianet News Telugu Ⓨ,https://www.youtube.com/@AsianetNewsTelugu/live
 Asianet News Ⓨ,https://www.youtube.com/@asianetnews/live
 Asianet Suvarna News Ⓨ,https://www.youtube.com/@AsianetSuvarnaNews/live
@@ -122,7 +122,7 @@ TV9 Marathi,https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9marlygv8h/liveabr/play
 TV9 Telugu,https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9telcmjhcs/liveabr/playlist.m3u8
 Tamilan TV (576p),https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
 Thendral TV (576p),https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
-Vision (576p),http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
+Vision (India) (576p),http://103.85.204.205:1935/VISIONMEDIA/live/playlist.m3u8
 WION Ⓨ,https://www.youtube.com/@WION/live
 ZEE News Ⓨ,https://www.youtube.com/@ZEENews/live
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="General",DD Assam (576p),https://fta.ektv.in/live/672/master.m3u8
@@ -140,4 +140,4 @@ like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",Prarthana Bh
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",Raftaar Media (576p),https://fta.ektv.in/live/306/master.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",Rengoni (576p),https://fta.ektv.in/live/709/master.m3u8
 like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",Saam TV (576p),https://fta.ektv.in/live/650/master.m3u8
-like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",TV 100 (576p),https://fta.ektv.in/live/310/master.m3u8
+like Gecko) Chrome/147.0.0.0 Safari/537.36" group-title="Undefined",TV 100 (India) (576p),https://fta.ektv.in/live/310/master.m3u8

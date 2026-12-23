@@ -6,7 +6,7 @@ https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 http://190.108.83.69:8000/play/a070/index.m3u8
 #EXTINF:-1 tvg-name="MiTV (720p)" tvg-logo="https://i.imgur.com/sgrEt9z.png" group-title="巴拉圭·娱乐",MiTV (720p)
 https://rds3.desdeparaguay.net/mitv/mitv/playlist.m3u8
-#EXTINF:-1 tvg-name="Oasis TV (720p)" tvg-logo="https://i.imgur.com/u9umNKp.jpeg" group-title="巴拉圭·娱乐",Oasis TV (720p)
+#EXTINF:-1 tvg-name="Oasis TV (Paraguay) (720p)" tvg-logo="https://i.imgur.com/u9umNKp.jpeg" group-title="巴拉圭·娱乐",Oasis TV (Paraguay) (720p)
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 #EXTINF:-1 tvg-name="Alt Media TV" tvg-logo="https://i.imgur.com/YkOgWMc.png" group-title="巴拉圭·娱乐",Alt Media TV
 https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8

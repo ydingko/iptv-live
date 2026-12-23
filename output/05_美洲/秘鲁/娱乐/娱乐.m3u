@@ -5,7 +5,7 @@ http://190.93.224.42/LA-TELE/index.m3u8
 https://amixtv.com:8081/rikutv/index.m3u8
 #EXTINF:-1 tvg-name="WEST (1080p)" tvg-logo="https://aptcperu.org/wp-content/uploads/2026/04/logoMesa-de-trabajo-1-copia-5.png" group-title="秘鲁·娱乐",WEST (1080p)
 https://cablered.iptvperu.tv:1936/cablered/west/playlist.m3u8
-#EXTINF:-1 tvg-name="Neo TV (720p)" tvg-logo="https://i.imgur.com/bS5JtYX.jpeg" group-title="秘鲁·娱乐",Neo TV (720p)
+#EXTINF:-1 tvg-name="Neo TV (Peru) (720p)" tvg-logo="https://i.imgur.com/bS5JtYX.jpeg" group-title="秘鲁·娱乐",Neo TV (Peru) (720p)
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/DigitalTV/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Kaliente (720p)" tvg-logo="https://i.imgur.com/MFQpLuQ.png" group-title="秘鲁·娱乐",TV Kaliente (720p)
 https://lbgo.bozztv.com/ssh101/ssh101/kalientecusco/playlist.m3u8

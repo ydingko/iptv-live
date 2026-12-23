@@ -5,7 +5,7 @@ https://multimedia.fortalezatv.cl/video/video.m3u8
 https://scl.edge.grupoz.cl/isatv/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Nuevo Tiempo TV (1080p)" tvg-logo="https://i.imgur.com/eCPzibM.png" group-title="智利·宗教",Nuevo Tiempo TV (1080p)
 http://190.181.61.93:8000/play/a00o/index.m3u8
-#EXTINF:-1 tvg-name="Televida (1080p)" tvg-logo="https://i.imgur.com/bmNA8hq.png" group-title="智利·宗教",Televida (1080p)
+#EXTINF:-1 tvg-name="Televida (Chile) (1080p)" tvg-logo="https://i.imgur.com/bmNA8hq.png" group-title="智利·宗教",Televida (Chile) (1080p)
 https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
 #EXTINF:-1 tvg-name="15.1 BPB (720p)" tvg-logo="https://i.imgur.com/hyxkJYV.png" group-title="智利·宗教",15.1 BPB (720p)
 https://v2.tustreaming.cl/enlacebpbtv/index.m3u8

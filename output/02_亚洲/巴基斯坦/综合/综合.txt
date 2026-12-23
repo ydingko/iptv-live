@@ -2,7 +2,7 @@
 ARY Musik (1080p),https://arymusik.aryzap.com/3fd38b2c62d0c3bbd74aedabb533c03a/6459fa78/v1/01847ac7a4930b8ed5aa6ed04aba/01847ac8f5f70b8ed5aa6ed04abd/main.m3u8
 Discover Pakistan (1080p),https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 Kay2 HD (1080p),http://103.250.28.74:8000/play/a027/index.m3u8
-Sindh TV (1080p),http://103.250.28.74:8000/play/a00u/index.m3u8
+Sindh TV (Pakistan) (1080p),http://103.250.28.74:8000/play/a00u/index.m3u8
 Venus HD (1080p),http://103.250.28.74:8000/play/a04x/index.m3u8
 aurLife HD (614p),http://124.109.47.101/hls/stream1.m3u8
 Jeremiah TV (720p),https://x.streamablecloud.com/stream/hls/jeremiahtv/index.m3u8
@@ -14,7 +14,7 @@ Star Asia (720p),http://103.250.28.74:8000/play/a010/index.m3u8
 8XM,https://cdn4.mjunoon.tv:8087/streamtest/131M/chunks.m3u8
 Apna Channel (576p),http://115.42.65.142:9981/stream/channelid/1273966657
 BS Film (576p),https://lbgo.bozztv.com/ssh101/ssh101/bsfilm/playlist.m3u8
-BSTV (576p),https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
+BSTV (Pakistan) (576p),https://lbgo.bozztv.com/ssh101/ssh101/bstv/playlist.m3u8
 Filmax (576p),https://s3.ideationtec.live/Filmax/Filmax.m3u8
 Filmazia (576p),http://103.250.28.74:8000/play/a02k/index.m3u8
 HarPal Geo (360p),https://jk3lz82elw79-hls-live.5centscdn.com/harPalGeo/955ad3298db330b5ee880c2c9e6f23a0.sdp/playlist.m3u8

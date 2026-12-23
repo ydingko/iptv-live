@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:-1 tvg-name="Happy Radio TV (1080p)" tvg-logo="https://i.imgur.com/PAw36qJ.png" group-title="乌克兰·音乐",Happy Radio TV (1080p)
 https://tv.mediacp.eu:8081/happyradio/index.m3u8
-#EXTINF:-1 tvg-name="M1 (1080p)" tvg-logo="https://i.imgur.com/wbRdUw8.png" group-title="乌克兰·音乐",M1 (1080p)
+#EXTINF:-1 tvg-name="M1 (Ukraine) (1080p)" tvg-logo="https://i.imgur.com/wbRdUw8.png" group-title="乌克兰·音乐",M1 (Ukraine) (1080p)
 http://dtv.vol.net.ua/M1-HD/index.m3u8
 #EXTINF:-1 tvg-name="Muzvar (1080p)" tvg-logo="https://i.imgur.com/Klu5k9U.png" group-title="乌克兰·音乐",Muzvar (1080p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/muzvar-abr/playlist.m3u8

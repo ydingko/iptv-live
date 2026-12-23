@@ -14,6 +14,6 @@ https://i.mjh.nz/.r/10-nicktoons-90s.m3u8
 #EXTINF:-1 tvg-name="NickToons [Geo-blocked]" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png" group-title="澳大利亚·少儿",NickToons [Geo-blocked]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://i.mjh.nz/.r/10-nicktoons.m3u8
-#EXTINF:-1 tvg-name="Nickelodeon [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="澳大利亚·少儿",Nickelodeon [Geo-blocked]
+#EXTINF:-1 tvg-name="Nickelodeon (Australia) [Geo-blocked]" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="澳大利亚·少儿",Nickelodeon (Australia) [Geo-blocked]
 #EXTVLCOPT:http-user-agent=otg/1.5.1 (AppleTv Apple TV 4; tvOS16.0; appletv.client) libcurl/7.58.0 OpenSSL/1.0.2o zlib/1.2.11 clib/1.8.56
 https://i.mjh.nz/.r/10shake-nsw.m3u8

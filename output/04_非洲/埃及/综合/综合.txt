@@ -4,7 +4,7 @@ Al Ghad TV (1080p),https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8
 Al Masriyah (1080p),http://185.9.2.18/chid_247/index.m3u8
 Al Qahera News (1080p),http://edge02.cdn.omxx.net/live/ar/eg/xx/alqahera_news/index.m3u8
 Alfath Sonnah TV (1080p),https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8
-CBC (1080p),http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
+CBC (Egypt) (1080p),http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc/index.m3u8
 CBC Drama (1080p),http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_drama/index.m3u8
 CBC Sofra (1080p),http://edge02.cdn.omxx.net/live/ar/eg/cbc/cbc_sofra/index.m3u8
 DMC (1080p),http://edge02.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8

@@ -1,5 +1,5 @@
 以色列·新闻,#genre#
-Channel 9 (1080p),https://contact.gostreaming.tv/Con-11/index.m3u8
+Channel 9 (Israel) (1080p),https://contact.gostreaming.tv/Con-11/index.m3u8
 Makan 33 (1080p),https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8
 i24NEWS Arabic (1080p),https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
 i24NEWS English World (1080p),https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8

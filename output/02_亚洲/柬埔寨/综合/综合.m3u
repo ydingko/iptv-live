@@ -20,9 +20,9 @@ https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 https://live.ams.com.kh/app/stream/playlist.m3u8
 #EXTINF:-1 tvg-name="Fresh News (720p)" tvg-logo="https://i.imgur.com/bV6sawt.png" group-title="柬埔寨·综合",Fresh News (720p)
 http://streaming-android.freshnewsasia.tv:1935/live/ngrp:myStream_all/playlist.m3u8
-#EXTINF:-1 tvg-name="TVK (720p)" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="柬埔寨·综合",TVK (720p)
+#EXTINF:-1 tvg-name="TVK (Cambodia) (720p)" tvg-logo="https://i.imgur.com/5hPxjcl.png" group-title="柬埔寨·综合",TVK (Cambodia) (720p)
 https://live.kh.malimarcdn.com/live/tvk.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="CTN (576p)" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="柬埔寨·综合",CTN (576p)
+#EXTINF:-1 tvg-name="CTN (Cambodia) (576p)" tvg-logo="https://i.imgur.com/r523kOq.png" group-title="柬埔寨·综合",CTN (Cambodia) (576p)
 https://ip.pdtvhd.com/Khmer/streams/CTNHD.m3u8
 #EXTINF:-1 tvg-name="D Music (1280p) [Not 24/7]" group-title="柬埔寨·综合",D Music (1280p) [Not 24/7]
 http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
@@ -30,9 +30,9 @@ http://43.252.18.195:5080/live/streams/WCVNews.playlist.m3u8
 https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 #EXTINF:-1 tvg-name="Komsan TV [Not 24/7]" tvg-logo="https://i.imgur.com/SNTf2r3.png" group-title="柬埔寨·综合",Komsan TV [Not 24/7]
 http://tv.cootel.com.kh:8077/streams/d/Komsan/playlist.m3u8
-#EXTINF:-1 tvg-name="My TV (576p)" tvg-logo="https://i.imgur.com/lhxRefQ.png" group-title="柬埔寨·综合",My TV (576p)
+#EXTINF:-1 tvg-name="My TV (Cambodia) (576p)" tvg-logo="https://i.imgur.com/lhxRefQ.png" group-title="柬埔寨·综合",My TV (Cambodia) (576p)
 https://live.happywatch99.com/mytvhdtv/c83cc584a878608f6b36a9717bd7a8ab.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="NTV" tvg-logo="https://i.imgur.com/SoBhuIb.png" group-title="柬埔寨·综合",NTV
+#EXTINF:-1 tvg-name="NTV (Cambodia)" tvg-logo="https://i.imgur.com/SoBhuIb.png" group-title="柬埔寨·综合",NTV (Cambodia)
 http://43.252.18.195:5080/LiveApp/streams/ntvhd.m3u8
 #EXTINF:-1 tvg-name="Sangkem TV" tvg-logo="https://i.imgur.com/728fAcC.png" group-title="柬埔寨·综合",Sangkem TV
 https://live.sangkemtv.com/memfs/sangkem.m3u8

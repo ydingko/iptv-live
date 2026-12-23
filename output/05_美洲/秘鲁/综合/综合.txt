@@ -1,17 +1,17 @@
 秘鲁·综合,#genre#
-ATV (1080p),http://190.93.224.42/ATV/index.m3u8
+ATV (Peru) (1080p),http://190.93.224.42/ATV/index.m3u8
 ATV Sur (1080p),http://190.93.224.42/ATV-SUR/index.m3u8
 America Television (1080p),http://190.93.224.42/AMERICA-TV/index.m3u8
 CNC Cajamarca (1080p),https://7.innovatestream.pe:19360/cnctv/cnctv.m3u8
 Casma TV (1080p),https://micanal.ovh/livestreams/349.MH2YEGDCHBVR.m3u8
 Chikitoonz (1080p),http://45.70.201.81:8000/play/a00p/index.m3u8
 Genios TV (1080p),https://sc3.wasidata.com/Genios2_1902/video.m3u8
-Global TV (1080p),http://190.93.224.42/GLOBAL/index.m3u8
-Justicia TV (1080p),http://190.93.224.42/JUSTICIA-TV/index.m3u8
+Global TV (Peru) (1080p),http://190.93.224.42/GLOBAL/index.m3u8
+Justicia TV (Peru) (1080p),http://190.93.224.42/JUSTICIA-TV/index.m3u8
 La Tremenda TV (1080p),https://iptv.latremenda.pe/LaTremendaTv/tracks-v1a1/mono.m3u8
 Latina (1080p),http://190.93.224.42/LATINA/index.m3u8
 Latina Clasicos (1080p),https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
-Onda TV (1080p),https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8
+Onda TV (Peru) (1080p),https://v4.tustreaming.cl:2020/hls/ondatv/ondatv.m3u8
 Panamericana TV (1080p),http://181.224.200.5:2277/play/kkio/index.m3u8
 Rumbo Minero TV (1080p),http://38.87.224.19:2220/play/a049/index.m3u8
 SelvaTV (1080p),https://videoserver.tmcreativos.com:2020/hls/selvatv/selvatv.m3u8
@@ -22,15 +22,15 @@ Telelima (1080p),https://live.telelima.net/web/index.m3u8
 Television Tarapoto (1080p),http://45.5.57.58:8000/play/a038/index.m3u8
 Trivu (1080p),http://190.93.224.42/TRIVU-TV/index.m3u8
 USIL TV (1080p),https://eu1.servers10.com:8081/8162/index.m3u8
-Unitel (1080p),https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
+Unitel (Peru) (1080p),https://play.agenciastreaming.com:8081/uniteltv/index.m3u8
 Willax TV (1080p),http://190.93.224.42/WILLAX/index.m3u8
-like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8
+like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",Antena 1 (Peru) (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/antenauno.stream/playlist.m3u8
 like Gecko) Chrome/124.0.0.0 Safari/537.36" group-title="General",VivaTV (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/vivatv.stream/playlist.m3u8
-like Gecko) Chrome/150.0.0.0 Safari/537.36" group-title="General",Juntos TV (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/juntos_tv.stream/playlist.m3u8
+like Gecko) Chrome/150.0.0.0 Safari/537.36" group-title="General",Juntos TV (Peru) (1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/juntos_tv.stream/playlist.m3u8
 36 TV Huacho (720p),https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8
 ABC Teleshow (720p),https://live-evg10.tv360.bitel.com.pe/bitel/abctv/playlist.m3u8
 ABTelevision (720p),https://live-evg8.tv360.bitel.com.pe/bitel/abctelevisionSRT/playlist.m3u8
-Agro TV (720p),https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
+Agro TV (Peru) (720p),https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8
 Altura TV (720p),https://live-evg10.tv360.bitel.com.pe/bitel/urbanatv/playlist.m3u8
 Amazonica TV (720p),https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8
 America Internacional (720p),https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
@@ -56,7 +56,7 @@ Canal Mas TV (720p),https://live-evg11.tv360.bitel.com.pe/bitel/mastvSRT/playlis
 Charapa TV (720p),https://live-evg10.tv360.bitel.com.pe/bitel/charapatvSRT/playlist.m3u8
 Controversia TV (720p) [Not 24/7],https://live.obslivestream.com/controversiatv/index.m3u8
 Cultura 24 (720p),https://www.opencaster.com/resources/hls_stream/cultura24.m3u8
-DTV (720p),https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
+DTV (Peru) (720p),https://live-evg7.tv360.bitel.com.pe/bitel/sabormixtvSRT/playlist.m3u8
 Dac TV (720p),https://live-evg8.tv360.bitel.com.pe/bitel/dactvSRT/playlist.m3u8
 Doble C Television (720p),https://live20.bozztv.com/giatv/giatv-doblec1/doblec1/playlist.m3u8
 ECO Television (720p),https://live-evg11.tv360.bitel.com.pe/bitel/ecotv/playlist.m3u8
@@ -81,14 +81,14 @@ PiuraTV (720p),https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3
 Planea TV (720p),https://live-evg8.tv360.bitel.com.pe/bitel/planeatvSRT/playlist.m3u8
 Qollasuyo TV (720p),https://live-evg5.tv360.bitel.com.pe/bitel/qollasuyotv/playlist.m3u8
 RN Television (720p) [Not 24/7],https://videoserver.tmcreativos.com:19360/rnyurimaguas/rnyurimaguas.m3u8
-RTP (720p),https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
+RTP (Peru) (720p),https://live-evg7.tv360.bitel.com.pe/bitel/rtp/playlist.m3u8
 RadioTV Oriente (720p),https://live.obslivestream.com/tvoriente/index.m3u8
 Real Television (720p),https://live-evg10.tv360.bitel.com.pe/bitel/realtv/playlist.m3u8
 Region TV Callao (720p),https://live-evg7.tv360.bitel.com.pe/bitel/regiontvSRT/playlist.m3u8
-SolTV (720p),https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
+SolTV (Peru) (720p),https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8
 Solar Television (720p),https://live-evg11.tv360.bitel.com.pe/bitel/solartvSRT/playlist.m3u8
 Studio Pasco TV (720p),https://live-evg7.tv360.bitel.com.pe/bitel/studiopasco/playlist.m3u8
-Super Canal (720p),https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
+Super Canal (Peru) (720p),https://live-evg7.tv360.bitel.com.pe/bitel/supercanalSRT/playlist.m3u8
 TV Cosmos (720p),https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 TV MAR (720p),https://live-evg11.tv360.bitel.com.pe/bitel/tvmarSRT/playlist.m3u8
 TV MAX (720p),https://live-evg8.tv360.bitel.com.pe/bitel/nexSRT_TRA/playlist.m3u8
@@ -136,4 +136,4 @@ Senal Peru TV (404p) [Not 24/7],https://livestream.perucast.com/hls/stream.m3u8
 Siscom TV,https://video2.lhdserver.es/siscomtv/live.m3u8
 TV Bella Asuncion,https://s2.tvdatta.com:3687/hybrid/play.m3u8
 Top TV (240p) [Not 24/7],https://tvdatta.com:3084/live/toptvaguaytialive.m3u8
-Vision (480p),https://lbgo.bozztv.com/ssh101/ssh101/visiononline/playlist.m3u8
+Vision (Peru) (480p),https://lbgo.bozztv.com/ssh101/ssh101/visiononline/playlist.m3u8

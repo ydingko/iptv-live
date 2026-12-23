@@ -21,5 +21,5 @@ http://gohoski.fvds.ru:3000/mediabay/611/index.m3u8
 http://gohoski.fvds.ru:3000/mediabay/162/index.m3u8
 #EXTINF:-1 tvg-name="Music (480p) [Not 24/7]" tvg-logo="https://www.utrk.kg/img/stream/45.png" group-title="吉尔吉斯斯坦·综合",Music (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Muzika/index.m3u8
-#EXTINF:-1 tvg-name="Sport (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="吉尔吉斯斯坦·综合",Sport (480p) [Not 24/7]
+#EXTINF:-1 tvg-name="Sport (Kyrgyzstan) (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/ORCu0w0.png" group-title="吉尔吉斯斯坦·综合",Sport (Kyrgyzstan) (480p) [Not 24/7]
 https://st2.mediabay.tv/KG_KTRK-Sport/index.m3u8

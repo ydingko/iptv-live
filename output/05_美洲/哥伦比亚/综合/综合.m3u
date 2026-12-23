@@ -7,7 +7,7 @@ http://138.94.3.106:8000/play/a02o/index.m3u8
 https://live.amelbatv.co:81/cnctulualive/index.fmp4.m3u8
 #EXTINF:-1 tvg-name="CaliTV (1080p)" tvg-logo="https://i.imgur.com/2312Luq.png" group-title="哥伦比亚·综合",CaliTV (1080p)
 https://tdcdigital-streams.github.io/iptv/CaliTV.m3u8
-#EXTINF:-1 tvg-name="Canal 1 (1080p)" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="哥伦比亚·综合",Canal 1 (1080p)
+#EXTINF:-1 tvg-name="Canal 1 (Colombia) (1080p)" tvg-logo="https://i.imgur.com/YFywPLC.png" group-title="哥伦比亚·综合",Canal 1 (Colombia) (1080p)
 http://190.109.2.92:8000/play/a010/index.m3u8
 #EXTINF:-1 tvg-name="Canal 12 Valledupar (1080p)" tvg-logo="https://i.imgur.com/2xqMZrE.png" group-title="哥伦比亚·综合",Canal 12 Valledupar (1080p)
 http://181.78.8.199:8000/play/a0e4/index.m3u8
@@ -75,7 +75,7 @@ http://38.134.250.110:8000/play/a01q/index.m3u8
 https://live20.bozztv.com/akamaissh101/ssh101/telequindio/playlist.m3u8
 #EXTINF:-1 tvg-name="Teleantioquia (1080p)" tvg-logo="https://i.imgur.com/6WMV2Az.png" group-title="哥伦比亚·综合",Teleantioquia (1080p)
 http://138.121.15.230:9002/TELEANTIOQUIA/index.m3u8
-#EXTINF:-1 tvg-name="Telecafe (1080p)" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="哥伦比亚·综合",Telecafe (1080p)
+#EXTINF:-1 tvg-name="Telecafe (Colombia) (1080p)" tvg-logo="https://i.imgur.com/28XmS1J.png" group-title="哥伦比亚·综合",Telecafe (Colombia) (1080p)
 http://138.121.15.230:9002/TELECAFE/index.m3u8
 #EXTINF:-1 tvg-name="Telecaribe (1080p)" tvg-logo="https://i.imgur.com/E35cXHt.png" group-title="哥伦比亚·综合",Telecaribe (1080p)
 http://138.121.15.230:9002/TELECARIBE/index.m3u8
@@ -83,7 +83,7 @@ http://138.121.15.230:9002/TELECARIBE/index.m3u8
 http://181.78.82.130:8000/play/a0ru/index.m3u8
 #EXTINF:-1 tvg-name="Telepacifico (1080p)" tvg-logo="https://i.imgur.com/39hy97J.png" group-title="哥伦比亚·综合",Telepacifico (1080p)
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
-#EXTINF:-1 tvg-name="Trece (1080p)" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="哥伦比亚·综合",Trece (1080p)
+#EXTINF:-1 tvg-name="Trece (Colombia) (1080p)" tvg-logo="https://i.imgur.com/jsuXXIg.png" group-title="哥伦比亚·综合",Trece (Colombia) (1080p)
 http://190.60.46.228:8888/play/a030/index.m3u8
 #EXTINF:-1 tvg-name="Vive TV (1080p)" tvg-logo="https://i.imgur.com/25CFHpB.png" group-title="哥伦比亚·综合",Vive TV (1080p)
 http://192.144.113.132:1935/live/ViveTV/playlist.m3u8
@@ -91,7 +91,7 @@ http://192.144.113.132:1935/live/ViveTV/playlist.m3u8
 http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 #EXTINF:-1 tvg-name="Win+ Futbol (1080p)" tvg-logo="https://i.imgur.com/0UN87vB.png" group-title="哥伦比亚·综合",Win+ Futbol (1080p)
 http://190.61.42.218:9000/play/a01s/index.m3u8
-#EXTINF:-1 tvg-name="Zoom (1080p)" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="哥伦比亚·综合",Zoom (1080p)
+#EXTINF:-1 tvg-name="Zoom (Colombia) (1080p)" tvg-logo="https://i.imgur.com/euy5zp6.png" group-title="哥伦比亚·综合",Zoom (Colombia) (1080p)
 http://138.121.15.230:9002/ZOOM/index.m3u8
 #EXTINF:-1 tvg-name="BUM Television (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/I0eGYI0.png" group-title="哥伦比亚·综合",BUM Television (720p) [Not 24/7]
 https://movil.ejeserver.com/live/visiondorada.m3u8

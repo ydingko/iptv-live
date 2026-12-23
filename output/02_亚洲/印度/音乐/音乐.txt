@@ -7,7 +7,7 @@
 Aaryaa TV (1080p),https://stream.ottlive.co.in/aryatvtamil/index.m3u8
 Balle Balle (1080p),https://mcncdndigital.com/worldpunjabitv/index.m3u8
 Balle Balle HD (1080p),https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
-CTV (1080p),https://stream.ottlive.co.in/ctv/index.m3u8
+CTV (India) (1080p),https://stream.ottlive.co.in/ctv/index.m3u8
 ETV Beats (1080p),https://cc-szivnms4rlah6.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szivnms4rlah6/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 ETV Music (1080p),https://cc-szivnms4rlah6.akamaized.net/WWBI/Amagi/ETV_Music_IN/playlist.m3u8
 Epic Music Digital (1080p),https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
@@ -38,7 +38,7 @@ Vaanavil TV (720p),https://6n3yope4d9ok-hls-live.5centscdn.com/vaanavil/TV.strea
 Vision Beats (720p),http://a-edge.bliscdn.com/Visionbeats/index.m3u8
 Wah Punjabi (720p),https://yuppnimrestreammum.akamaized.net/181224/smil:wahpunjabi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 ZB Music (720p),https://server.zillarbarta.com/zbmusic/index.m3u8
-Zoom (720p),https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+Zoom (India) (720p),https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 7S Music (576p),https://cdn.pishow.tv/ott/live/1257/master.m3u8
 Andy Haryana (576p),https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8
 B4U Music (576p),http://163.61.226.31:9981/stream/channelid/494430938?profile=pass

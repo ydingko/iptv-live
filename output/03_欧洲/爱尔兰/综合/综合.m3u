@@ -19,7 +19,7 @@ https://d33zah5htxvoxb.cloudfront.net/el/live/cr4/hls.m3u8
 https://d33zah5htxvoxb.cloudfront.net/el/live/dail/hls.m3u8
 #EXTINF:-1 tvg-name="Oireachtas TV Seanad Eireann (720p)" tvg-logo="https://i.imgur.com/c5TI2DT.jpg" group-title="爱尔兰·综合",Oireachtas TV Seanad Eireann (720p)
 https://d33zah5htxvoxb.cloudfront.net/el/live/seanad/hls.m3u8
-#EXTINF:-1 tvg-name="Premier Sports 2 (720p)" tvg-logo="https://i.imgur.com/Fx1n84p.png" group-title="爱尔兰·综合",Premier Sports 2 (720p)
+#EXTINF:-1 tvg-name="Premier Sports 2 (Ireland) (720p)" tvg-logo="https://i.imgur.com/Fx1n84p.png" group-title="爱尔兰·综合",Premier Sports 2 (Ireland) (720p)
 http://edge02.cdn.omxx.net/live/en/uk/unit/premier_sports_2_hd/index.m3u8
 #EXTINF:-1 tvg-name="98FM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/98FM_2022.svg/1920px-98FM_2022.svg.png" group-title="爱尔兰·综合",98FM
 https://live-bauerie.sharp-stream.com/98

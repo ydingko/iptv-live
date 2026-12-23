@@ -1,5 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="Channel 5 (1080p)" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="泰国·综合",Channel 5 (1080p)
+#EXTINF:-1 tvg-name="Channel 5 (Thailand) (1080p)" tvg-logo="https://i.imgur.com/wOIaqg7.png" group-title="泰国·综合",Channel 5 (Thailand) (1080p)
 https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
 #EXTINF:-1 tvg-name="Channel 7 (1080p)" tvg-logo="https://i.imgur.com/SBCIwek.png" group-title="泰国·综合",Channel 7 (1080p)
 https://lb1-live-mv.v2h-cdn.com/hls/ffac/gohg/gohg.m3u8
@@ -27,8 +27,6 @@ https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809
 http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
 #EXTINF:-1 tvg-name="Workpoint TV (1080p)" tvg-logo="https://i.imgur.com/zq6Xshf.png" group-title="泰国·综合",Workpoint TV (1080p)
 https://rumble.com/live-hls-dvr/QK6l2_u7Kds/playlist.m3u8
-#EXTINF:-1 tvg-name="Zee Nung (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/OqlxU7t.png" group-title="泰国·综合",Zee Nung (1080p) [Geo-blocked]
-https://amg17931-zee-amg17931c4-samsung-th-5592.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeenung-samsungth/playlist.m3u8
 #EXTINF:-1 tvg-name="Boonniyom TV (720p)" tvg-logo="https://i.imgur.com/KvdFCD5.png" group-title="泰国·综合",Boonniyom TV (720p)
 https://live.x2.co.th/live/bntv.m3u8
 #EXTINF:-1 tvg-name="GMM 25 (720p)" tvg-logo="https://i.imgur.com/uARba6N.png" group-title="泰国·综合",GMM 25 (720p)
@@ -55,7 +53,7 @@ https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
 https://vdo.plathong.net/live8794/live8794/playlist.m3u8
 #EXTINF:-1 tvg-name="Boom (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/af/BoomThailand2025.png" group-title="泰国·综合",Boom (576p)
 https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
-#EXTINF:-1 tvg-name="Channel 8 (576p)" tvg-logo="https://i.imgur.com/P3c5jAu.png" group-title="泰国·综合",Channel 8 (576p)
+#EXTINF:-1 tvg-name="Channel 8 (Thailand) (576p)" tvg-logo="https://i.imgur.com/P3c5jAu.png" group-title="泰国·综合",Channel 8 (Thailand) (576p)
 https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
 #EXTINF:-1 tvg-name="Cool Channel" tvg-logo="https://i.imgur.com/MU4E0A7.png" group-title="泰国·综合",Cool Channel
 https://live-iptv.cool-channel.com/cool/live-720P.m3u8

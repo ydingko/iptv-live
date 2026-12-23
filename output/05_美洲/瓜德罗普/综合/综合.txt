@@ -1,5 +1,5 @@
 瓜德罗普·综合,#genre#
-ETV (1080p),https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
+ETV (Guadeloupe) (1080p),https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 Madras FM TV (1080p),https://edge12.vedge.infomaniak.com/livecast/ik:madrasfmtv/manifest.m3u8
 TMA (1080p),http://hls.tmacaraibes.com/live/index.m3u8
 RHT Guadeloupe (720p),https://edge12.vedge.infomaniak.com/livecast/ik:livehautetension/manifest.m3u8
