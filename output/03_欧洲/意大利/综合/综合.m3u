@@ -87,7 +87,7 @@ https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-arte/index.m3u8
 #EXTINF:-1 tvg-name="Sky Crime (1080p)" tvg-logo="https://i.imgur.com/GtzBChY.png" group-title="意大利·综合",Sky Crime (1080p)
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-crime/index.m3u8
-#EXTINF:-1 tvg-name="Sky Investigation (1080p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Sky_Investigation.svg/960px-Sky_Investigation.svg.png" group-title="意大利·综合",Sky Investigation (1080p) [Not 24/7]
+#EXTINF:-1 tvg-name="Sky Investigation (1080p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5b/Sky_Investigation_-_Logo_2021.svg" group-title="意大利·综合",Sky Investigation (1080p) [Not 24/7]
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-investigation/index.m3u8
 #EXTINF:-1 tvg-name="Sky Serie (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/ofaaIKf.png" group-title="意大利·综合",Sky Serie (1080p) [Not 24/7]
 http://edge02.cdn.omxx.net/live/it/it/unit/sky-serie/index.m3u8
@@ -1362,8 +1362,6 @@ https://router.xdevel.com/video0s86-21/stream/playlist.m3u8
 https://57068da1deb21.streamlock.net/teletibur/teletibur/playlist.m3u8
 #EXTINF:-1 tvg-name="TeleTusciaSabina 2000 (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/cfexNL9.png" group-title="意大利·综合",TeleTusciaSabina 2000 (576p) [Not 24/7]
 http://ts2000tv.streaming.nextware.it:8081/ts2000tv/ts2000tv/playlist.m3u8
-#EXTINF:-1 tvg-name="TeleVenezia (576p)" tvg-logo="https://i.imgur.com/RG4o4Ni.png" group-title="意大利·综合",TeleVenezia (576p)
-https://59d8c0cee6f3d.streamlock.net/televenezia/televenezia/playlist.m3u8
 #EXTINF:-1 tvg-name="Teleacras (576p)" tvg-logo="https://i.imgur.com/c3Kw2XT.png" group-title="意大利·综合",Teleacras (576p)
 https://5cbd3bc28341f.streamlock.net:444/teleacras/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Telecampione" tvg-logo="https://i.imgur.com/LhjwmME.png" group-title="意大利·综合",Telecampione

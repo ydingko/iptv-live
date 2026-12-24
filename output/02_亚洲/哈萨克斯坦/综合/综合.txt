@@ -12,7 +12,6 @@ Novoe televidenie (720p),https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b
 TDK 42 (720p),https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
 Ulytau (720p),https://ulytau.tv/hls/master.m3u8
 31 Kanal,https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8
-Alau TV (576p),https://otv.wotom.net/alau/stream.m3u8
 Balapan TV,https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 MTRK (576p),https://tvcdn01.esilnet.kz/tv/mtrk/index.m3u8
 MuzzOne,https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8

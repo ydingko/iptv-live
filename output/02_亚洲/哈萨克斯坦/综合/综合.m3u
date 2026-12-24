@@ -28,8 +28,6 @@ https://ulytau.tv/hls/master.m3u8
 #EXTINF:-1 tvg-name="31 Kanal" tvg-logo="https://31.kz/noimage.png" group-title="哈萨克斯坦·综合",31 Kanal
 #EXTVLCOPT:http-referrer=https://31.kz/
 https://streams.adapto.kz/hls/live/31kz/main_stream.m3u8
-#EXTINF:-1 tvg-name="Alau TV (576p)" tvg-logo="https://i.imgur.com/gK6ZRzp.png" group-title="哈萨克斯坦·综合",Alau TV (576p)
-https://otv.wotom.net/alau/stream.m3u8
 #EXTINF:-1 tvg-name="Balapan TV" group-title="哈萨克斯坦·综合",Balapan TV
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
 #EXTINF:-1 tvg-name="MTRK (576p)" tvg-logo="https://i.imgur.com/XMyRwDk.png" group-title="哈萨克斯坦·综合",MTRK (576p)
