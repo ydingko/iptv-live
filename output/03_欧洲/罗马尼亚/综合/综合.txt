@@ -12,7 +12,6 @@ Kanal D2 (1080i),https://stream2.kanald.ro/iphone/knd2-live.m3u8
 Metropola TV (1080p) [Not 24/7],https://www.livemetropolatv.ro/MetropolaTV/Metro/playlist.m3u8
 National TV2 (1080i),http://91.235.165.117:8002/play/a098/index.m3u8
 PRO TV HD (1080p),http://91.235.165.117:8001/play/a08s/index.m3u8
-Prima TV (Romania) HD (1080i),http://edge02.cdn.omxx.net/live/ro/ro/unit/prima_tv/index.m3u8
 Pro Arena HD (1080p),http://91.235.165.117:8001/play/a082/index.m3u8
 TVR 1 HD (1080i),https://hls01ns.antenaplay.ro/hls/tvr-1-hd/index.m3u8
 TVR 2 HD (1080i),https://hls02ns.antenaplay.ro/hls/tvr-2-hd/index.m3u8
